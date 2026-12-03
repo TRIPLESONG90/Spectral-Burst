@@ -1,0 +1,154 @@
+{
+  "experiment": "Increase AdamW weight decay from 0.01 to 0.10 on causal Spectral with dropout 0.10.",
+  "settings": "results/v100_wikitext2_causal_spectral_weight_decay_20261203/settings.json",
+  "seed": 42,
+  "test_windows": 1056,
+  "method": "Same initial weights, randomly selected training windows, tokenizer, dropout, other optimizer settings, and 20,000-step cosine learning rate horizon. Both runs finish at step 6,000, and best snapshots are selected by validation only.",
+  "matched_validation": [
+    {
+      "step": 1,
+      "weight_decay_0_10_bits_per_token": 12.006649570186983,
+      "weight_decay_0_01_bits_per_token": 12.00658903229388
+    },
+    {
+      "step": 500,
+      "weight_decay_0_10_bits_per_token": 6.988224711095572,
+      "weight_decay_0_01_bits_per_token": 6.979247216720534
+    },
+    {
+      "step": 1000,
+      "weight_decay_0_10_bits_per_token": 6.4403567785070095,
+      "weight_decay_0_01_bits_per_token": 6.425502292986687
+    },
+    {
+      "step": 1500,
+      "weight_decay_0_10_bits_per_token": 6.181617135451155,
+      "weight_decay_0_01_bits_per_token": 6.175086610232593
+    },
+    {
+      "step": 2000,
+      "weight_decay_0_10_bits_per_token": 6.061234783292017,
+      "weight_decay_0_01_bits_per_token": 6.075847117239925
+    },
+    {
+      "step": 2500,
+      "weight_decay_0_10_bits_per_token": 5.964426437051945,
+      "weight_decay_0_01_bits_per_token": 6.001388260444776
+    },
+    {
+      "step": 3000,
+      "weight_decay_0_10_bits_per_token": 5.903997236983582,
+      "weight_decay_0_01_bits_per_token": 5.913083424393966
+    },
+    {
+      "step": 3500,
+      "weight_decay_0_10_bits_per_token": 5.934985758946646,
+      "weight_decay_0_01_bits_per_token": 5.925761985415572
+    },
+    {
+      "step": 4000,
+      "weight_decay_0_10_bits_per_token": 5.895725559407684,
+      "weight_decay_0_01_bits_per_token": 5.91618186383191
+    },
+    {
+      "step": 4500,
+      "weight_decay_0_10_bits_per_token": 5.958402228757523,
+      "weight_decay_0_01_bits_per_token": 5.975066659695526
+    },
+    {
+      "step": 5000,
+      "weight_decay_0_10_bits_per_token": 5.9952457280865605,
+      "weight_decay_0_01_bits_per_token": 6.060708516380377
+    },
+    {
+      "step": 5500,
+      "weight_decay_0_10_bits_per_token": 6.020543688097876,
+      "weight_decay_0_01_bits_per_token": 6.080485145368392
+    },
+    {
+      "step": 6000,
+      "weight_decay_0_10_bits_per_token": 6.010338237595677,
+      "weight_decay_0_01_bits_per_token": 6.096403171601651
+    }
+  ],
+  "comparison": {
+    "0.01_best": {
+      "source": "results/v100_wikitext2_causal_spectral_dropout_20261203/spectral_causal_dense_42.json",
+      "step": 3000,
+      "train_seconds": 149.2771726436913,
+      "validation_bits_per_token": 5.913083424393966,
+      "test_bits_per_token": 6.207997210301699,
+      "test_first_token_bits": 6.377673229851136,
+      "test_teacher_forced_token_accuracy": 0.25662878155708313,
+      "graph_ms_for_64_tokens": 26.7203776165843,
+      "cached_matches_full_prefix": false,
+      "cached_logit_max_abs_error": {
+        "fp32": 1.049041748046875e-05,
+        "fp16": 0.015625
+      }
+    },
+    "0.01_final": {
+      "source": "results/v100_wikitext2_causal_spectral_dropout_20261203/spectral_causal_dense_42.json",
+      "step": 6000,
+      "train_seconds": 298.1254057358019,
+      "validation_bits_per_token": 6.096403171601651,
+      "test_bits_per_token": 6.416736681237511,
+      "test_first_token_bits": 6.49911293134778,
+      "test_teacher_forced_token_accuracy": 0.26231062412261963,
+      "graph_ms_for_64_tokens": 27.838851558044553,
+      "cached_matches_full_prefix": true,
+      "cached_logit_max_abs_error": {
+        "fp32": 1.0967254638671875e-05,
+        "fp16": 0.0078125
+      }
+    },
+    "0.10_best": {
+      "source": "results/v100_wikitext2_causal_spectral_weight_decay_20261203/spectral_causal_dense_42.json",
+      "step": 4000,
+      "train_seconds": 198.63471323763952,
+      "validation_bits_per_token": 5.895725559407684,
+      "test_bits_per_token": 6.214359192522417,
+      "test_first_token_bits": 6.3710381391808495,
+      "test_teacher_forced_token_accuracy": 0.2587595283985138,
+      "graph_ms_for_64_tokens": 26.721659349277616,
+      "cached_matches_full_prefix": true,
+      "cached_logit_max_abs_error": {
+        "fp32": 1.1801719665527344e-05,
+        "fp16": 0.0078125
+      }
+    },
+    "0.10_final": {
+      "source": "results/v100_wikitext2_causal_spectral_weight_decay_20261203/spectral_causal_dense_42.json",
+      "step": 6000,
+      "train_seconds": 297.8862314657308,
+      "validation_bits_per_token": 6.010338237595677,
+      "test_bits_per_token": 6.354366828936812,
+      "test_first_token_bits": 6.5264258400966035,
+      "test_teacher_forced_token_accuracy": 0.2631392478942871,
+      "graph_ms_for_64_tokens": 27.29729120619595,
+      "cached_matches_full_prefix": true,
+      "cached_logit_max_abs_error": {
+        "fp32": 1.0251998901367188e-05,
+        "fp16": 0.0078125
+      }
+    }
+  },
+  "paired_comparison": {
+    "best_test": {
+      "test_delta_weight_decay_0_10_minus_0_01": 0.00636224313215776,
+      "paired_test_text_sections_ci95": [
+        -0.026235074346715754,
+        0.041891643404960634
+      ]
+    },
+    "test": {
+      "test_delta_weight_decay_0_10_minus_0_01": -0.06237027861855247,
+      "paired_test_text_sections_ci95": [
+        -0.11119670163501393,
+        -0.012324720350178842
+      ]
+    }
+  },
+  "latest_checkpoint": "results/v100_wikitext2_causal_spectral_weight_decay_20261203/spectral_causal_dense_42.last.pt",
+  "best_checkpoint": "results/v100_wikitext2_causal_spectral_weight_decay_20261203/spectral_causal_dense_42.best.pt"
+}

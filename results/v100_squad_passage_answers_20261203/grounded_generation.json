@@ -1,0 +1,1361 @@
+{
+  "method": "Restrict the answer span to contiguous words in the supplied passage using beam search.",
+  "models": {
+    "spectral_causal_dense": {
+      "f1": 0.09273313492063491,
+      "exact_match": 0.041666666666666664,
+      "examples": [
+        {
+          "question": "when did the English High court find Microsoft's use of the term \"SkyDrive\" infringed on Sky's right?",
+          "reference": "July 2013",
+          "answer": "The answer is Microsoft.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What cancels our guilt and empowers us to resist the power of sin and to fully love God and neighbor?",
+          "reference": "justifying grace",
+          "answer": "The answer is a series of.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Where is the Congress Hall located?",
+          "reference": "in the Palace of Culture and Science",
+          "answer": "The answer is Summer.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What did Luther use as accompaniment to his hymns?",
+          "reference": "lute",
+          "answer": "The answer is the public.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Of what was the Diet of Worms an assembly? ",
+          "reference": "estates of the Holy Roman Empire",
+          "answer": "The answer is the Holy Roman Empire.",
+          "f1": 0.75,
+          "exact_match": false
+        },
+        {
+          "question": "What animals did Tesla care for?",
+          "reference": "pigeons",
+          "answer": "The answer is a device.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What part of the UMC calls for its bishops to uphold opposition to capital punishment?",
+          "reference": "The General Conference",
+          "answer": "The answer is unfairly.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What type of animal did onlookers claim was piloting the boat?",
+          "reference": "monkey",
+          "answer": "The answer is the U.S.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How much money did John Jacob Astor IV provide Tesla with?",
+          "reference": "$100,000",
+          "answer": "The answer is $100,000.",
+          "f1": 1.0,
+          "exact_match": true
+        },
+        {
+          "question": "What is the full name of the ASER?",
+          "reference": "Annual Status of Education Report",
+          "answer": "The answer is private schools.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What type of power was displayed at the World's fair by Westinghouse and Tesla?",
+          "reference": "AC power",
+          "answer": "The answer is a banner.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What natural phenomenon did Tesla create artificially? ",
+          "reference": "lightning",
+          "answer": "The answer is the street.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What seed was the Carolina Panthers?",
+          "reference": "number one",
+          "answer": "The answer is Fox.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Where was Super Bowl 50 held?",
+          "reference": "Santa Clara, California.",
+          "answer": "The answer is NFL.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What building from the 19th century was destroyed between the 1950s and 1960s?",
+          "reference": "Leopold Kronenberg Palace",
+          "answer": "The answer is the 19th century.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "In what year did the Tenth Doctor appear in the Sarah Jane series?",
+          "reference": "2009",
+          "answer": "The answer is 2011.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Manning was the number one pick in which draft?",
+          "reference": "1998",
+          "answer": "The answer is two.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "When was John Gallagher born?",
+          "reference": "1919",
+          "answer": "The answer is 20th century.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Where was Tesla hoping to attend classes in Prague?",
+          "reference": "Charles-Ferdinand University",
+          "answer": "The answer is Greek.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "When did Prime Minister Wilson commit to some form of devolved legislature?",
+          "reference": "1974",
+          "answer": "The answer is 1978.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Who produced the illumination for the 1524 Charter that is in the V&A library archive?",
+          "reference": "Lucas Horenbout",
+          "answer": "The answer is the library.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Which team won Super Bowl 50.",
+          "reference": "Denver Broncos",
+          "answer": "The answer is NFL.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What was the theme of Super Bowl 50?",
+          "reference": "\"golden anniversary\"",
+          "answer": "The answer is NFL.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What social construct did Huguenot refugees in Canterbury practice?",
+          "reference": "economic separation",
+          "answer": "The answer is the indigenous population.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Where was Parliament temporarily relocated to in May of 2000?",
+          "reference": "former Strathclyde Regional Council debating chamber in Glasgow",
+          "answer": "The answer is Edinburgh.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Where were Luther's hymns included?",
+          "reference": "early Lutheran hymnals",
+          "answer": "The answer is Lutheran.",
+          "f1": 0.5,
+          "exact_match": false
+        },
+        {
+          "question": "Unsurprisingly, the mujahideen's victory against the Soviets in the 1980s failed to produce what?",
+          "reference": "justice and prosperity",
+          "answer": "The answer is the Soviet Union.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Who set up what became the Second Polish Republic?",
+          "reference": "underground leader Pi\u0142sudski",
+          "answer": "The answer is Russia.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Who analyzed Tesla's belongings?",
+          "reference": "John G. Trump",
+          "answer": "The answer is FBI.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What did a survey of North American Lutherans find that Lutherans felt about Jews compared to other minority groups?",
+          "reference": "least prejudiced",
+          "answer": "The answer is 1970.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What is the Saxon Garden in Polish?",
+          "reference": "Ogr\u00f3d Saski",
+          "answer": "The answer is Saxon.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What theatre was the best example of \"Polish monumental theatre\"?",
+          "reference": "Wojciech Bogus\u0142awski Theatre",
+          "answer": "The answer is Saxon.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "In what treatment are nonconservative and conservative forces described?",
+          "reference": "statistical mechanics",
+          "answer": "The answer is microscopic.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What is the universal band that digital recievers will receive free to air channels on?",
+          "reference": "Ku band",
+          "answer": "The answer is CAMs.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What style of lace is erroneously believed by some to have Huguenot influence?",
+          "reference": "'Bucks Point'",
+          "answer": "The answer is the 18th century.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How many granal thylakoids can be in each granum?",
+          "reference": "anywhere from two to a hundred",
+          "answer": "The answer is two.",
+          "f1": 0.5,
+          "exact_match": false
+        },
+        {
+          "question": "What is the guidebook for local churches and pastors?",
+          "reference": "The Book of Discipline",
+          "answer": "The answer is a board.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Which famous Indian practiced civil disobedience?",
+          "reference": "Gandhi",
+          "answer": "The answer is the author.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How many times a year does The Council meet?",
+          "reference": "twice a year",
+          "answer": "The answer is nine.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What right do private schools have that public schools don't?",
+          "reference": "to select their students",
+          "answer": "The answer is private schools.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What was the one linear HD channel Virgin Media carried from November 2006 to July 2009?",
+          "reference": "BBC HD",
+          "answer": "The answer is HDTV.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Purpose of Telnet ",
+          "reference": "making ARPANET technology public",
+          "answer": "The answer is 1973.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "When was the article published?",
+          "reference": "20 December 1914",
+          "answer": "The answer is 1914.",
+          "f1": 0.5,
+          "exact_match": false
+        },
+        {
+          "question": "How do bills pass through Parliament?",
+          "reference": "in a number of stages",
+          "answer": "The answer is a number of.",
+          "f1": 0.8,
+          "exact_match": false
+        },
+        {
+          "question": "Who was Louis XIV's main rival?",
+          "reference": "William III of Orange",
+          "answer": "The answer is King of England.",
+          "f1": 0.2857142857142857,
+          "exact_match": false
+        },
+        {
+          "question": "Where are pyrenoids found?",
+          "reference": "The chloroplasts of some hornworts and algae",
+          "answer": "The answer is mechanisms.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Who did the Broncos beat tp become the AFC champions?",
+          "reference": "New England Patriots",
+          "answer": "The answer is The Broncos.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Who designed the Scottish Parliament building?",
+          "reference": "Enric Miralles",
+          "answer": "The answer is Garden.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Who sacked Cam Newton at the end of the half?",
+          "reference": "DeMarcus Ware",
+          "answer": "The answer is Danny.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Who makes up the Student Government?",
+          "reference": "graduate and undergraduate students",
+          "answer": "The answer is The University of Chicago.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "The V&A is looking to open a branded gallery in which city in Scotland?",
+          "reference": "Dundee",
+          "answer": "The answer is the city's.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "When was the most recent Super Bowl hosted in the South Florida/Miami area?",
+          "reference": "2010",
+          "answer": "The answer is 1985.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "In Antigone, who was the target of civil disobedience?",
+          "reference": "Creon, the current King of Thebes",
+          "answer": "The answer is one.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How many museums are in Warsaw?",
+          "reference": "60",
+          "answer": "The answer is in the world.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What did the Islamic State proclaim itself in 2014?",
+          "reference": "a caliphate",
+          "answer": "The answer is the world.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "When had the Brotherhood renounced violence as a means of achieving its goals?",
+          "reference": "By the 1970s",
+          "answer": "The answer is the 1970s.",
+          "f1": 1.0,
+          "exact_match": true
+        },
+        {
+          "question": "What was the episode name of Simpson's first Doctor Who score?",
+          "reference": "Planet of Giants",
+          "answer": "The answer is Doctor.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "At this time where was Luther's focus centered?",
+          "reference": "Daniel 8:9\u201312, 23\u201325",
+          "answer": "The answer is 1521.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Where did Turabi place students sympathetic to his views?",
+          "reference": "university and military academy",
+          "answer": "The answer is Sudan.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What nationality is the band Coldplay?",
+          "reference": "British",
+          "answer": "The answer is Coldplay.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How many days was the 1996 film shown ahead of the BBC showing?",
+          "reference": "15 days",
+          "answer": "The answer is two.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How has civil disobedience evolved in current times?",
+          "reference": "code-word describing the activities of muggers, arsonists, draft evaders",
+          "answer": "The answer is federal.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Along with the American Institute of Electrical Engineers what other institute eventually became the IEEE?",
+          "reference": "the Institute of Radio Engineers",
+          "answer": "The answer is the Institute.",
+          "f1": 0.4,
+          "exact_match": false
+        },
+        {
+          "question": "Who came up with the concept that falling objects fell at the same speed regardless of weight?",
+          "reference": "Galileo",
+          "answer": "The answer is the surface of the Earth.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How quick was the effect of Luther's preaching?",
+          "reference": "immediate",
+          "answer": "The answer is the sixth.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How many interceptions did Aqib Talib have for the regular season?",
+          "reference": "three.",
+          "answer": "The answer is two.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How did Luther express the destruction?",
+          "reference": "the devil's work",
+          "answer": "The answer is the nobles.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How do both chloroplast membranes compare to cyanobacterium's original double membranes?",
+          "reference": "homologous",
+          "answer": "The answer is cyanobacteria.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What was the name of the set top box manufacturer that BSkyB was having issues with?",
+          "reference": "Thomson",
+          "answer": "The answer is HDTV.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What event was the worst example of Huguenot persecution?",
+          "reference": "St. Bartholomew's Day massacre",
+          "answer": "The answer is France.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What was the name of the Doctor Who special created for Comic Relief?",
+          "reference": "Doctor Who and the Curse of Fatal Death",
+          "answer": "The answer is Jonathan.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What Doctor Who story from 1970 is available on Blu-ray?",
+          "reference": "Spearhead from Space",
+          "answer": "The answer is BBC.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Where did two of Triton's daughters set out on a journey through?",
+          "reference": "depths of the oceans and seas",
+          "answer": "The answer is Copenhagen.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Who contends that Luther did not intend to oppose the church?",
+          "reference": "Hans Hillerbrand",
+          "answer": "The answer is the wealth.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What cataloging system was used by the National Art Library from the 1980s to the 1990s?",
+          "reference": "MODES",
+          "answer": "The answer is the 1980s.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How many geomorphologic formations is Warsaw on?",
+          "reference": "two",
+          "answer": "The answer is two.",
+          "f1": 1.0,
+          "exact_match": true
+        },
+        {
+          "question": "How many people attended the funeral?",
+          "reference": "two thousand",
+          "answer": "The answer is two.",
+          "f1": 0.6666666666666666,
+          "exact_match": false
+        },
+        {
+          "question": "What day was the game played on?",
+          "reference": "February 7, 2016",
+          "answer": "The answer is NFL.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What did the particle do to Tesla?",
+          "reference": "physically strike him",
+          "answer": "The answer is a sharp.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "When is the last time a fumble return touchdown happened in a Super Bowl?",
+          "reference": "Super Bowl XXVIII",
+          "answer": "The answer is the end of the 1993 season.",
+          "f1": 1.0,
+          "exact_match": true
+        },
+        {
+          "question": "What is the annual construction industry revenue in 2014?",
+          "reference": "$960 billion",
+          "answer": "The answer is 200,000.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "An illustrated, paraphrased version of this appeared when?",
+          "reference": "1487",
+          "answer": "The answer is the Bible.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What 2015 NFL team one the AFC playoff?",
+          "reference": "Denver Broncos",
+          "answer": "The answer is NFL.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "At what degree are the pistons of a two-cylinder compound connected to the cranks?",
+          "reference": "90",
+          "answer": "The answer is three.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How much did Tesla weigh?",
+          "reference": "142 pounds",
+          "answer": "The answer is 6.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What is used to estimate emissions?",
+          "reference": "default emission factors",
+          "answer": "The answer is The IPCC.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What became the foundation of the Reformation?",
+          "reference": "Christ and His salvation",
+          "answer": "The answer is the Reformation.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What BBC radio station will carry the game in the United Kingdom?",
+          "reference": "BBC Radio 5",
+          "answer": "The answer is BBC.",
+          "f1": 0.5,
+          "exact_match": false
+        },
+        {
+          "question": "What time of day did these reformed supposedly gather to engage in Huguenot rituals?",
+          "reference": "night",
+          "answer": "The answer is the ghost.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "When was the University of Chicago established?",
+          "reference": "1890",
+          "answer": "The answer is four.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "At what angle were the groups of pistons set in relation to one another in a 4-cylinder compound?",
+          "reference": "90",
+          "answer": "The answer is three.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Where did France win a war in the 1950's",
+          "reference": "Algeria",
+          "answer": "The answer is World War II.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Compounding was not popular in the construction of what machines?",
+          "reference": "railway locomotives",
+          "answer": "The answer is universal.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What does a writer for the International Crisis Group think the concept of political Islam is a creation of?",
+          "reference": "Americans",
+          "answer": "The answer is a historical.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What is Victoria's largest non-Christian religion?",
+          "reference": "Buddhism",
+          "answer": "The answer is religious.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How many full time teachers does Victoria have?",
+          "reference": "63,519",
+          "answer": "The answer is 61.",
+          "f1": 0.0,
+          "exact_match": false
+        }
+      ]
+    },
+    "gpt": {
+      "f1": 0.16989087301587302,
+      "exact_match": 0.08333333333333333,
+      "examples": [
+        {
+          "question": "when did the English High court find Microsoft's use of the term \"SkyDrive\" infringed on Sky's right?",
+          "reference": "July 2013",
+          "answer": "The answer is Microsoft.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What cancels our guilt and empowers us to resist the power of sin and to fully love God and neighbor?",
+          "reference": "justifying grace",
+          "answer": "The answer is it can be one transforming moment.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Where is the Congress Hall located?",
+          "reference": "in the Palace of Culture and Science",
+          "answer": "The answer is Festival Warsaw.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What did Luther use as accompaniment to his hymns?",
+          "reference": "lute",
+          "answer": "The answer is Psalm 46.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Of what was the Diet of Worms an assembly? ",
+          "reference": "estates of the Holy Roman Empire",
+          "answer": "The answer is the Holy Roman Empire.",
+          "f1": 0.75,
+          "exact_match": false
+        },
+        {
+          "question": "What animals did Tesla care for?",
+          "reference": "pigeons",
+          "answer": "The answer is Tesla.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What part of the UMC calls for its bishops to uphold opposition to capital punishment?",
+          "reference": "The General Conference",
+          "answer": "The answer is mental and emotional.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What type of animal did onlookers claim was piloting the boat?",
+          "reference": "monkey",
+          "answer": "The answer is radio-controlled torpedo.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How much money did John Jacob Astor IV provide Tesla with?",
+          "reference": "$100,000",
+          "answer": "The answer is $100,000.",
+          "f1": 1.0,
+          "exact_match": true
+        },
+        {
+          "question": "What is the full name of the ASER?",
+          "reference": "Annual Status of Education Report",
+          "answer": "The answer is The Annual Status of Education.",
+          "f1": 0.8888888888888888,
+          "exact_match": false
+        },
+        {
+          "question": "What type of power was displayed at the World's fair by Westinghouse and Tesla?",
+          "reference": "AC power",
+          "answer": "The answer is fully integrated.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What natural phenomenon did Tesla create artificially? ",
+          "reference": "lightning",
+          "answer": "The answer is Cripple Creek.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What seed was the Carolina Panthers?",
+          "reference": "number one",
+          "answer": "The answer is Super Bowl.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Where was Super Bowl 50 held?",
+          "reference": "Santa Clara, California.",
+          "answer": "The answer is Super Bowl.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What building from the 19th century was destroyed between the 1950s and 1960s?",
+          "reference": "Leopold Kronenberg Palace",
+          "answer": "The answer is PRL.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "In what year did the Tenth Doctor appear in the Sarah Jane series?",
+          "reference": "2009",
+          "answer": "The answer is 2011.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Manning was the number one pick in which draft?",
+          "reference": "1998",
+          "answer": "The answer is Denver.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "When was John Gallagher born?",
+          "reference": "1919",
+          "answer": "The answer is 20th century.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Where was Tesla hoping to attend classes in Prague?",
+          "reference": "Charles-Ferdinand University",
+          "answer": "The answer is Czech.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "When did Prime Minister Wilson commit to some form of devolved legislature?",
+          "reference": "1974",
+          "answer": "The answer is 1974.",
+          "f1": 1.0,
+          "exact_match": true
+        },
+        {
+          "question": "Who produced the illumination for the 1524 Charter that is in the V&A library archive?",
+          "reference": "Lucas Horenbout",
+          "answer": "The answer is Saint Denis.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Which team won Super Bowl 50.",
+          "reference": "Denver Broncos",
+          "answer": "The answer is Super Bowl.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What was the theme of Super Bowl 50?",
+          "reference": "\"golden anniversary\"",
+          "answer": "The answer is Super Bowl.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What social construct did Huguenot refugees in Canterbury practice?",
+          "reference": "economic separation",
+          "answer": "The answer is Walloons.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Where was Parliament temporarily relocated to in May of 2000?",
+          "reference": "former Strathclyde Regional Council debating chamber in Glasgow",
+          "answer": "The answer is Strathclyde Regional Council.",
+          "f1": 0.6666666666666666,
+          "exact_match": false
+        },
+        {
+          "question": "Where were Luther's hymns included?",
+          "reference": "early Lutheran hymnals",
+          "answer": "The answer is Lutheran.",
+          "f1": 0.5,
+          "exact_match": false
+        },
+        {
+          "question": "Unsurprisingly, the mujahideen's victory against the Soviets in the 1980s failed to produce what?",
+          "reference": "justice and prosperity",
+          "answer": "The answer is roughly 80% of Afghanistan.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Who set up what became the Second Polish Republic?",
+          "reference": "underground leader Pi\u0142sudski",
+          "answer": "The answer is the eastern outskirts of the city.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Who analyzed Tesla's belongings?",
+          "reference": "John G. Trump",
+          "answer": "The answer is Tesla.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What did a survey of North American Lutherans find that Lutherans felt about Jews compared to other minority groups?",
+          "reference": "least prejudiced",
+          "answer": "The answer is Lutherans.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What is the Saxon Garden in Polish?",
+          "reference": "Ogr\u00f3d Saski",
+          "answer": "The answer is Saxon Garden.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What theatre was the best example of \"Polish monumental theatre\"?",
+          "reference": "Wojciech Bogus\u0142awski Theatre",
+          "answer": "The answer is Melodram.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "In what treatment are nonconservative and conservative forces described?",
+          "reference": "statistical mechanics",
+          "answer": "The answer is nonconservative forces.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What is the universal band that digital recievers will receive free to air channels on?",
+          "reference": "Ku band",
+          "answer": "The answer is the user's rights to use the card.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What style of lace is erroneously believed by some to have Huguenot influence?",
+          "reference": "'Bucks Point'",
+          "answer": "The answer is Huguenot lacemakers.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How many granal thylakoids can be in each granum?",
+          "reference": "anywhere from two to a hundred",
+          "answer": "The answer is two to a hundred thylakoids.",
+          "f1": 0.8571428571428571,
+          "exact_match": false
+        },
+        {
+          "question": "What is the guidebook for local churches and pastors?",
+          "reference": "The Book of Discipline",
+          "answer": "The answer is board of trustees.",
+          "f1": 0.3333333333333333,
+          "exact_match": false
+        },
+        {
+          "question": "Which famous Indian practiced civil disobedience?",
+          "reference": "Gandhi",
+          "answer": "The answer is Gandhi.",
+          "f1": 1.0,
+          "exact_match": true
+        },
+        {
+          "question": "How many times a year does The Council meet?",
+          "reference": "twice a year",
+          "answer": "The answer is twice a year.",
+          "f1": 1.0,
+          "exact_match": true
+        },
+        {
+          "question": "What right do private schools have that public schools don't?",
+          "reference": "to select their students",
+          "answer": "The answer is non-governmental.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What was the one linear HD channel Virgin Media carried from November 2006 to July 2009?",
+          "reference": "BBC HD",
+          "answer": "The answer is HD.",
+          "f1": 0.6666666666666666,
+          "exact_match": false
+        },
+        {
+          "question": "Purpose of Telnet ",
+          "reference": "making ARPANET technology public",
+          "answer": "The answer is Telenet.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "When was the article published?",
+          "reference": "20 December 1914",
+          "answer": "The answer is 1914.",
+          "f1": 0.5,
+          "exact_match": false
+        },
+        {
+          "question": "How do bills pass through Parliament?",
+          "reference": "in a number of stages",
+          "answer": "The answer is ministers in the governing party.",
+          "f1": 0.25,
+          "exact_match": false
+        },
+        {
+          "question": "Who was Louis XIV's main rival?",
+          "reference": "William III of Orange",
+          "answer": "The answer is Dutch Republic.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Where are pyrenoids found?",
+          "reference": "The chloroplasts of some hornworts and algae",
+          "answer": "The answer is the pyrenoids.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Who did the Broncos beat tp become the AFC champions?",
+          "reference": "New England Patriots",
+          "answer": "The answer is Pittsburgh Steelers.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Who designed the Scottish Parliament building?",
+          "reference": "Enric Miralles",
+          "answer": "The answer is Elizabeth II.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Who sacked Cam Newton at the end of the half?",
+          "reference": "DeMarcus Ware",
+          "answer": "The answer is DeMarcus Ware.",
+          "f1": 1.0,
+          "exact_match": true
+        },
+        {
+          "question": "Who makes up the Student Government?",
+          "reference": "graduate and undergraduate students",
+          "answer": "The answer is University of Chicago Scavenger.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "The V&A is looking to open a branded gallery in which city in Scotland?",
+          "reference": "Dundee",
+          "answer": "The answer is V&A Dundee.",
+          "f1": 0.6666666666666666,
+          "exact_match": false
+        },
+        {
+          "question": "When was the most recent Super Bowl hosted in the South Florida/Miami area?",
+          "reference": "2010",
+          "answer": "The answer is 1985.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "In Antigone, who was the target of civil disobedience?",
+          "reference": "Creon, the current King of Thebes",
+          "answer": "The answer is Sophocles.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How many museums are in Warsaw?",
+          "reference": "60",
+          "answer": "The answer is the most prestigious.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What did the Islamic State proclaim itself in 2014?",
+          "reference": "a caliphate",
+          "answer": "The answer is Afghanistan.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "When had the Brotherhood renounced violence as a means of achieving its goals?",
+          "reference": "By the 1970s",
+          "answer": "The answer is 1966.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What was the episode name of Simpson's first Doctor Who score?",
+          "reference": "Planet of Giants",
+          "answer": "The answer is Talons of Weng-Chiang.",
+          "f1": 0.2857142857142857,
+          "exact_match": false
+        },
+        {
+          "question": "At this time where was Luther's focus centered?",
+          "reference": "Daniel 8:9\u201312, 23\u201325",
+          "answer": "The answer is 1521.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Where did Turabi place students sympathetic to his views?",
+          "reference": "university and military academy",
+          "answer": "The answer is Hassan al-Turabi.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What nationality is the band Coldplay?",
+          "reference": "British",
+          "answer": "The answer is Super Bowl XLVII.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How many days was the 1996 film shown ahead of the BBC showing?",
+          "reference": "15 days",
+          "answer": "The answer is two days.",
+          "f1": 0.5,
+          "exact_match": false
+        },
+        {
+          "question": "How has civil disobedience evolved in current times?",
+          "reference": "code-word describing the activities of muggers, arsonists, draft evaders",
+          "answer": "The answer is in modern times.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Along with the American Institute of Electrical Engineers what other institute eventually became the IEEE?",
+          "reference": "the Institute of Radio Engineers",
+          "answer": "The answer is IEEE.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Who came up with the concept that falling objects fell at the same speed regardless of weight?",
+          "reference": "Galileo",
+          "answer": "The answer is celestial objects.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How quick was the effect of Luther's preaching?",
+          "reference": "immediate",
+          "answer": "The answer is through divine mercy.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How many interceptions did Aqib Talib have for the regular season?",
+          "reference": "three.",
+          "answer": "The answer is two.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How did Luther express the destruction?",
+          "reference": "the devil's work",
+          "answer": "The answer is his return to Wittenberg.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How do both chloroplast membranes compare to cyanobacterium's original double membranes?",
+          "reference": "homologous",
+          "answer": "The answer is vesicle.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What was the name of the set top box manufacturer that BSkyB was having issues with?",
+          "reference": "Thomson",
+          "answer": "The answer is BSkyB.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What event was the worst example of Huguenot persecution?",
+          "reference": "St. Bartholomew's Day massacre",
+          "answer": "The answer is the St.",
+          "f1": 0.3333333333333333,
+          "exact_match": false
+        },
+        {
+          "question": "What was the name of the Doctor Who special created for Comic Relief?",
+          "reference": "Doctor Who and the Curse of Fatal Death",
+          "answer": "The answer is Doctor Who.",
+          "f1": 0.4444444444444444,
+          "exact_match": false
+        },
+        {
+          "question": "What Doctor Who story from 1970 is available on Blu-ray?",
+          "reference": "Spearhead from Space",
+          "answer": "The answer is Blu-ray.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Where did two of Triton's daughters set out on a journey through?",
+          "reference": "depths of the oceans and seas",
+          "answer": "The answer is Warszowa.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Who contends that Luther did not intend to oppose the church?",
+          "reference": "Hans Hillerbrand",
+          "answer": "The answer is The Ninety-Five.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What cataloging system was used by the National Art Library from the 1980s to the 1990s?",
+          "reference": "MODES",
+          "answer": "The answer is the Victoria and Albert Museum.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How many geomorphologic formations is Warsaw on?",
+          "reference": "two",
+          "answer": "The answer is two.",
+          "f1": 1.0,
+          "exact_match": true
+        },
+        {
+          "question": "How many people attended the funeral?",
+          "reference": "two thousand",
+          "answer": "The answer is two thousand people.",
+          "f1": 1.0,
+          "exact_match": true
+        },
+        {
+          "question": "What day was the game played on?",
+          "reference": "February 7, 2016",
+          "answer": "The answer is Super Bowl.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What did the particle do to Tesla?",
+          "reference": "physically strike him",
+          "answer": "The answer is tube.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "When is the last time a fumble return touchdown happened in a Super Bowl?",
+          "reference": "Super Bowl XXVIII",
+          "answer": "The answer is 3rd-and-10.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What is the annual construction industry revenue in 2014?",
+          "reference": "$960 billion",
+          "answer": "The answer is Census Bureau.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "An illustrated, paraphrased version of this appeared when?",
+          "reference": "1487",
+          "answer": "The answer is 1294.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What 2015 NFL team one the AFC playoff?",
+          "reference": "Denver Broncos",
+          "answer": "The answer is Super Bowl.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "At what degree are the pistons of a two-cylinder compound connected to the cranks?",
+          "reference": "90",
+          "answer": "The answer is Vauclain.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How much did Tesla weigh?",
+          "reference": "142 pounds",
+          "answer": "The answer is 6 feet 2 inches.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What is used to estimate emissions?",
+          "reference": "default emission factors",
+          "answer": "The answer is the Data Distribution Centre.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What became the foundation of the Reformation?",
+          "reference": "Christ and His salvation",
+          "answer": "The answer is sale of indulgences.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What BBC radio station will carry the game in the United Kingdom?",
+          "reference": "BBC Radio 5",
+          "answer": "The answer is Sports Extra.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What time of day did these reformed supposedly gather to engage in Huguenot rituals?",
+          "reference": "night",
+          "answer": "The answer is Huguon.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "When was the University of Chicago established?",
+          "reference": "1890",
+          "answer": "The answer is 1890.",
+          "f1": 1.0,
+          "exact_match": true
+        },
+        {
+          "question": "At what angle were the groups of pistons set in relation to one another in a 4-cylinder compound?",
+          "reference": "90",
+          "answer": "The answer is three cranks.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "Where did France win a war in the 1950's",
+          "reference": "Algeria",
+          "answer": "The answer is Algeria independence.",
+          "f1": 0.6666666666666666,
+          "exact_match": false
+        },
+        {
+          "question": "Compounding was not popular in the construction of what machines?",
+          "reference": "railway locomotives",
+          "answer": "The answer is the loading gauge.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What does a writer for the International Crisis Group think the concept of political Islam is a creation of?",
+          "reference": "Americans",
+          "answer": "The answer is Islam.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "What is Victoria's largest non-Christian religion?",
+          "reference": "Buddhism",
+          "answer": "The answer is Christian.",
+          "f1": 0.0,
+          "exact_match": false
+        },
+        {
+          "question": "How many full time teachers does Victoria have?",
+          "reference": "63,519",
+          "answer": "The answer is 540,800.",
+          "f1": 0.0,
+          "exact_match": false
+        }
+      ]
+    }
+  }
+}

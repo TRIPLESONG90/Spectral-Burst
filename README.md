@@ -26,6 +26,21 @@ The experiments show that simple FFT-based spectral mixing can reduce CPU forwar
 
 ## Latest runnable experiment
 
+### Chat with a Causal Spectral checkpoint
+
+From the repository root, with PyTorch and the local benchmark checkpoints available:
+
+```bash
+python3 -m pip install tokenizers==0.21.4
+python3 spectral_chat.py
+```
+
+The chat opens the most recently saved Causal Spectral `*.best.pt` in `results/` with its sibling `settings.json` and `tokenizer.json`. It displays the selected checkpoint and training step at startup and uses CUDA when available. Try an English prompt. The WikiText-2 checkpoint generates text continuations and can produce off-topic replies.
+
+Use `/reset` to clear the conversation and `/exit` to close it. Use `--prompt "What do you know about Mars?"` for a single reply or `--checkpoint PATH` to open a specific snapshot with its original settings and tokenizer.
+
+### Token readout experiment
+
 ```bash
 cd experiments/spectral_token_readout_lab
 python -m pip install -r requirements.txt

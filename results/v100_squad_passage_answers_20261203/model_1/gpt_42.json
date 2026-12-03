@@ -1,0 +1,1592 @@
+{
+  "source": "results/v100_wikitext2_gpt_147s_20261203/gpt_42.last.pt",
+  "model": "gpt",
+  "before": {
+    "validation_response_bits": 12.063261032104492,
+    "test_response_bits": 12.073946952819824,
+    "examples": [
+      {
+        "question": "when did the English High court find Microsoft's use of the term \"SkyDrive\" infringed on Sky's right?",
+        "reference": "July 2013",
+        "answer": "to the right of the church . \" \n = = = = 2012 = = = = \n The first of the second centuries , which was the first time",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What cancels our guilt and empowers us to resist the power of sin and to fully love God and neighbor?",
+        "reference": "justifying grace",
+        "answer": ". \n = = = = Response to the Church = = = = \n The Church of Scientology 's Church , a group of Catholic , and the",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Where is the Congress Hall located?",
+        "reference": "in the Palace of Culture and Science",
+        "answer": ", as well as being a display of the Society of the Society of the Society of the Society of the Society of the Society",
+        "reference_token_f1": 0.09090909090909091,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What did Luther use as accompaniment to his hymns?",
+        "reference": "lute",
+        "answer": ". \n = = = Posthumously and early life = = = \n In 1818 , as a result of the death of his wife , Henry",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Of what was the Diet of Worms an assembly? ",
+        "reference": "estates of the Holy Roman Empire",
+        "answer": ", the newer of the campaign . \n = = = Post @-@ war = = = \n The first of the campaign to be the first of the campaign ,",
+        "reference_token_f1": 0.19047619047619047,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What animals did Tesla care for?",
+        "reference": "pigeons",
+        "answer": ". \n = = = Post @-@ warning career = = = \n In the early years of the early years , Tonya was the first time that he",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What part of the UMC calls for its bishops to uphold opposition to capital punishment?",
+        "reference": "The General Conference",
+        "answer": ". \n = = = = Response to the Church = = = = \n The Church of England did not approve of the Church of England , but",
+        "reference_token_f1": 0.2,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What type of animal did onlookers claim was piloting the boat?",
+        "reference": "monkey",
+        "answer": "town . \n = = = Post @-@ war career = = = \n In 1918 , the National Institute of Technology and the Organization",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "How much money did John Jacob Astor IV provide Tesla with?",
+        "reference": "$100,000",
+        "answer": ". \n = = = = Rio de Janeiro bought the entirety of the campaign , and was the first of the campaign in the history of",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What is the full name of the ASER?",
+        "reference": "Annual Status of Education Report",
+        "answer": ". \n = = = = Religion = = = = \n In the late 19th century , the AOCPA became the first @-@",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What type of power was displayed at the World's fair by Westinghouse and Tesla?",
+        "reference": "AC power",
+        "answer": "town . The newly created Type 940 , the first time it was the first time it was the first time it would be the first",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What natural phenomenon did Tesla create artificially? ",
+        "reference": "lightning",
+        "answer": "to the public . \n = = = = Relations = = = \n The first of these areas in the region , as well as in the early years",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What seed was the Carolina Panthers?",
+        "reference": "number one",
+        "answer": ". \n = = = = \n The game was first named to the PCAP in the PCAP in 1990 . The PSP version",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Where was Super Bowl 50 held?",
+        "reference": "Santa Clara, California.",
+        "answer": ", with the exception of the International Symphony Game Bowl . \n = = = Season standings = = = \n The game 's",
+        "reference_token_f1": 0.14285714285714285,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What building from the 19th century was destroyed between the 1950s and 1960s?",
+        "reference": "Leopold Kronenberg Palace",
+        "answer": ". \n = = = = Secondary construction = = = \n In 1989 , the Eastern Bay Link Road was the first to reachable and the",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "In what year did the Tenth Doctor appear in the Sarah Jane series?",
+        "reference": "2009",
+        "answer": "to be the second most @-@ watched series . \n = = = 2012 : The Family Jewels ( 2010 ) = = = \n In 2011 ,",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Manning was the number one pick in which draft?",
+        "reference": "1998",
+        "answer": "to the end of the year . The game was the fourth most @-@ watched program of the previous year . \n = = = = 2012 = = = =",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "When was John Gallagher born?",
+        "reference": "1919",
+        "answer": ", as well as the slide of the slide , and the slide of the country . \n = = = Post @-@ war period = = =",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Where was Tesla hoping to attend classes in Prague?",
+        "reference": "Charles-Ferdinand University",
+        "answer": ". \n = = = = 1888 : = = = = \n In 1881 , a brief campaign of Washington 's life , a year later",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "When did Prime Minister Wilson commit to some form of devolved legislature?",
+        "reference": "1974",
+        "answer": ". \n = = = = In 1978 = = = = \n In the early 1990s , the monarch 's first attempt to be the first of",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Who produced the illumination for the 1524 Charter that is in the V&A library archive?",
+        "reference": "Lucas Horenbout",
+        "answer": ". \n = = = Relationship = = = \n The first edition of the Assembly 's Magazine was a series of paintings",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Which team won Super Bowl 50.",
+        "reference": "Denver Broncos",
+        "answer": ", and a total of $ 6 @,@ 000 for the rest of the year . \n = = = = 2012 = = = = \n The 2012 season was announced",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What was the theme of Super Bowl 50?",
+        "reference": "\"golden anniversary\"",
+        "answer": ", which had been a disguised version of the game . \n = = = = Religion = = = = \n The first game of the",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What social construct did Huguenot refugees in Canterbury practice?",
+        "reference": "economic separation",
+        "answer": ". \n = = = Early years = = = \n Hugh Ferdinand Massachusetts was a major part of the work",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Where was Parliament temporarily relocated to in May of 2000?",
+        "reference": "former Strathclyde Regional Council debating chamber in Glasgow",
+        "answer": ", as well as a candidate for the House of Commons . \n = = = = Church of England and the Church of England = = = =",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Where were Luther's hymns included?",
+        "reference": "early Lutheran hymnals",
+        "answer": ", a brand of the Low Country , a barometer of 1238 . \n = = = = Charts = = = =",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Unsurprisingly, the mujahideen's victory against the Soviets in the 1980s failed to produce what?",
+        "reference": "justice and prosperity",
+        "answer": ", as well as a campaign of the country . \n = = = = Ru @-@ up = = = = \n In the early 1990s , the first",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Who set up what became the Second Polish Republic?",
+        "reference": "underground leader Pi\u0142sudski",
+        "answer": ". \" \n = = = First World War = = = \n The war began in October 1918 , and after the war began on the war in 1918",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Who analyzed Tesla's belongings?",
+        "reference": "John G. Trump",
+        "answer": "town . \n = = = Post @-@ war = = = \n The first time the company was a series of a television series , and the first of which",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What did a survey of North American Lutherans find that Lutherans felt about Jews compared to other minority groups?",
+        "reference": "least prejudiced",
+        "answer": "ts . In 1978 , he was a member of the Order of the Labour Party , a member of the Free State Society .",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What is the Saxon Garden in Polish?",
+        "reference": "Ogr\u00f3d Saski",
+        "answer": ", and the first of a series of events in the same year were the most popular series . \n = = = Post @-@ war = = = \n The first",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What theatre was the best example of \"Polish monumental theatre\"?",
+        "reference": "Wojciech Bogus\u0142awski Theatre",
+        "answer": ", \" Theatre of Works , and the Welsh as well as the most popular musicians of the early 20th century . \" \n =",
+        "reference_token_f1": 0.10526315789473684,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "In what treatment are nonconservative and conservative forces described?",
+        "reference": "statistical mechanics",
+        "answer": "to be the most important role in the war . \n = = = = Religion = = = = \n The first and most commonly conserv",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What is the universal band that digital recievers will receive free to air channels on?",
+        "reference": "Ku band",
+        "answer": ". \n = = = Subsequent = = = \n The Skye Promotion Puerto , a series of events in the",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What style of lace is erroneously believed by some to have Huguenot influence?",
+        "reference": "'Bucks Point'",
+        "answer": ". \n = = = Biography = = = \n In 1818 , the Romantico Remiary was a patron of the",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "How many granal thylakoids can be in each granum?",
+        "reference": "anywhere from two to a hundred",
+        "answer": ". \n = = = Data = = = \n The first entry in the early 20th century was the first to reach tropical storm . It was the",
+        "reference_token_f1": 0.1111111111111111,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What is the guidebook for local churches and pastors?",
+        "reference": "The Book of Discipline",
+        "answer": "to the church 's . The church 's mastery of the church 's power , which is the most recent example of a candidate",
+        "reference_token_f1": 0.1,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Which famous Indian practiced civil disobedience?",
+        "reference": "Gandhi",
+        "answer": ", and the latter was a disgrace of the country . \n = = = Publication history = = = \n In the early 1940s of 194",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "How many times a year does The Council meet?",
+        "reference": "twice a year",
+        "answer": ". \n = = = = Religion = = = = \n The first of these events , however , did not approve of the dissolution of",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What right do private schools have that public schools don't?",
+        "reference": "to select their students",
+        "answer": ", and that the choirs of the choirs would be the choirs . \n = = = = Information = = = =",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What was the one linear HD channel Virgin Media carried from November 2006 to July 2009?",
+        "reference": "BBC HD",
+        "answer": ". \n = = = Posthumously and publication = = = \n The original alienation of the Virgin Mary , a man , was officially",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Purpose of Telnet ",
+        "reference": "making ARPANET technology public",
+        "answer": "town . \n = = = = Publications = = = = \n In 1988 , AT & TRO was created in 1988 by",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "When was the article published?",
+        "reference": "20 December 1914",
+        "answer": ". The campaign 's general campaign resulted in the campaign 's first attempt to be the first of the campaign , but the campaign was a long @-@ time",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "How do bills pass through Parliament?",
+        "reference": "in a number of stages",
+        "answer": "to the laws . \n = = = = = \n The first legislature of the law = = = \n The first Parliament Act , with the",
+        "reference_token_f1": 0.15384615384615385,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Who was Louis XIV's main rival?",
+        "reference": "William III of Orange",
+        "answer": ". \n = = = First of the campaign = = = \n In 1628 , the campaign was a member of the Order of the Royal Society",
+        "reference_token_f1": 0.11764705882352941,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Where are pyrenoids found?",
+        "reference": "The chloroplasts of some hornworts and algae",
+        "answer": ". \" \n = = = Biology = = = \n Condoms are generally considered a scientific , with a number of pupils and",
+        "reference_token_f1": 0.23529411764705882,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Who did the Broncos beat tp become the AFC champions?",
+        "reference": "New England Patriots",
+        "answer": ". \n = = = = Bowl = = = = \n The most successful game of the season was the first time in the game , which was a pot",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Who designed the Scottish Parliament building?",
+        "reference": "Enric Miralles",
+        "answer": "to the church . The new buildings of the church were built in the early years of the early years . The church 's main church was built in the early",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Who sacked Cam Newton at the end of the half?",
+        "reference": "DeMarcus Ware",
+        "answer": ". \n = = = Post @-@ war = = = \n The following campaign , Darden was a turning point in the second half of the campaign ,",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Who makes up the Student Government?",
+        "reference": "graduate and undergraduate students",
+        "answer": ", and a few days later , the university 's president of the National Library . \n = = = Campus = = = \n The",
+        "reference_token_f1": 0.13333333333333333,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "The V&A is looking to open a branded gallery in which city in Scotland?",
+        "reference": "Dundee",
+        "answer": "to the city . \n = = = = \n The city of Kuwait ( born August ) = = = \n Kuwait ,",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "When was the most recent Super Bowl hosted in the South Florida/Miami area?",
+        "reference": "2010",
+        "answer": ", the team 's longest @-@ time save . \n = = = = 2012 = = = = \n The 2011 season was announced on November 13 ,",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "In Antigone, who was the target of civil disobedience?",
+        "reference": "Creon, the current King of Thebes",
+        "answer": ", and the fact that the evidence of her work was a mastery of the mission . \n = = = = Response to the public =",
+        "reference_token_f1": 0.10526315789473684,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "How many museums are in Warsaw?",
+        "reference": "60",
+        "answer": ". \n = = = Biography = = = \n In the early years of the war , the first of the war , the Welsh National Museum",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What did the Islamic State proclaim itself in 2014?",
+        "reference": "a caliphate",
+        "answer": ", and in the early 1990s the first and final decade of the season . \n = = = Education = = = \n The history of",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "When had the Brotherhood renounced violence as a means of achieving its goals?",
+        "reference": "By the 1970s",
+        "answer": ", as he was a dislike of the popularity of the campaign . \n = = = = Religion = = = = \n In the early",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What was the episode name of Simpson's first Doctor Who score?",
+        "reference": "Planet of Giants",
+        "answer": ", which was a disguised version of \" Who Am I \" . \n = = = Critical reception = = = \n The episode received mixed",
+        "reference_token_f1": 0.125,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "At this time where was Luther's focus centered?",
+        "reference": "Daniel 8:9\u201312, 23\u201325",
+        "answer": ". \n = = = Post @-@ war years = = = \n The first of these were the most popular campaign of the United States , and the first of the",
+        "reference_token_f1": 0.1,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Where did Turabi place students sympathetic to his views?",
+        "reference": "university and military academy",
+        "answer": "to the public . \n = = = Initiative = = = \n In 1979 , the First World War , the first of the First World War",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What nationality is the band Coldplay?",
+        "reference": "British",
+        "answer": ". \n = = = Music = = = \n The episode was a long @-@ time save of the series 's original American science fiction series ,",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "How many days was the 1996 film shown ahead of the BBC showing?",
+        "reference": "15 days",
+        "answer": ". \n = = = Film = = = \n In the early 1990s , the film had been a critical and commercial success . The following year , the film",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "How has civil disobedience evolved in current times?",
+        "reference": "code-word describing the activities of muggers, arsonists, draft evaders",
+        "answer": "to the public . \n = = = = Religible and effective = = = = \n The first of these men were to be the first of",
+        "reference_token_f1": 0.08695652173913043,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Along with the American Institute of Electrical Engineers what other institute eventually became the IEEE?",
+        "reference": "the Institute of Radio Engineers",
+        "answer": ". The campus was a display of a number of other campuses in the United States , and a few years later , the university 's",
+        "reference_token_f1": 0.09523809523809523,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Who came up with the concept that falling objects fell at the same speed regardless of weight?",
+        "reference": "Galileo",
+        "answer": ". \n = = = = Response to the Earth = = = = \n The first observations of a star , the first of a long time ,",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "How quick was the effect of Luther's preaching?",
+        "reference": "immediate",
+        "answer": ". \n The campaign 's generalizations were to be the first of a second season , with the tenth most of the tenth anniversary of",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "How many interceptions did Aqib Talib have for the regular season?",
+        "reference": "three.",
+        "answer": ". \n = = = Season standings = = = \n Darden was a fast @-@ offensive player who had been in the first round of",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "How did Luther express the destruction?",
+        "reference": "the devil's work",
+        "answer": ". \n = = = Post @-@ war efforts = = = \n In the early years of the campaign , as he had been a long time in his life",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "How do both chloroplast membranes compare to cyanobacterium's original double membranes?",
+        "reference": "homologous",
+        "answer": ", and in the same time the cytoskeletal of the cytogenet , the cytoplasmic",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What was the name of the set top box manufacturer that BSkyB was having issues with?",
+        "reference": "Thomson",
+        "answer": ", as well as being a member of the Week . \n = = = = Boston = = = = \n Boston had been a long",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What event was the worst example of Huguenot persecution?",
+        "reference": "St. Bartholomew's Day massacre",
+        "answer": "time in the early years of the war . \n = = = Post @-@ war period = = = \n In the early years of the war , the war",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What was the name of the Doctor Who special created for Comic Relief?",
+        "reference": "Doctor Who and the Curse of Fatal Death",
+        "answer": ", and in the same year , the DS @-@ Day was a disguised version of the DC Comics . \n = = = Filmography =",
+        "reference_token_f1": 0.2,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What Doctor Who story from 1970 is available on Blu-ray?",
+        "reference": "Spearhead from Space",
+        "answer": ", and in the same year , the series ' first entry in the series . \n = = Plot = = \n The episode was written by series creat",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Where did two of Triton's daughters set out on a journey through?",
+        "reference": "depths of the oceans and seas",
+        "answer": "town . \n = = = Post @-@ war = = = \n The episode was written by series creater and directed by Jennifer Ann and",
+        "reference_token_f1": 0.1,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Who contends that Luther did not intend to oppose the church?",
+        "reference": "Hans Hillerbrand",
+        "answer": "to the church . \n The church 's clergy and power of the church 's power to be the most famous Welsh Marches , and",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What cataloging system was used by the National Art Library from the 1980s to the 1990s?",
+        "reference": "MODES",
+        "answer": ". \n = = = Publications = = = \n The history of artificial intelligence has been built in the early 1990s , and",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "How many geomorphologic formations is Warsaw on?",
+        "reference": "two",
+        "answer": ", and the latter maintains a total of 1 @,@ 000 residents . \n = = = Classification = = = \n The Gulf of Mexico is",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "How many people attended the funeral?",
+        "reference": "two thousand",
+        "answer": ", including the Women 's Fourth Army , which was the first of the first time in the second year of the campaign . The newly created",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What day was the game played on?",
+        "reference": "February 7, 2016",
+        "answer": ". \" The game also occurred in the early 1990s , but did not have been awareness for the game . \" \n = = = Music = =",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What did the particle do to Tesla?",
+        "reference": "physically strike him",
+        "answer": ". \" \n = = = Relations = = = \n In the early 1990s , the organization of the organization of the organization of the",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "When is the last time a fumble return touchdown happened in a Super Bowl?",
+        "reference": "Super Bowl XXVIII",
+        "answer": "to the PCA , which was the fourth @-@ most @-@ watched team ever to win . \n = = = Season standings = = =",
+        "reference_token_f1": 0.11764705882352941,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What is the annual construction industry revenue in 2014?",
+        "reference": "$960 billion",
+        "answer": ", and the first time it was announced on July 2014 . \n = = = Preparations = = = \n In 2011 , the first announced plans to",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "An illustrated, paraphrased version of this appeared when?",
+        "reference": "1487",
+        "answer": ", and the first time the title in the title of the title was a papal version of the title . \n = = = = Religious",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What 2015 NFL team one the AFC playoff?",
+        "reference": "Denver Broncos",
+        "answer": "to the APN 1 / 9 . \n = = = = 2012 = = = \n The 2011 season was announced on October 27 , 2012 , and finished",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "At what degree are the pistons of a two-cylinder compound connected to the cranks?",
+        "reference": "90",
+        "answer": ". \n = = = Publications = = = \n The first and first @-@ degree burning of the moon , and the first and second @-@",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "How much did Tesla weigh?",
+        "reference": "142 pounds",
+        "answer": ". \n = = = 1888 : The Works of the Works of Works ( Works of Works ) = =",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What is used to estimate emissions?",
+        "reference": "default emission factors",
+        "answer": "to the public . \n = = = = Initiations = = = = \n The first of these activities in the U.S. and the",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What became the foundation of the Reformation?",
+        "reference": "Christ and His salvation",
+        "answer": ". \n = = = Posthumously and early life = = = \n In the early 1970s , as well as the political and political scheme",
+        "reference_token_f1": 0.1111111111111111,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What BBC radio station will carry the game in the United Kingdom?",
+        "reference": "BBC Radio 5",
+        "answer": ". \n = = = Post @-@ warm = = = \n The episode was a successfully known for its original broadcast . It was the second most @-@ wat",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What time of day did these reformed supposedly gather to engage in Huguenot rituals?",
+        "reference": "night",
+        "answer": "to the public . \n = = = Relations = = = \n In 1818 , the campaign 's first campaign to be the first of the",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "When was the University of Chicago established?",
+        "reference": "1890",
+        "answer": ", and the university 's College of the University of Florida Atlantic University was the first time in the University of California . The university 's student",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "At what angle were the groups of pistons set in relation to one another in a 4-cylinder compound?",
+        "reference": "90",
+        "answer": ". \n = = = Publications = = = \n The first , first @-@ class battleship , was the first and second most @-@ watched ,",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Where did France win a war in the 1950's",
+        "reference": "Algeria",
+        "answer": "the country . \n = = = First World War = = = \n The first time the war was the first of the war , the first of the war ,",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Compounding was not popular in the construction of what machines?",
+        "reference": "railway locomotives",
+        "answer": ", as well as a series of coaling and a mastery of course . \n = = = = Initial = = = \n In the",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What does a writer for the International Crisis Group think the concept of political Islam is a creation of?",
+        "reference": "Americans",
+        "answer": ", and the \" most recently in the history of the First World \" . \n = = = = Religion = = = = \n The first",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What is Victoria's largest non-Christian religion?",
+        "reference": "Buddhism",
+        "answer": ". \n = = = = Religion = = = = \n The first of these events , including the Church of England , was the first time in",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "How many full time teachers does Victoria have?",
+        "reference": "63,519",
+        "answer": "towns . \n = = = Early life = = = \n In the late 19th century , the school was a private school , and the school was",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      }
+    ],
+    "mean_reference_token_f1": 0.027312013559426574,
+    "reference_exact_match_rate": 0.0,
+    "ends_with_punctuation_rate": 0.010416666666666666
+  },
+  "curve": [
+    {
+      "step": 500,
+      "validation_response_bits": 2.185407876968384,
+      "training_seconds": 13.428379158955067
+    },
+    {
+      "step": 1000,
+      "validation_response_bits": 1.7747551202774048,
+      "training_seconds": 26.59384922683239
+    },
+    {
+      "step": 1500,
+      "validation_response_bits": 1.2907025814056396,
+      "training_seconds": 39.75652531394735
+    },
+    {
+      "step": 2000,
+      "validation_response_bits": 1.010267734527588,
+      "training_seconds": 53.185639231000096
+    },
+    {
+      "step": 2500,
+      "validation_response_bits": 0.8832356333732605,
+      "training_seconds": 66.34863106999546
+    },
+    {
+      "step": 3000,
+      "validation_response_bits": 0.8564680218696594,
+      "training_seconds": 79.8965701260604
+    }
+  ],
+  "after": {
+    "step": 3000,
+    "checkpoint": "results/v100_squad_passage_answers_20261203/model_1/gpt_42.answers.pt",
+    "validation_response_bits": 0.8564680218696594,
+    "test_response_bits": 0.8468441963195801,
+    "examples": [
+      {
+        "question": "when did the English High court find Microsoft's use of the term \"SkyDrive\" infringed on Sky's right?",
+        "reference": "July 2013",
+        "answer": "The answer is the world.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What cancels our guilt and empowers us to resist the power of sin and to fully love God and neighbor?",
+        "reference": "justifying grace",
+        "answer": "The answer is the cross.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Where is the Congress Hall located?",
+        "reference": "in the Palace of Culture and Science",
+        "answer": "The answer is Teatr Warsaw.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What did Luther use as accompaniment to his hymns?",
+        "reference": "lute",
+        "answer": "The answer is psalmil.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Of what was the Diet of Worms an assembly? ",
+        "reference": "estates of the Holy Roman Empire",
+        "answer": "The answer is the Holy Roman Empire.",
+        "reference_token_f1": 0.75,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What animals did Tesla care for?",
+        "reference": "pigeons",
+        "answer": "The answer is tied.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What part of the UMC calls for its bishops to uphold opposition to capital punishment?",
+        "reference": "The General Conference",
+        "answer": "The answer is the poor.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What type of animal did onlookers claim was piloting the boat?",
+        "reference": "monkey",
+        "answer": "The answer is a trapped.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "How much money did John Jacob Astor IV provide Tesla with?",
+        "reference": "$100,000",
+        "answer": "The answer is $100,000.",
+        "reference_token_f1": 1.0,
+        "reference_exact_match": true,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What is the full name of the ASER?",
+        "reference": "Annual Status of Education Report",
+        "answer": "The answer is English.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What type of power was displayed at the World's fair by Westinghouse and Tesla?",
+        "reference": "AC power",
+        "answer": "The answer is a building.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What natural phenomenon did Tesla create artificially? ",
+        "reference": "lightning",
+        "answer": "The answer is the incomts.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What seed was the Carolina Panthers?",
+        "reference": "number one",
+        "answer": "The answer is Super Bowl.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Where was Super Bowl 50 held?",
+        "reference": "Santa Clara, California.",
+        "answer": "The answer is Super Bowl.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What building from the 19th century was destroyed between the 1950s and 1960s?",
+        "reference": "Leopold Kronenberg Palace",
+        "answer": "The answer is the 1960s.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "In what year did the Tenth Doctor appear in the Sarah Jane series?",
+        "reference": "2009",
+        "answer": "The answer is 2011.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Manning was the number one pick in which draft?",
+        "reference": "1998",
+        "answer": "The answer is Denver.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "When was John Gallagher born?",
+        "reference": "1919",
+        "answer": "The answer is 20th century.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Where was Tesla hoping to attend classes in Prague?",
+        "reference": "Charles-Ferdinand University",
+        "answer": "The answer is Czech, another.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "When did Prime Minister Wilson commit to some form of devolved legislature?",
+        "reference": "1974",
+        "answer": "The answer is 1974.",
+        "reference_token_f1": 1.0,
+        "reference_exact_match": true,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Who produced the illumination for the 1524 Charter that is in the V&A library archive?",
+        "reference": "Lucas Horenbout",
+        "answer": "The answer is Writers.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Which team won Super Bowl 50.",
+        "reference": "Denver Broncos",
+        "answer": "The answer is Super Bowl.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What was the theme of Super Bowl 50?",
+        "reference": "\"golden anniversary\"",
+        "answer": "The answer is the Arabic numerals.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What social construct did Huguenot refugees in Canterbury practice?",
+        "reference": "economic separation",
+        "answer": "The answer is the Walloons.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Where was Parliament temporarily relocated to in May of 2000?",
+        "reference": "former Strathclyde Regional Council debating chamber in Glasgow",
+        "answer": "The answer is Holyrood.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Where were Luther's hymns included?",
+        "reference": "early Lutheran hymnals",
+        "answer": "The answer is Lutheran.",
+        "reference_token_f1": 0.5,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Unsurprisingly, the mujahideen's victory against the Soviets in the 1980s failed to produce what?",
+        "reference": "justice and prosperity",
+        "answer": "The answer is the Talibalah",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Who set up what became the Second Polish Republic?",
+        "reference": "underground leader Pi\u0142sudski",
+        "answer": "The answer is the eastern outskirts of the Army.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Who analyzed Tesla's belongings?",
+        "reference": "John G. Trump",
+        "answer": "The answer is Tesla.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What did a survey of North American Lutherans find that Lutherans felt about Jews compared to other minority groups?",
+        "reference": "least prejudiced",
+        "answer": "The answer is the vazi.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What is the Saxon Garden in Polish?",
+        "reference": "Ogr\u00f3d Saski",
+        "answer": "The answer is Momus, Warsaw.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What theatre was the best example of \"Polish monumental theatre\"?",
+        "reference": "Wojciech Bogus\u0142awski Theatre",
+        "answer": "The answer is Melodram.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "In what treatment are nonconservative and conservative forces described?",
+        "reference": "statistical mechanics",
+        "answer": "The answer is nonconservative forces.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What is the universal band that digital recievers will receive free to air channels on?",
+        "reference": "Ku band",
+        "answer": "The answer is Sky and invalidates the user's rights to use the card.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What style of lace is erroneously believed by some to have Huguenot influence?",
+        "reference": "'Bucks Point'",
+        "answer": "The answer is the East Midlands.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "How many granal thylakoids can be in each granum?",
+        "reference": "anywhere from two to a hundred",
+        "answer": "The answer is two to a hundred thylakoids.",
+        "reference_token_f1": 0.8571428571428571,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What is the guidebook for local churches and pastors?",
+        "reference": "The Book of Discipline",
+        "answer": "The answer is the guidebook for local churches.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Which famous Indian practiced civil disobedience?",
+        "reference": "Gandhi",
+        "answer": "The answer is Gandhi.",
+        "reference_token_f1": 1.0,
+        "reference_exact_match": true,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "How many times a year does The Council meet?",
+        "reference": "twice a year",
+        "answer": "The answer is seven.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What right do private schools have that public schools don't?",
+        "reference": "to select their students",
+        "answer": "The answer is non-governmental.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What was the one linear HD channel Virgin Media carried from November 2006 to July 2009?",
+        "reference": "BBC HD",
+        "answer": "The answer is HD.",
+        "reference_token_f1": 0.6666666666666666,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Purpose of Telnet ",
+        "reference": "making ARPANET technology public",
+        "answer": "The answer is 1979 and.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "When was the article published?",
+        "reference": "20 December 1914",
+        "answer": "The answer is as a firstin leading language.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "How do bills pass through Parliament?",
+        "reference": "in a number of stages",
+        "answer": "The answer is the Parliament.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Who was Louis XIV's main rival?",
+        "reference": "William III of Orange",
+        "answer": "The answer is William II.",
+        "reference_token_f1": 0.3333333333333333,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Where are pyrenoids found?",
+        "reference": "The chloroplasts of some hornworts and algae",
+        "answer": "The answer is the pyrenoids.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Who did the Broncos beat tp become the AFC champions?",
+        "reference": "New England Patriots",
+        "answer": "The answer is the first compet.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Who designed the Scottish Parliament building?",
+        "reference": "Enric Miralles",
+        "answer": "The answer is the Holyrood area of Edinburgh Architecture firm.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Who sacked Cam Newton at the end of the half?",
+        "reference": "DeMarcus Ware",
+        "answer": "The answer is the Broncos.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Who makes up the Student Government?",
+        "reference": "graduate and undergraduate students",
+        "answer": "The answer is University of Chicago Scavenger.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "The V&A is looking to open a branded gallery in which city in Scotland?",
+        "reference": "Dundee",
+        "answer": "The answer is V&A Dundee.",
+        "reference_token_f1": 0.6666666666666666,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "When was the most recent Super Bowl hosted in the South Florida/Miami area?",
+        "reference": "2010",
+        "answer": "The answer is 1985.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "In Antigone, who was the target of civil disobedience?",
+        "reference": "Creon, the current King of Thebes",
+        "answer": "The answer is cir.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "How many museums are in Warsaw?",
+        "reference": "60",
+        "answer": "The answer is two.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What did the Islamic State proclaim itself in 2014?",
+        "reference": "a caliphate",
+        "answer": "The answer is the Defshamic State of Iraq.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "When had the Brotherhood renounced violence as a means of achieving its goals?",
+        "reference": "By the 1970s",
+        "answer": "The answer is 19660s.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What was the episode name of Simpson's first Doctor Who score?",
+        "reference": "Planet of Giants",
+        "answer": "The answer is Jon Pertwee/Tom Baker.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "At this time where was Luther's focus centered?",
+        "reference": "Daniel 8:9\u201312, 23\u201325",
+        "answer": "The answer is 1521.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Where did Turabi place students sympathetic to his views?",
+        "reference": "university and military academy",
+        "answer": "The answer is the university.",
+        "reference_token_f1": 0.4,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What nationality is the band Coldplay?",
+        "reference": "British",
+        "answer": "The answer is the fourth group Coldplay.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "How many days was the 1996 film shown ahead of the BBC showing?",
+        "reference": "15 days",
+        "answer": "The answer is two.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "How has civil disobedience evolved in current times?",
+        "reference": "code-word describing the activities of muggers, arsonists, draft evaders",
+        "answer": "The answer is there is a a federal courts to taking aim at a federal courts to taking aim at a",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Along with the American Institute of Electrical Engineers what other institute eventually became the IEEE?",
+        "reference": "the Institute of Radio Engineers",
+        "answer": "The answer is IEEE.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Who came up with the concept that falling objects fell at the same speed regardless of weight?",
+        "reference": "Galileo",
+        "answer": "The answer is the goday.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "How quick was the effect of Luther's preaching?",
+        "reference": "immediate",
+        "answer": "The answer is one.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "How many interceptions did Aqib Talib have for the regular season?",
+        "reference": "three.",
+        "answer": "The answer is two.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "How did Luther express the destruction?",
+        "reference": "the devil's work",
+        "answer": "The answer is the temporal authorities.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "How do both chloroplast membranes compare to cyanobacterium's original double membranes?",
+        "reference": "homologous",
+        "answer": "The answer is the outer and inner chloroplast membranes.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What was the name of the set top box manufacturer that BSkyB was having issues with?",
+        "reference": "Thomson",
+        "answer": "The answer is BSkyB.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What event was the worst example of Huguenot persecution?",
+        "reference": "St. Bartholomew's Day massacre",
+        "answer": "The answer is the St. Bartholomew's Day massacre.",
+        "reference_token_f1": 1.0,
+        "reference_exact_match": true,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What was the name of the Doctor Who special created for Comic Relief?",
+        "reference": "Doctor Who and the Curse of Fatal Death",
+        "answer": "The answer is Nintendins.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What Doctor Who story from 1970 is available on Blu-ray?",
+        "reference": "Spearhead from Space",
+        "answer": "The answer is VCD.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Where did two of Triton's daughters set out on a journey through?",
+        "reference": "depths of the oceans and seas",
+        "answer": "The answer is Warszowa.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Who contends that Luther did not intend to oppose the church?",
+        "reference": "Hans Hillerbrand",
+        "answer": "The answer is the Power and Efficacy of Indulgences.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What cataloging system was used by the National Art Library from the 1980s to the 1990s?",
+        "reference": "MODES",
+        "answer": "The answer is the Victoria and Albert Museum.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "How many geomorphologic formations is Warsaw on?",
+        "reference": "two",
+        "answer": "The answer is two.",
+        "reference_token_f1": 1.0,
+        "reference_exact_match": true,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "How many people attended the funeral?",
+        "reference": "two thousand",
+        "answer": "The answer is seven.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What day was the game played on?",
+        "reference": "February 7, 2016",
+        "answer": "The answer is the Arabic Helstitute.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What did the particle do to Tesla?",
+        "reference": "physically strike him",
+        "answer": "The answer is tube.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "When is the last time a fumble return touchdown happened in a Super Bowl?",
+        "reference": "Super Bowl XXVIII",
+        "answer": "The answer is the first fumble return kickckling.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What is the annual construction industry revenue in 2014?",
+        "reference": "$960 billion",
+        "answer": "The answer is US$50.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "An illustrated, paraphrased version of this appeared when?",
+        "reference": "1487",
+        "answer": "The answer is the Roman Catholic priest.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What 2015 NFL team one the AFC playoff?",
+        "reference": "Denver Broncos",
+        "answer": "The answer is Super Bowl.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "At what degree are the pistons of a two-cylinder compound connected to the cranks?",
+        "reference": "90",
+        "answer": "The answer is 120\u00b0.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "How much did Tesla weigh?",
+        "reference": "142 pounds",
+        "answer": "The answer is 50 feet.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What is used to estimate emissions?",
+        "reference": "default emission factors",
+        "answer": "The answer is dution.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What became the foundation of the Reformation?",
+        "reference": "Christ and His salvation",
+        "answer": "The answer is the Reformation.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What BBC radio station will carry the game in the United Kingdom?",
+        "reference": "BBC Radio 5",
+        "answer": "The answer is BBC.",
+        "reference_token_f1": 0.5,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What time of day did these reformed supposedly gather to engage in Huguenot rituals?",
+        "reference": "night",
+        "answer": "The answer is De l'Estat de la Plancha.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "When was the University of Chicago established?",
+        "reference": "1890",
+        "answer": "The answer is 1890.",
+        "reference_token_f1": 1.0,
+        "reference_exact_match": true,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "At what angle were the groups of pistons set in relation to one another in a 4-cylinder compound?",
+        "reference": "90",
+        "answer": "The answer is the pistons.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Where did France win a war in the 1950's",
+        "reference": "Algeria",
+        "answer": "The answer is Algeria independence.",
+        "reference_token_f1": 0.6666666666666666,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Compounding was not popular in the construction of what machines?",
+        "reference": "railway locomotives",
+        "answer": "The answer is less compounding.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What does a writer for the International Crisis Group think the concept of political Islam is a creation of?",
+        "reference": "Americans",
+        "answer": "The answer is Islam.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What is Victoria's largest non-Christian religion?",
+        "reference": "Buddhism",
+        "answer": "The answer is Christian.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "How many full time teachers does Victoria have?",
+        "reference": "63,519",
+        "answer": "The answer is seven1.",
+        "reference_token_f1": 0.0,
+        "reference_exact_match": false,
+        "ends_with_punctuation": true
+      }
+    ],
+    "mean_reference_token_f1": 0.11812996031746031,
+    "reference_exact_match_rate": 0.0625,
+    "ends_with_punctuation_rate": 0.9791666666666666
+  }
+}

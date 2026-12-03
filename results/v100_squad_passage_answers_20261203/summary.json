@@ -1,0 +1,136 @@
+{
+  "dataset": "https://rajpurkar.github.io/SQuAD-explorer/",
+  "dataset_sha256": {
+    "train-v1.1.json": "3527663986b8295af4f7fcdff1ba1ff3f72d07d61a20f487cb238a6ef92fd955",
+    "dev-v1.1.json": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9"
+  },
+  "splits": {
+    "train": 40000,
+    "validation": 512,
+    "test": 512
+  },
+  "configuration": {
+    "data": "/tmp/spectral-squad1",
+    "dataset": "squad",
+    "output": "results/v100_squad_passage_answers_20261203",
+    "checkpoints": [
+      "results/v100_wikitext2_causal_spectral_width640_dropout20_ema_20261203/spectral_causal_dense_42.ema.best.pt",
+      "results/v100_wikitext2_gpt_147s_20261203/gpt_42.last.pt"
+    ],
+    "max_length": 320,
+    "max_new_tokens": 32,
+    "examples": 96,
+    "steps": 3000,
+    "interval": 500,
+    "lr": 0.0002,
+    "batch": 12,
+    "seed": 42,
+    "dataset_url": "https://rajpurkar.github.io/SQuAD-explorer/"
+  },
+  "comparison": [
+    {
+      "source": "results/v100_wikitext2_causal_spectral_width640_dropout20_ema_20261203/spectral_causal_dense_42.ema.best.pt",
+      "model": "spectral_causal_dense",
+      "before": {
+        "validation_response_bits": 11.73487377166748,
+        "test_response_bits": 11.637190818786621,
+        "mean_reference_token_f1": 0.020967970851388032,
+        "reference_exact_match_rate": 0.0,
+        "ends_with_punctuation_rate": 0.041666666666666664
+      },
+      "curve": [
+        {
+          "step": 500,
+          "validation_response_bits": 2.4732730388641357,
+          "training_seconds": 19.467938467860222
+        },
+        {
+          "step": 1000,
+          "validation_response_bits": 2.4179491996765137,
+          "training_seconds": 38.76927325828001
+        },
+        {
+          "step": 1500,
+          "validation_response_bits": 2.4159185886383057,
+          "training_seconds": 58.04911748645827
+        },
+        {
+          "step": 2000,
+          "validation_response_bits": 2.419265031814575,
+          "training_seconds": 77.33862271346152
+        },
+        {
+          "step": 2500,
+          "validation_response_bits": 2.3867859840393066,
+          "training_seconds": 96.64887492218986
+        },
+        {
+          "step": 3000,
+          "validation_response_bits": 2.4165403842926025,
+          "training_seconds": 115.97212611092255
+        }
+      ],
+      "after": {
+        "step": 2500,
+        "checkpoint": "results/v100_squad_passage_answers_20261203/model_0/spectral_causal_dense_42.answers.pt",
+        "validation_response_bits": 2.3867859840393066,
+        "test_response_bits": 2.3641223907470703,
+        "mean_reference_token_f1": 0.016431051587301588,
+        "reference_exact_match_rate": 0.0,
+        "ends_with_punctuation_rate": 0.9895833333333334
+      }
+    },
+    {
+      "source": "results/v100_wikitext2_gpt_147s_20261203/gpt_42.last.pt",
+      "model": "gpt",
+      "before": {
+        "validation_response_bits": 12.063261032104492,
+        "test_response_bits": 12.073946952819824,
+        "mean_reference_token_f1": 0.027312013559426574,
+        "reference_exact_match_rate": 0.0,
+        "ends_with_punctuation_rate": 0.010416666666666666
+      },
+      "curve": [
+        {
+          "step": 500,
+          "validation_response_bits": 2.185407876968384,
+          "training_seconds": 13.428379158955067
+        },
+        {
+          "step": 1000,
+          "validation_response_bits": 1.7747551202774048,
+          "training_seconds": 26.59384922683239
+        },
+        {
+          "step": 1500,
+          "validation_response_bits": 1.2907025814056396,
+          "training_seconds": 39.75652531394735
+        },
+        {
+          "step": 2000,
+          "validation_response_bits": 1.010267734527588,
+          "training_seconds": 53.185639231000096
+        },
+        {
+          "step": 2500,
+          "validation_response_bits": 0.8832356333732605,
+          "training_seconds": 66.34863106999546
+        },
+        {
+          "step": 3000,
+          "validation_response_bits": 0.8564680218696594,
+          "training_seconds": 79.8965701260604
+        }
+      ],
+      "after": {
+        "step": 3000,
+        "checkpoint": "results/v100_squad_passage_answers_20261203/model_1/gpt_42.answers.pt",
+        "validation_response_bits": 0.8564680218696594,
+        "test_response_bits": 0.8468441963195801,
+        "mean_reference_token_f1": 0.11812996031746031,
+        "reference_exact_match_rate": 0.0625,
+        "ends_with_punctuation_rate": 0.9791666666666666
+      }
+    }
+  ]
+}

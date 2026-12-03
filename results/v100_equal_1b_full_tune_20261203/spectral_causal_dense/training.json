@@ -1,0 +1,297 @@
+{
+  "model": "spectral_causal_dense",
+  "parameters": 1015615488,
+  "training": [
+    {
+      "step": 1,
+      "loss_nats": 8.723758697509766,
+      "gradient_norm": 23.06919288635254,
+      "lr": 1.875e-06,
+      "peak_allocated_bytes": 16273957888,
+      "peak_reserved_bytes": 16634609664,
+      "elapsed_seconds": 2.6408170079812407
+    },
+    {
+      "step": 2,
+      "loss_nats": 8.31742000579834,
+      "gradient_norm": 20.511205673217773,
+      "lr": 3.75e-06,
+      "peak_allocated_bytes": 18836216832,
+      "peak_reserved_bytes": 19453181952,
+      "elapsed_seconds": 4.588445423170924
+    },
+    {
+      "step": 3,
+      "loss_nats": 7.895788192749023,
+      "gradient_norm": 31.27033042907715,
+      "lr": 5.625e-06,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 6.535266411025077
+    },
+    {
+      "step": 4,
+      "loss_nats": 7.782961845397949,
+      "gradient_norm": 31.73188591003418,
+      "lr": 7.5e-06,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 8.482202018145472
+    },
+    {
+      "step": 5,
+      "loss_nats": 7.6816253662109375,
+      "gradient_norm": 19.968477249145508,
+      "lr": 9.375000000000001e-06,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 10.4294264880009
+    },
+    {
+      "step": 6,
+      "loss_nats": 7.456965923309326,
+      "gradient_norm": 11.513402938842773,
+      "lr": 1.125e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 12.376569208223373
+    },
+    {
+      "step": 7,
+      "loss_nats": 7.489036560058594,
+      "gradient_norm": 31.413198471069336,
+      "lr": 1.3125e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 14.323808938264847
+    },
+    {
+      "step": 8,
+      "loss_nats": 7.424615383148193,
+      "gradient_norm": 13.014734268188477,
+      "lr": 1.5e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 16.271419598255306
+    },
+    {
+      "step": 9,
+      "loss_nats": 7.398147106170654,
+      "gradient_norm": 9.672530174255371,
+      "lr": 1.6875e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 18.219251572154462
+    },
+    {
+      "step": 10,
+      "loss_nats": 7.2772603034973145,
+      "gradient_norm": 7.117389678955078,
+      "lr": 1.8750000000000002e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 20.166038841940463
+    },
+    {
+      "step": 11,
+      "loss_nats": 7.070206642150879,
+      "gradient_norm": 5.515721797943115,
+      "lr": 2.0625e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 22.114094357006252
+    },
+    {
+      "step": 12,
+      "loss_nats": 7.549811363220215,
+      "gradient_norm": 44.250980377197266,
+      "lr": 2.25e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 24.061978556215763
+    },
+    {
+      "step": 13,
+      "loss_nats": 7.182988166809082,
+      "gradient_norm": 9.771042823791504,
+      "lr": 2.4375e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 26.009190341923386
+    },
+    {
+      "step": 14,
+      "loss_nats": 7.053711891174316,
+      "gradient_norm": 7.92450475692749,
+      "lr": 2.625e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 27.956690893974155
+    },
+    {
+      "step": 15,
+      "loss_nats": 7.081074237823486,
+      "gradient_norm": 4.917741298675537,
+      "lr": 2.8125e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 29.903847156092525
+    },
+    {
+      "step": 16,
+      "loss_nats": 7.090672492980957,
+      "gradient_norm": 4.03892183303833,
+      "lr": 3e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 31.852025388274342
+    },
+    {
+      "step": 17,
+      "loss_nats": 7.023273944854736,
+      "gradient_norm": 7.035443305969238,
+      "lr": 3e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 33.799910811241716
+    },
+    {
+      "step": 18,
+      "loss_nats": 6.980790138244629,
+      "gradient_norm": 7.522607326507568,
+      "lr": 3e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 35.74732956988737
+    },
+    {
+      "step": 19,
+      "loss_nats": 6.900090217590332,
+      "gradient_norm": 4.223462104797363,
+      "lr": 3e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 37.69514531316236
+    },
+    {
+      "step": 20,
+      "loss_nats": 6.8003668785095215,
+      "gradient_norm": 3.568308115005493,
+      "lr": 3e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 39.64351214794442
+    },
+    {
+      "step": 21,
+      "loss_nats": 6.876445770263672,
+      "gradient_norm": 3.4008278846740723,
+      "lr": 3e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 41.592500653117895
+    },
+    {
+      "step": 22,
+      "loss_nats": 6.868782997131348,
+      "gradient_norm": 2.702244758605957,
+      "lr": 3e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 43.54064468620345
+    },
+    {
+      "step": 23,
+      "loss_nats": 6.853088855743408,
+      "gradient_norm": 7.095462799072266,
+      "lr": 3e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 45.488470481242985
+    },
+    {
+      "step": 24,
+      "loss_nats": 6.824835300445557,
+      "gradient_norm": 3.1251864433288574,
+      "lr": 3e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 47.43653366714716
+    },
+    {
+      "step": 25,
+      "loss_nats": 6.908412933349609,
+      "gradient_norm": 2.8380777835845947,
+      "lr": 3e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 49.38535620318726
+    },
+    {
+      "step": 26,
+      "loss_nats": 6.796395301818848,
+      "gradient_norm": 2.7265002727508545,
+      "lr": 3e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 51.33395657222718
+    },
+    {
+      "step": 27,
+      "loss_nats": 6.837542533874512,
+      "gradient_norm": 3.195159435272217,
+      "lr": 3e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 53.28264873102307
+    },
+    {
+      "step": 28,
+      "loss_nats": 6.687664985656738,
+      "gradient_norm": 3.145554304122925,
+      "lr": 3e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 55.23233617702499
+    },
+    {
+      "step": 29,
+      "loss_nats": 6.709141731262207,
+      "gradient_norm": 2.6900877952575684,
+      "lr": 3e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 57.18239167192951
+    },
+    {
+      "step": 30,
+      "loss_nats": 6.6774187088012695,
+      "gradient_norm": 2.8588342666625977,
+      "lr": 3e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 59.133079205174
+    },
+    {
+      "step": 31,
+      "loss_nats": 6.652240753173828,
+      "gradient_norm": 2.1558163166046143,
+      "lr": 3e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 61.08288714103401
+    },
+    {
+      "step": 32,
+      "loss_nats": 6.587793350219727,
+      "gradient_norm": 3.01426100730896,
+      "lr": 3e-05,
+      "peak_allocated_bytes": 18836331008,
+      "peak_reserved_bytes": 19522387968,
+      "elapsed_seconds": 63.03308536531404
+    }
+  ],
+  "initialized_from": null,
+  "optimizer_updated_parameters": 1015615488,
+  "skipped_updates": 0
+}

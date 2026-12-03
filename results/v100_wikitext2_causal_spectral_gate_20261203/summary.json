@@ -1,0 +1,165 @@
+{
+  "experiment": "Add a token-dependent gate to the input of each causal FFT convolution.",
+  "gate": "Each layer multiplies the normalized input by twice a sigmoid of a width-64 two-layer projection. The last projection starts at zero and all shared parameters have the same seed initialization. Both Spectral variants use the same cached convolution decoding.",
+  "settings": "results/v100_wikitext2_causal_spectral_gate_20261203/settings.json",
+  "models": {
+    "spectral_causal_gated": {
+      "source": "results/v100_wikitext2_causal_spectral_gate_20261203",
+      "parameters": 12229632,
+      "test": {
+        "bits_per_token": 6.653176709817192,
+        "first_token_bits": 6.735490014277245,
+        "teacher_forced_token_accuracy": 0.20093512535095215
+      },
+      "generation": {
+        "graph_ms_for_64_tokens": 37.91667113546282,
+        "ms_for_64_tokens": 203.89041176531464,
+        "ms_to_first_output": 4.873192403465509,
+        "greedy_eight_token_accuracy": 0.0546875,
+        "greedy_exact_block": 0.0
+      },
+      "training_seconds": 54.08321191580035,
+      "by_seed": {
+        "42": {
+          "test_bits_per_token": 6.650959853447571,
+          "graph_ms_for_64_tokens": 37.84531448036432,
+          "cached_matches_full_prefix": true,
+          "cached_logit_max_abs_error": {
+            "fp32": 8.58306884765625e-06,
+            "fp16": 0.0078125
+          }
+        },
+        "43": {
+          "test_bits_per_token": 6.655393566186814,
+          "graph_ms_for_64_tokens": 37.98802779056132,
+          "cached_matches_full_prefix": true,
+          "cached_logit_max_abs_error": {
+            "fp32": 5.7220458984375e-06,
+            "fp16": 0.0078125
+          }
+        }
+      }
+    },
+    "spectral_causal_dense": {
+      "source": "results/v100_wikitext2_causal_spectral_cache_20261203",
+      "parameters": 11934720,
+      "test": {
+        "bits_per_token": 6.689483623275538,
+        "first_token_bits": 6.774395929555428,
+        "teacher_forced_token_accuracy": 0.1964370310306549
+      },
+      "generation": {
+        "graph_ms_for_64_tokens": 27.749855536967516,
+        "ms_for_64_tokens": 123.38239175733179,
+        "ms_to_first_output": 3.3925233874469995,
+        "greedy_eight_token_accuracy": 0.05126953125,
+        "greedy_exact_block": 0.0
+      },
+      "training_seconds": 49.183097743429244,
+      "by_seed": {
+        "42": {
+          "test_bits_per_token": 6.69067408718481,
+          "graph_ms_for_64_tokens": 27.8748688288033,
+          "cached_matches_full_prefix": true,
+          "cached_logit_max_abs_error": {
+            "fp32": 7.62939453125e-06,
+            "fp16": 0.0078125
+          }
+        },
+        "43": {
+          "test_bits_per_token": 6.688293159366266,
+          "graph_ms_for_64_tokens": 27.62484224513173,
+          "cached_matches_full_prefix": true,
+          "cached_logit_max_abs_error": {
+            "fp32": 6.67572021484375e-06,
+            "fp16": 0.0078125
+          }
+        }
+      }
+    },
+    "gpt": {
+      "source": "results/v100_wikitext2_20261203/bpe1024",
+      "parameters": 12220416,
+      "test": {
+        "bits_per_token": 6.329594447906533,
+        "first_token_bits": 6.399375376598213,
+        "teacher_forced_token_accuracy": 0.23508522659540176
+      },
+      "generation": {
+        "graph_ms_for_64_tokens": 75.34076180309057,
+        "ms_for_64_tokens": 221.21344483457506,
+        "ms_to_first_output": 3.7361577851697803,
+        "greedy_eight_token_accuracy": 0.0625,
+        "greedy_exact_block": 0.0
+      },
+      "training_seconds": 50.61257423623465,
+      "by_seed": {
+        "42": {
+          "test_bits_per_token": 6.325174493779359,
+          "graph_ms_for_64_tokens": 75.3285784740001
+        },
+        "43": {
+          "test_bits_per_token": 6.3340144020337075,
+          "graph_ms_for_64_tokens": 75.35294513218105
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "spectral_causal_gated_minus_spectral_causal_dense": {
+      "bits_per_token": {
+        "delta": -0.03630781715566462,
+        "paired_ci95": [
+          -0.042654620788314127,
+          -0.029683796113187617
+        ]
+      },
+      "first_token_bits": {
+        "delta": -0.03890571810982444,
+        "paired_ci95": [
+          -0.05570906928994439,
+          -0.022046111253174874
+        ]
+      }
+    },
+    "spectral_causal_gated_minus_gpt": {
+      "bits_per_token": {
+        "delta": 0.3235823024402965,
+        "paired_ci95": [
+          0.29723773720589547,
+          0.349820635129105
+        ]
+      },
+      "first_token_bits": {
+        "delta": 0.3361149321902882,
+        "paired_ci95": [
+          0.2751678105105053,
+          0.39745085036212746
+        ]
+      }
+    },
+    "spectral_causal_dense_minus_gpt": {
+      "bits_per_token": {
+        "delta": 0.3598901195959611,
+        "paired_ci95": [
+          0.33136536478996276,
+          0.3881861624392596
+        ]
+      },
+      "first_token_bits": {
+        "delta": 0.3750206503001126,
+        "paired_ci95": [
+          0.30984710590405895,
+          0.44014386575330383
+        ]
+      }
+    }
+  },
+  "evaluation": "Teacher-forced scores on the same final eight targets per window. Latency uses synchronized CUDA Graph replay, batch one, 1024-token prompt plus 64 greedy tokens.",
+  "bootstrap": {
+    "segments": 44,
+    "draws": 10000,
+    "seed": 20261203,
+    "description": "Resample paired held-out text sections after averaging the seeds. Intervals reflect variation across test text."
+  }
+}

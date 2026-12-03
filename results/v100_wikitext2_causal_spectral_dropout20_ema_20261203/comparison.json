@@ -1,0 +1,157 @@
+{
+  "experiment": "Close the held-out WikiText-2 gap to the existing GPT reference without changing tokenization or benchmark text.",
+  "selection": "Each Spectral checkpoint was chosen by validation within its run. GPT reference is the 147-second checkpoint. Reported timing includes prefill and greedy generation of 64 tokens, batch one CUDA Graph.",
+  "seed": 42,
+  "test_windows": 1056,
+  "comparison": {
+    "gpt_147s": {
+      "source": "results/v100_wikitext2_gpt_147s_20261203/gpt_42.json",
+      "checkpoint": "results/v100_wikitext2_gpt_147s_20261203/gpt_42.last.pt",
+      "width": 384,
+      "parameters": 12220416,
+      "step": 2902,
+      "train_seconds": 147.25163124222308,
+      "validation_bits_per_token": 5.6925882513410775,
+      "test_bits_per_token": 5.825262891487984,
+      "test_teacher_forced_token_accuracy": 0.29403406381607056,
+      "graph_ms_for_64_tokens": 75.72184409946203
+    },
+    "spectral_dropout_0.10": {
+      "source": "results/v100_wikitext2_causal_spectral_dropout_20261203/spectral_causal_dense_42.json",
+      "checkpoint": "results/v100_wikitext2_causal_spectral_dropout_20261203/spectral_causal_dense_42.best.pt",
+      "width": 384,
+      "parameters": 11934720,
+      "step": 3000,
+      "train_seconds": 149.2771726436913,
+      "validation_bits_per_token": 5.913083424393966,
+      "test_bits_per_token": 6.207997210301699,
+      "test_teacher_forced_token_accuracy": 0.25662878155708313,
+      "graph_ms_for_64_tokens": 26.7203776165843,
+      "cached_matches_full_prefix": false,
+      "gpt_gap_bits_per_token": 0.38273360512473364,
+      "gap_paired_test_text_sections_ci95": [
+        0.3248270181092349,
+        0.4368172466754913
+      ],
+      "within_0_10_bits_per_token_of_gpt": false
+    },
+    "dropout20_ema_raw": {
+      "source": "results/v100_wikitext2_causal_spectral_dropout20_ema_20261203/spectral_causal_dense_42.json",
+      "checkpoint": "results/v100_wikitext2_causal_spectral_dropout20_ema_20261203/spectral_causal_dense_42.best.pt",
+      "width": 384,
+      "parameters": 11934720,
+      "step": 5000,
+      "train_seconds": 252.9182867165655,
+      "validation_bits_per_token": 5.875922789056737,
+      "test_bits_per_token": 6.164277844591167,
+      "test_teacher_forced_token_accuracy": 0.26467806100845337,
+      "graph_ms_for_64_tokens": 26.615202892571688,
+      "cached_matches_full_prefix": false,
+      "dropout": 0.2,
+      "lr": 0.0006,
+      "weight_decay": 0.01,
+      "gpt_gap_bits_per_token": 0.33901347897269507,
+      "gap_paired_test_text_sections_ci95": [
+        0.2766614846207879,
+        0.40059826048937713
+      ],
+      "within_0_10_bits_per_token_of_gpt": false
+    },
+    "dropout20_ema_ema": {
+      "source": "results/v100_wikitext2_causal_spectral_dropout20_ema_20261203/spectral_causal_dense_42.json",
+      "checkpoint": "results/v100_wikitext2_causal_spectral_dropout20_ema_20261203/spectral_causal_dense_42.ema.best.pt",
+      "width": 384,
+      "parameters": 11934720,
+      "step": 5000,
+      "train_seconds": 252.9182867165655,
+      "validation_bits_per_token": 5.7127508093976305,
+      "test_bits_per_token": 6.002973940485732,
+      "test_teacher_forced_token_accuracy": 0.27758046984672546,
+      "graph_ms_for_64_tokens": 26.81135549210012,
+      "cached_matches_full_prefix": false,
+      "dropout": 0.2,
+      "lr": 0.0006,
+      "weight_decay": 0.01,
+      "ema_decay": 0.995,
+      "gpt_gap_bits_per_token": 0.1777093302119862,
+      "gap_paired_test_text_sections_ci95": [
+        0.12198845987970179,
+        0.23284514004533938
+      ],
+      "within_0_10_bits_per_token_of_gpt": false
+    },
+    "width640_dropout20_ema_raw": {
+      "source": "results/v100_wikitext2_causal_spectral_width640_dropout20_ema_20261203/spectral_causal_dense_42.json",
+      "checkpoint": "results/v100_wikitext2_causal_spectral_width640_dropout20_ema_20261203/spectral_causal_dense_42.best.pt",
+      "width": 640,
+      "parameters": 28738560,
+      "step": 2500,
+      "train_seconds": 195.08701877109706,
+      "validation_bits_per_token": 5.97439386356535,
+      "test_bits_per_token": 6.221691156894,
+      "test_teacher_forced_token_accuracy": 0.25686556100845337,
+      "graph_ms_for_64_tokens": 37.91584260761738,
+      "cached_matches_full_prefix": true,
+      "dropout": 0.2,
+      "lr": 0.0006,
+      "weight_decay": 0.01,
+      "gpt_gap_bits_per_token": 0.39642768556421454,
+      "gap_paired_test_text_sections_ci95": [
+        0.3310264996506951,
+        0.46083390143784614
+      ],
+      "within_0_10_bits_per_token_of_gpt": false
+    },
+    "width640_dropout20_ema_ema": {
+      "source": "results/v100_wikitext2_causal_spectral_width640_dropout20_ema_20261203/spectral_causal_dense_42.json",
+      "checkpoint": "results/v100_wikitext2_causal_spectral_width640_dropout20_ema_20261203/spectral_causal_dense_42.ema.best.pt",
+      "width": 640,
+      "parameters": 28738560,
+      "step": 2500,
+      "train_seconds": 195.08701877109706,
+      "validation_bits_per_token": 5.7221427819612485,
+      "test_bits_per_token": 5.945251747341949,
+      "test_teacher_forced_token_accuracy": 0.27876418828964233,
+      "graph_ms_for_64_tokens": 37.90819691494107,
+      "cached_matches_full_prefix": true,
+      "dropout": 0.2,
+      "lr": 0.0006,
+      "weight_decay": 0.01,
+      "ema_decay": 0.995,
+      "gpt_gap_bits_per_token": 0.11998733607205478,
+      "gap_paired_test_text_sections_ci95": [
+        0.0625628414479169,
+        0.17507852939042173
+      ],
+      "within_0_10_bits_per_token_of_gpt": false
+    }
+  },
+  "calibration": {
+    "v100_wikitext2_causal_spectral_width640_dropout20_ema_20261203": {
+      "raw_checkpoint": "results/v100_wikitext2_causal_spectral_width640_dropout20_ema_20261203/spectral_causal_dense_42.ema.best.pt",
+      "inverse_temperature": 0.8633527064837891,
+      "validation_raw_bits_per_token": 5.844928763648845,
+      "validation_calibrated_bits_per_token": 5.761076558428872,
+      "raw_test_bits_per_token": 5.945251747341949,
+      "calibrated_checkpoint": "results/v100_wikitext2_causal_spectral_width640_dropout20_ema_20261203/spectral_causal_dense_42.ema.calibrated.pt",
+      "calibrated_test_bits_per_token": 5.856404821975619
+    },
+    "v100_wikitext2_causal_spectral_dropout20_ema_20261203": {
+      "raw_checkpoint": "results/v100_wikitext2_causal_spectral_dropout20_ema_20261203/spectral_causal_dense_42.ema.best.pt",
+      "inverse_temperature": 0.8415787530960193,
+      "validation_raw_bits_per_token": 5.854877616035957,
+      "validation_calibrated_bits_per_token": 5.742096897044955,
+      "raw_test_bits_per_token": 6.002973940485732,
+      "calibrated_checkpoint": "results/v100_wikitext2_causal_spectral_dropout20_ema_20261203/spectral_causal_dense_42.ema.calibrated.pt",
+      "calibrated_test_bits_per_token": 5.874441674467507
+    },
+    "v100_wikitext2_gpt_147s_20261203": {
+      "raw_checkpoint": "results/v100_wikitext2_gpt_147s_20261203/gpt_42.last.pt",
+      "inverse_temperature": 0.8597440258643128,
+      "validation_raw_bits_per_token": 5.737599550724892,
+      "validation_calibrated_bits_per_token": 5.64824802826093,
+      "raw_test_bits_per_token": 5.825262891487984,
+      "calibrated_test_bits_per_token": 5.732255705797283
+    }
+  }
+}

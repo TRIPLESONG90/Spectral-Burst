@@ -1,0 +1,25 @@
+{
+  "model": "spectral_causal_dense",
+  "parameters": 1015615488,
+  "training": [
+    {
+      "step": 1,
+      "loss_nats": 8.723758697509766,
+      "gradient_norm": 23.06919288635254,
+      "peak_allocated_bytes": 16273957888,
+      "peak_reserved_bytes": 16634609664,
+      "elapsed_seconds": 3.2545445756986737
+    },
+    {
+      "step": 2,
+      "loss_nats": 14.600568771362305,
+      "gradient_norm": 69.17070007324219,
+      "peak_allocated_bytes": 18836216832,
+      "peak_reserved_bytes": 19453181952,
+      "elapsed_seconds": 5.196633839979768
+    }
+  ],
+  "initialized_from": null,
+  "optimizer_updated_parameters": 1015615488,
+  "skipped_updates": 0
+}

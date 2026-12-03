@@ -1,0 +1,721 @@
+{
+  "source": "results/v100_wikitext2_causal_spectral_width640_dropout20_ema_20261203/spectral_causal_dense_42.ema.best.pt",
+  "model": "spectral_causal_dense",
+  "before": {
+    "validation_response_bits": 10.522887229919434,
+    "test_response_bits": 10.285112380981445,
+    "examples": [
+      {
+        "question": "Given a reference text about Anoop Nautiyal, what did his work focus on?",
+        "reference": "Anoop Nautiyal's work has focused on issues regarding the environment and sustainable development.",
+        "answer": ". \n = = = = Modern culture = = = = \n In the late 1950s , the University of Texas Authority ( 1974 ) , the University of Texas Authority ( 1969 ) , and",
+        "reference_token_f1": 0.06896551724137931,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Given this short paragraph about the L-21 submarine, what was an example of an improvement made compared to earlier versions?",
+        "reference": "The L-21 had more torpedo tubes.",
+        "answer": ". \n = = = = Modern historian David M. P. P. P. P. P. P. P. P. P. P. P. P. P. P. P. \n P. P",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Given a reference text about the Annapurna Post, tell me when it launched its online news portal and when it became successful.",
+        "reference": "Annapurna Post launched its online news portal in 2013. By April 2014, it became among the 10 most visited news portals in Nepal.",
+        "answer": ". \n = = = = = Max and Moritz = = = = = \n The first two @-@ part series of events in the United States , the first two were released in the United States , and the first two were released on",
+        "reference_token_f1": 0.0851063829787234,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Annapolis is the capital city of which state?",
+        "reference": "Annapolis is the capital city of Maryland.",
+        "answer": ". \n = = = = = Modern culture = = = = = \n The first major census of the city 's population is the site of the city 's population . The city has a population of 72 @,@",
+        "reference_token_f1": 0.23076923076923078,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Which team was relegated from the league at the conclusion of the 1991 Season?",
+        "reference": "Gisborne City were relegated at the end of the 1991 season.",
+        "answer": ". \n = = = = Return to the NHL = = = = \n In the late 1990s , the team had been selected as the first player to win the World Cup in the Football League , and the club won",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Given this paragraph about computer engineering, what is RISC?",
+        "reference": "RISC stands for reduced instruction set computer. It is a computer architecture designed to simplify the individual instructions given to the computer to accomplish tasks.",
+        "answer": ". \n = = = = Modern media = = = = \n The first two @-@ partial ordering of the game 's graphics were used in the game 's graphics . The game was released in the United States",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What is the colloquial term for LSD?",
+        "reference": "Lysergic acid diethylamide is commonly known as LSD or acid",
+        "answer": ". \n = = = = = Cultural references = = = = \n The first published edition of the Type 940 is the first published edition of the Type 1 , which is the first published",
+        "reference_token_f1": 0.06896551724137931,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Name the two cities in India in which Kirby Building Systems produces their goods.",
+        "reference": "Haridwar and Hyderabad",
+        "answer": ". \n = = = = Modern media = = = = \n The Good Terrorist 's population is the first to be the first to be the first to be released in the United States . The first two @-@ year",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Given this paragraph about the Allegory of Peace, what does it represent?",
+        "reference": "The painting represents the 1648 Treaty of M\u00fcnster and depicts Minerva, the goddess of wisdom, crowning Pax, the goddess of peace.",
+        "answer": ". \n = = = = Modern historian David M. K. K. K. K. K. K. K. K. K. K. K. K. K. K. K. K. K.",
+        "reference_token_f1": 0.05128205128205128,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Who recorded the song Ghost Town",
+        "reference": "Ghost Town is a song recorded by American singer Adam Lambert for his third studio album, The Original High (2015). It was released as the album's lead single on April 21, 2015. The single garnered considerable commercial and critical success, becoming somewhat of a sleeper hit in select countries and receiving a substantial amount of radio play in the US.",
+        "answer": ". \n = = = = Ratings = = = = \n The album was released in the United States on November 30 , 2013 , and the album was released as the second single from the album . It was released on the Billboard Hot",
+        "reference_token_f1": 0.25,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Is Maison Ikkoku a manga series",
+        "reference": "Maison Ikkoku is a manga series written and illustrated by Rumiko Takahashi. It was serialized in Shogakukan's Big Comic Spirits from November 15, 1980 to April 20, 1987. It has been adapted into an anime series and a live action film and two episode TV drama.",
+        "answer": "and the Kashi Kombati . \n = = = = = Ratings = = = = \n In 2008 , the film was released on May 2 , 2013 , and was released on May 2 , 2013 . The film",
+        "reference_token_f1": 0.15384615384615385,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What type of babies did Regalado say Jiankui was making?",
+        "reference": "Regalado said that Jiankui was making CRIPSR babies.",
+        "answer": ". \n = = = = Return to the United States = = = \n In the late 1970s , the company had a population of 7 @,@ 000 people in the city . \n = = = = Return to the United",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "How old was Josh Logan when Gunshy released its album?",
+        "reference": "Josh Logan was 16 years old. He was born in 1980 and the album released in 1996, so 1996-1980 = 16",
+        "answer": ". \n = = = = Ratings = = = = \n In the United States , the album was released as a single , \" Sweet Love \" was released in the United States on the Billboard Hot 100 , and the second",
+        "reference_token_f1": 0.3333333333333333,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Given a reference text about Amanecer, who made the album and what viral song did it include?",
+        "reference": "Bomba Est\u00e9reo made the album Amanecer. The album includes the viral song \"Soy Yo\".",
+        "answer": ". \n = = = = Religious media = = = = \n The album was written by Raymond Laddy , who was written by Jimmy Schmidt , who was a member of the",
+        "reference_token_f1": 0.06666666666666667,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "According to this paragraph, tell me what is referred to as the most exciting collegiate sporting event.",
+        "reference": "What is referred to as the most exciting collegiate sporting event is when the Virginia men's basketball team won the NCAA Championship in 2019.",
+        "answer": ". \n = = = = = = = = = = = = = = = = = = = = = = \n The game was released on the PlayStation 2 : The A.V. Club , which was released in the",
+        "reference_token_f1": 0.058823529411764705,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Where is Ecsenius tessera commonly found?",
+        "reference": "Ecsenius tessera is commonly found in coral reefs in the western Pacific ocean, close to Vanuatu.",
+        "answer": ". \n = = = = = Chemical properties = = = = \n The fungus is a common name for the fungus , which is commonly used in the genus Greek fungus , which is the",
+        "reference_token_f1": 0.18181818181818182,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Given this paragraph about the Northamptonshire County Cricket Club, can you list down some points that can be inferred about the County Championship?",
+        "reference": "Based on this paragraph, it seems like the Country Championship refers to some form of organized competition between cricket teams belonging to different counties. The Championship has been organized for at least four times given that the Northamptonshire County Cricket Club finished as runners-up in it for four times. It also seems like the Championship was split into two divisions at some point.",
+        "answer": ". \n = = = = Return to the WWF = = = \n The Cubs ' Championship was the first to be the first player to win the title in the top @-@ five inning and was the first to",
+        "reference_token_f1": 0.12195121951219512,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Who is Bill Gates?",
+        "reference": "Bill Gates is an American business mogul and co-founder of Microsoft.",
+        "answer": ". \n = = = = Religious media = = = \n The CPS 's first publication was the first to be the first game in the United States . The first game was released in 1989 , and was",
+        "reference_token_f1": 0.058823529411764705,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "How does the \"fire power\" help Fargus?",
+        "reference": "It grants Fargus invincibility and a deadly touch.",
+        "answer": ". \n = = = = = Machine = = = = = = \n The game 's design was the first game in the game 's gameplay , the player can be used to create a gameplay to the game '",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Which two of the world's \"super power\" nations engaged in a cold war, following World War II?",
+        "reference": "The Soviet Union and the United States.",
+        "answer": ". \n = = = = = Independence = = = = = \n The United States 's economy of the Republic of Ireland was the first to be the first to be a major tourist attraction in the United States .",
+        "reference_token_f1": 0.14814814814814814,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Given this reference text, how old was Trey Anastasio when he co-founded Phish?",
+        "reference": "Based on this passage, Trey was most likely 19 years old. He was born at the end of September in 1964 so there is a 25% chance that he was 20 years old when he co-founded Phish.",
+        "answer": "and the \" Sorrow \" . \n = = = = = Religious media = = = = \n The first two @-@ part series of the series was released in the United States on November 25 , 2008 . The series was",
+        "reference_token_f1": 0.21052631578947367,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "When was the second series of Renminbi banknotes introduced in China?",
+        "reference": "The second series of Renminbi banknotes was introduced on March 1, 1955.",
+        "answer": ". \n = = = = Return to the NBA = = = = \n The game was released in the United States on November 30 , 2008 , and the game was released on March 31 , 2013 . The game was released",
+        "reference_token_f1": 0.17142857142857143,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Given this paragraph that describes the country of Peru, what is its population size?",
+        "reference": "Peru has a population of over 34 million people.",
+        "answer": ". \n = = = = = Modern Irish and English = = = = \n The first settlement of the city was built in the early 19th century , with the most important cities of the U.S. and the",
+        "reference_token_f1": 0.06666666666666667,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Given this paragraph about the tour de france, how many riders are in the tour",
+        "reference": "The are approximately between 160 and 176 riders start the tour de france. Each team has 8 member riders with between 20 and 22 teams participating.",
+        "answer": ". \n = = = = = Michelle = = = = \n The first two major major events are the first to be the first game in the United States , and the first two in the United States . The first two were",
+        "reference_token_f1": 0.08333333333333333,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What did Bobby Moore die from?",
+        "reference": "Booby Moore died aged 51 from colorectal and liver cancer.",
+        "answer": ". \n = = = = Return to the United States = = = = \n In the late 1970s , he was appointed as a member of the FIA 's first presidential campaign in the Football League , which was the",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Given this paragraph about e-readers, what is the e-reader designed and marketed by Amazon?",
+        "reference": "Amazon Kindle",
+        "answer": ". \n = = = = Modern media = = = = \n The CPS was a computer to the American Civil War , the International Religious Public Service ( ISBN ) , was released",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Who is known as The Invincibles in English football?",
+        "reference": "Preston North End & Arsenal Football Club",
+        "answer": ". \n = = = = Return to the NBA = = = \n In the late 1970s , the WWFA World Cup , the WWF was the first player in the FA Cup , and the",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Where is Pompeii located?",
+        "reference": "The ancient city of Pompeii is located near Naples in the Campania region of Italy.",
+        "answer": ". \n = = = = Modern culture = = = = \n The first known planet was first described by the National Trust of the United States and the United States ( ASC ) , and the number of other members",
+        "reference_token_f1": 0.1111111111111111,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Is black hole truly black?",
+        "reference": "According to general relativity, a black hole emits no lights at all. Thus it is 100% black by definition. However, when quantum effects are included, a black hole has finite temperature,  emitting lights called Hawking radiation. In this sense, a black hole is not truly black.",
+        "answer": ". \n = = = = = = = = = = = = = = = = = = = = = = = = = \n The spores are the most common cause of the cell 's atmosphere . The sp",
+        "reference_token_f1": 0.03773584905660377,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What did Jos\u00e9 Mar\u00eda Arizmendiarrieta do?",
+        "reference": "Jos\u00e9 Mar\u00eda Arizmendiarrieta was a Catholic Preist who settled in Mondrag\u00f3n, a town with a population of 7,000 that had not yet recovered from the poverty, hunger, exile, and tension of the Spanish Civil War.",
+        "answer": ". \n = = = = Mathews = = = = \n The first of the population of the U.S. Army was the first to be the first of the first and most important of the British Empire . The",
+        "reference_token_f1": 0.18867924528301888,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Was the hermit hummingbird hawkmoth first described in the 18th century or the 19th century?",
+        "reference": "The hermit hummingbird hawkmoth was first described in 1875, which is in the 19th century.",
+        "answer": ". \n = = = = Modern art = = = = \n The first recorded version of the poem was published in the late 20th century , and the first published version of the first series of the 20th century . The first",
+        "reference_token_f1": 0.21621621621621623,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What are some examples of tasks performed by AI?",
+        "reference": "Examples of tasks performed by AI include speech recognition, computer vision, translation between (natural) languages, and other mappings of inputs.",
+        "answer": ". \n = = = = = Modern disease = = = = = \n The first known starling of the cell 's genetic studies have been used to be used in the United States and the United States . The first",
+        "reference_token_f1": 0.09302325581395349,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "How many arms does Hapalochlaena lunulata have?",
+        "reference": "Hapalochlaena lunulata is an octopus, so it must have eight arms.",
+        "answer": ". \n = = = = = Modern disease = = = = \n The first phosphoric species of the genus Amanita muscaria is the most common name of the genus . The fungus is",
+        "reference_token_f1": 0.07407407407407407,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "what is the greenest country ion the world",
+        "reference": "sweden",
+        "answer": ". \n = = = = = Modern culture = = = = = \n The first two major types of the world 's most important components , including the CAA Technology , and the United States .",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "According to this paragraph about UVA, tell me how much of UVA's academic budget foes to endowment and gifts?",
+        "reference": "19% of UVA's academic budget goes to endowment and gifts.",
+        "answer": ". \n = = = = = = Catechism = = = = = = \n The Catechism states that the population of the population of the population was the most important category of the United States . The population",
+        "reference_token_f1": 0.07142857142857142,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What direction did Italy Avenue go in Uruguay per this block of text?",
+        "reference": "east to west",
+        "answer": ". \n = = = = Modern sources = = = = \n The Crab with the United States Coastal Service ( IOC ) , the first known planet was used for the first time in the late 1990",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What is Merlot?",
+        "reference": "Merlot (/\u02c8m\u025c\u02d0rlo\u028a/ MUR-loh) is a dark blue\u2013colored wine grape variety, that is used as both a blending grape and for varietal wines.",
+        "answer": ". \n = = = = = Religiousness and reception = = = \n The Catechism of the United States = = \n The Catechism states that the \" cute \" is a \" mech",
+        "reference_token_f1": 0.16666666666666666,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What was the twist in this short story?",
+        "reference": "In the middle of the short story, the story changes from present to past narrative as Mansfield shows that events such as the music lesson, the walk, etc. all occurred in Matilda's past, and she and her brother are actually sailing away on board a ship several years down the line. The reader finds out that all that went before were memories.",
+        "answer": ". \n = = = = Ratings and reception = = = \n The episode was written by Ray Kennedy , who was cast as the first player to play the role of the series . The episode was written by R",
+        "reference_token_f1": 0.1,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Given this paragraph about flashcards, is flashcard useful for learning painting?",
+        "reference": "No. Flashcards are useful for learning things based on memorization via a question-and-answer format. Painting is a creative activity. It's unlikely to be learned by memorization of existing materials. Therefore, flashcard won't be useful for learning",
+        "answer": ". \n = = = = = Microscopic and symptoms = = = = \n The first phosphor of the cell 's genetic studies have been used to be used in the form of a",
+        "reference_token_f1": 0.17543859649122806,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Given these paragraphs about battery storage power stations, for how long battery power storage was cheaper than open cycle gas turbine power as of 2019?",
+        "reference": "As of 2019, battery power storage is cheaper than open cycle gas turbine power for use up to two hours.",
+        "answer": ". \n = = = = = = = = = = = = = = = = \n The first known planet was used for the planet 's atmosphere , and the design of the planet was used for the",
+        "reference_token_f1": 0.1111111111111111,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What is Sinking Sand?",
+        "reference": "Sinking Sand is most commonly known as Quicksand.",
+        "answer": ". \n = = = = = Modern culture = = = = = = \n The first phase of the star 's body is the most common cause of the Sun . The first known starling is a common starling in",
+        "reference_token_f1": 0.20689655172413793,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "When was Mahatma Gandhi born?",
+        "reference": "Mahatma Gandhi was born on October 2, 1869",
+        "answer": ". \n = = = = Modern English and early life = = = \n The Romanian @-@ born Lithuanian @-@ born @-@ classic language , including the Mogadishu @-@ based Jewish community , the M",
+        "reference_token_f1": 0.08,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Given this paragraph about Mark Arminski, why was he famous and what did he study last while still at school?",
+        "reference": "Mark Arminski is an American rock concert poster artist.  He finished his formal education studying computer generated art.",
+        "answer": ". \n = = = = Religious media = = = = \n In the late 1970s , he was born in the United States on November 30 , 1964 , and was a member of the British Academy of Arts",
+        "reference_token_f1": 0.05,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Based on this paragraph about the early career of John C. Young (pastor), after the resignation of which whom was Young offered the presidency of Centre College in Danville, Kentucky?",
+        "reference": "Gideon Blackburn",
+        "answer": ". \n = = = = Religious years = = = = \n In the late 1970s , Wheeler was born in the late 19th century , the first of the United States and the United States . The first publication of",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Why was it unclear who won the race?",
+        "reference": "The photofinish camera was focused on a point approximately 26.86cm forward of the true finish line.",
+        "answer": ". \n = = = = = Return to the WWF World Championship = = = \n The Cleveland Tunnel was the first to be the first to be the first to win the World Championship in the 198",
+        "reference_token_f1": 0.05714285714285714,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Given this paragraph about a Tree well, why is it so dangerous for hikers, snowboarder, skiers and any snow practitioners",
+        "reference": "It is dangerous because it creates an area of loose snow below the branches and around the trunk, and when someone will fall into this area it can be too deep for this person to climb up before they are buried. Another dangerous aspect is the fact that they could fall head-first which could leave them injured or unconscious.",
+        "answer": ". \n = = = = = Modern art = = = = \n The first two @-@ dimensionalized version of the fountain 's body is a common name for the fountain 's body , and",
+        "reference_token_f1": 0.13513513513513514,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Given a reference text about S26, tell me where it begins and ends.",
+        "reference": "S26 begins in Tetlow and ends in Waidmannslust.",
+        "answer": ". \n = = = = = Religious advantages = = = = \n The first two @-@ year @-@ oldsmithmetics were used to be used in the Sorraia 's first season finale",
+        "reference_token_f1": 0.08,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "If the Curated Golden Square was built as planned, what would the average cost (rounded to the nearest dollar) per square foot have been?",
+        "reference": "$3,333 per square foot = $100,000,000/ 30,000 square feet",
+        "answer": ". \n = = = = = Modern World War II = = = = = \n The first two were published in the United States , the first of the first two were sold in the United States and the United States . The first",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": false
+      }
+    ],
+    "mean_reference_token_f1": 0.0909398664611188,
+    "ends_with_punctuation_rate": 0.0625
+  },
+  "curve": [
+    {
+      "step": 200,
+      "validation_response_bits": 5.551944732666016,
+      "training_seconds": 6.606564651243389
+    },
+    {
+      "step": 400,
+      "validation_response_bits": 5.863985061645508,
+      "training_seconds": 13.028172066435218
+    },
+    {
+      "step": 600,
+      "validation_response_bits": 6.273384094238281,
+      "training_seconds": 19.46479820040986
+    },
+    {
+      "step": 800,
+      "validation_response_bits": 6.536569118499756,
+      "training_seconds": 25.912494014482945
+    },
+    {
+      "step": 1000,
+      "validation_response_bits": 6.865671634674072,
+      "training_seconds": 32.34755874751136
+    }
+  ],
+  "after": {
+    "step": 200,
+    "checkpoint": "results/v100_dolly_passage_answers_20261203/model_0/spectral_causal_dense_42.answers.pt",
+    "validation_response_bits": 5.551944732666016,
+    "test_response_bits": 5.685301780700684,
+    "examples": [
+      {
+        "question": "Given a reference text about Anoop Nautiyal, what did his work focus on?",
+        "reference": "Anoop Nautiyal's work has focused on issues regarding the environment and sustainable development.",
+        "answer": "The Putchinson University Programs and Classic, the University of Mississippi.",
+        "reference_token_f1": 0.09523809523809523,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Given this short paragraph about the L-21 submarine, what was an example of an improvement made compared to earlier versions?",
+        "reference": "The L-21 had more torpedo tubes.",
+        "answer": "The Pulitzer Prize was launched in October 1921 and was launched in October 1921 and was launched in October 1939.",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Given a reference text about the Annapurna Post, tell me when it launched its online news portal and when it became successful.",
+        "reference": "Annapurna Post launched its online news portal in 2013. By April 2014, it became among the 10 most visited news portals in Nepal.",
+        "answer": "The Pulitzer Prize is the first computer science fiction writer, and producer and producer and producer.",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Annapolis is the capital city of which state?",
+        "reference": "Annapolis is the capital city of Maryland.",
+        "answer": "The population of 720 people.",
+        "reference_token_f1": 0.2,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Which team was relegated from the league at the conclusion of the 1991 Season?",
+        "reference": "Gisborne City were relegated at the end of the 1991 season.",
+        "answer": "The Pirates won the 2008 Democratic primary in the World Series.",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Given this paragraph about computer engineering, what is RISC?",
+        "reference": "RISC stands for reduced instruction set computer. It is a computer architecture designed to simplify the individual instructions given to the computer to accomplish tasks.",
+        "answer": "The data processing is the graph is the graph that has no official graphs that are used to represent a graphs that introduce the graphs for the graphs that introduce the graphs that are used to represent a graph",
+        "reference_token_f1": 0.1509433962264151,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What is the colloquial term for LSD?",
+        "reference": "Lysergic acid diethylamide is commonly known as LSD or acid",
+        "answer": "The dome, and the \"S. is the most common form of precipitation.",
+        "reference_token_f1": 0.10526315789473684,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Name the two cities in India in which Kirby Building Systems produces their goods.",
+        "reference": "Haridwar and Hyderabad",
+        "answer": "The male population of the city is the largest city in the Westminster population in the world. is the lowest population in the world.",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Given this paragraph about the Allegory of Peace, what does it represent?",
+        "reference": "The painting represents the 1648 Treaty of M\u00fcnster and depicts Minerva, the goddess of wisdom, crowning Pax, the goddess of peace.",
+        "answer": "The name \"Nnedi\" is the most common form of the Silver.",
+        "reference_token_f1": 0.07692307692307693,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Who recorded the song Ghost Town",
+        "reference": "Ghost Town is a song recorded by American singer Adam Lambert for his third studio album, The Original High (2015). It was released as the album's lead single on April 21, 2015. The single garnered considerable commercial and critical success, becoming somewhat of a sleeper hit in select countries and receiving a substantial amount of radio play in the US.",
+        "answer": "The Movie was released in 1994",
+        "reference_token_f1": 0.1016949152542373,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Is Maison Ikkoku a manga series",
+        "reference": "Maison Ikkoku is a manga series written and illustrated by Rumiko Takahashi. It was serialized in Shogakukan's Big Comic Spirits from November 15, 1980 to April 20, 1987. It has been adapted into an anime series and a live action film and two episode TV drama.",
+        "answer": "Yes, Zhang Zhang Zhang Zhang Yun is the youngest of the Yang-hang Yang-hang Yang Yang Yang Yang Yang Yang Yang",
+        "reference_token_f1": 0.03125,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What type of babies did Regalado say Jiankui was making?",
+        "reference": "Regalado said that Jiankui was making CRIPSR babies.",
+        "answer": "The Pulitzer Prize was a professor at the University of Mississippi.",
+        "reference_token_f1": 0.125,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "How old was Josh Logan when Gunshy released its album?",
+        "reference": "Josh Logan was 16 years old. He was born in 1980 and the album released in 1996, so 1996-1980 = 16",
+        "answer": "The Way was released in 1994",
+        "reference_token_f1": 0.24,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Given a reference text about Amanecer, who made the album and what viral song did it include?",
+        "reference": "Bomba Est\u00e9reo made the album Amanecer. The album includes the viral song \"Soy Yo\".",
+        "answer": "The song was written by American singer-songwriter-songwriter-songwriter-songwriter",
+        "reference_token_f1": 0.09090909090909091,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "According to this paragraph, tell me what is referred to as the most exciting collegiate sporting event.",
+        "reference": "What is referred to as the most exciting collegiate sporting event is when the Virginia men's basketball team won the NCAA Championship in 2019.",
+        "answer": "The University of Virginia",
+        "reference_token_f1": 0.08,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Where is Ecsenius tessera commonly found?",
+        "reference": "Ecsenius tessera is commonly found in coral reefs in the western Pacific ocean, close to Vanuatu.",
+        "answer": "The male population in the Westfjordland region of the Westfjordenza, California.",
+        "reference_token_f1": 0.08695652173913043,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Given this paragraph about the Northamptonshire County Cricket Club, can you list down some points that can be inferred about the County Championship?",
+        "reference": "Based on this paragraph, it seems like the Country Championship refers to some form of organized competition between cricket teams belonging to different counties. The Championship has been organized for at least four times given that the Northamptonshire County Cricket Club finished as runners-up in it for four times. It also seems like the Championship was split into two divisions at some point.",
+        "answer": "The World Championships, alongside the West Branch Stadium in the Westminster, and the United States.",
+        "reference_token_f1": 0.028169014084507043,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Who is Bill Gates?",
+        "reference": "Bill Gates is an American business mogul and co-founder of Microsoft.",
+        "answer": "The Pulitzer Prize is a petition of the American science fiction writer, and producer and producer.",
+        "reference_token_f1": 0.3333333333333333,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "How does the \"fire power\" help Fargus?",
+        "reference": "It grants Fargus invincibility and a deadly touch.",
+        "answer": "The player can be used to receive the dead man zone to the other hand, the other.",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Which two of the world's \"super power\" nations engaged in a cold war, following World War II?",
+        "reference": "The Soviet Union and the United States.",
+        "answer": "The population of 40,000 people were estimated to be fake.",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Given this reference text, how old was Trey Anastasio when he co-founded Phish?",
+        "reference": "Based on this passage, Trey was most likely 19 years old. He was born at the end of September in 1964 so there is a 25% chance that he was 20 years old when he co-founded Phish.",
+        "answer": "The Pulsex was born on April 4 2020, while the second part of the show was released in 1994.",
+        "reference_token_f1": 0.23076923076923078,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "When was the second series of Renminbi banknotes introduced in China?",
+        "reference": "The second series of Renminbi banknotes was introduced on March 1, 1955.",
+        "answer": "The Pulitzer Prize is the longest-script.",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Given this paragraph that describes the country of Peru, what is its population size?",
+        "reference": "Peru has a population of over 34 million people.",
+        "answer": "The population of 40888888558788788878878877,4877,000,000,000,000,000",
+        "reference_token_f1": 0.23529411764705882,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Given this paragraph about the tour de france, how many riders are in the tour",
+        "reference": "The are approximately between 160 and 176 riders start the tour de france. Each team has 8 member riders with between 20 and 22 teams participating.",
+        "answer": "The Pulitzer Prize is the longest ratio of the length of the world.",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What did Bobby Moore die from?",
+        "reference": "Booby Moore died aged 51 from colorectal and liver cancer.",
+        "answer": "He was born on 4 April 2022 and died in October of that year.",
+        "reference_token_f1": 0.16666666666666666,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Given this paragraph about e-readers, what is the e-reader designed and marketed by Amazon?",
+        "reference": "Amazon Kindle",
+        "answer": "The Porce III is the most common form of anatomically and consciousness, and computer science, and computer science, and computer science, and computer science, and computer",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Who is known as The Invincibles in English football?",
+        "reference": "Preston North End & Arsenal Football Club",
+        "answer": "The University of Virginia.",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Where is Pompeii located?",
+        "reference": "The ancient city of Pompeii is located near Naples in the Campania region of Italy.",
+        "answer": "The population of the Suskhuri is located in the Westfjords region of Empire.",
+        "reference_token_f1": 0.5217391304347826,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Is black hole truly black?",
+        "reference": "According to general relativity, a black hole emits no lights at all. Thus it is 100% black by definition. However, when quantum effects are included, a black hole has finite temperature,  emitting lights called Hawking radiation. In this sense, a black hole is not truly black.",
+        "answer": "The male population of the Sun is the most common form of magnesium for the Sun.",
+        "reference_token_f1": 0.03636363636363636,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What did Jos\u00e9 Mar\u00eda Arizmendiarrieta do?",
+        "reference": "Jos\u00e9 Mar\u00eda Arizmendiarrieta was a Catholic Preist who settled in Mondrag\u00f3n, a town with a population of 7,000 that had not yet recovered from the poverty, hunger, exile, and tension of the Spanish Civil War.",
+        "answer": "The Porce is a private military organization that was founded in the United States.",
+        "reference_token_f1": 0.13953488372093023,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Was the hermit hummingbird hawkmoth first described in the 18th century or the 19th century?",
+        "reference": "The hermit hummingbird hawkmoth was first described in 1875, which is in the 19th century.",
+        "answer": "The name \"Nnedimma\" \"Nnedimma\" \"Nnedimma\" \"Nnedimma\" \"Nnedimma\" \u03b17,000,000,000,000",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What are some examples of tasks performed by AI?",
+        "reference": "Examples of tasks performed by AI include speech recognition, computer vision, translation between (natural) languages, and other mappings of inputs.",
+        "answer": "The study of anatomically and consciousness, mental activity and consciousness, mental activity.",
+        "reference_token_f1": 0.12903225806451613,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "How many arms does Hapalochlaena lunulata have?",
+        "reference": "Hapalochlaena lunulata is an octopus, so it must have eight arms.",
+        "answer": "The male population in the 13th century, and has a population of 720, respectively.",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "what is the greenest country ion the world",
+        "reference": "sweden",
+        "answer": "The population of 40,000 people.",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "According to this paragraph about UVA, tell me how much of UVA's academic budget foes to endowment and gifts?",
+        "reference": "19% of UVA's academic budget goes to endowment and gifts.",
+        "answer": "The population of 408.5 million people were estimated at $2.5 million.",
+        "reference_token_f1": 0.08695652173913043,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What direction did Italy Avenue go in Uruguay per this block of text?",
+        "reference": "east to west",
+        "answer": "The Porce River was founded in the region of Mongolia",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "What is Merlot?",
+        "reference": "Merlot (/\u02c8m\u025c\u02d0rlo\u028a/ MUR-loh) is a dark blue\u2013colored wine grape variety, that is used as both a blending grape and for varietal wines.",
+        "answer": "The male population of the two were found in the Westfjordian.",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What was the twist in this short story?",
+        "reference": "In the middle of the short story, the story changes from present to past narrative as Mansfield shows that events such as the music lesson, the walk, etc. all occurred in Matilda's past, and she and her brother are actually sailing away on board a ship several years down the line. The reader finds out that all that went before were memories.",
+        "answer": "The other hand, the couple was aware of the children and wasn't in the US.",
+        "reference_token_f1": 0.08955223880597014,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Given this paragraph about flashcards, is flashcard useful for learning painting?",
+        "reference": "No. Flashcards are useful for learning things based on memorization via a question-and-answer format. Painting is a creative activity. It's unlikely to be learned by memorization of existing materials. Therefore, flashcard won't be useful for learning",
+        "answer": "The dorsal war is a form of iron and piste and piste.",
+        "reference_token_f1": 0.125,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Given these paragraphs about battery storage power stations, for how long battery power storage was cheaper than open cycle gas turbine power as of 2019?",
+        "reference": "As of 2019, battery power storage is cheaper than open cycle gas turbine power for use up to two hours.",
+        "answer": "The diameter of a total of 4050 meters per hour (mm) for the $1mmm ) of water and power generating power, mistakes.",
+        "reference_token_f1": 0.21052631578947367,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "What is Sinking Sand?",
+        "reference": "Sinking Sand is most commonly known as Quicksand.",
+        "answer": "The dorsal and sea levels are generally porced.",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "When was Mahatma Gandhi born?",
+        "reference": "Mahatma Gandhi was born on October 2, 1869",
+        "answer": "The French was the first of the People's Republic of China, was the first of the People's Republic of China.",
+        "reference_token_f1": 0.08,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Given this paragraph about Mark Arminski, why was he famous and what did he study last while still at school?",
+        "reference": "Mark Arminski is an American rock concert poster artist.  He finished his formal education studying computer generated art.",
+        "answer": "The University of Virginia.",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Based on this paragraph about the early career of John C. Young (pastor), after the resignation of which whom was Young offered the presidency of Centre College in Danville, Kentucky?",
+        "reference": "Gideon Blackburn",
+        "answer": "The University of Mississippi",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "Why was it unclear who won the race?",
+        "reference": "The photofinish camera was focused on a point approximately 26.86cm forward of the true finish line.",
+        "answer": "The Pulitzer Prize is the longest of the \"Shara \", the most famous American comedy show that won the 2020s and was the first time the first single was released in 1994.",
+        "reference_token_f1": 0.10526315789473684,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Given this paragraph about a Tree well, why is it so dangerous for hikers, snowboarder, skiers and any snow practitioners",
+        "reference": "It is dangerous because it creates an area of loose snow below the branches and around the trunk, and when someone will fall into this area it can be too deep for this person to climb up before they are buried. Another dangerous aspect is the fact that they could fall head-first which could leave them injured or unconscious.",
+        "answer": "The dorsal bones are porcupines and piste and piste.",
+        "reference_token_f1": 0.09375,
+        "ends_with_punctuation": true
+      },
+      {
+        "question": "Given a reference text about S26, tell me where it begins and ends.",
+        "reference": "S26 begins in Tetlow and ends in Waidmannslust.",
+        "answer": "The Pulitzer Prize is the longest-scale and the second-s of the Type 94 S.15 is the longest-scale diameter of the Sun.\nU",
+        "reference_token_f1": 0.07142857142857142,
+        "ends_with_punctuation": false
+      },
+      {
+        "question": "If the Curated Golden Square was built as planned, what would the average cost (rounded to the nearest dollar) per square foot have been?",
+        "reference": "$3,333 per square foot = $100,000,000/ 30,000 square feet",
+        "answer": "The Porce III Dam is located in the Antarctic Circle, and the lowest ratification process for the purpose of power generation of the fastest magnesium.",
+        "reference_token_f1": 0.0,
+        "ends_with_punctuation": true
+      }
+    ],
+    "mean_reference_token_f1": 0.08474077772765264,
+    "ends_with_punctuation_rate": 0.75
+  }
+}

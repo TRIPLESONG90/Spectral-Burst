@@ -1,0 +1,105 @@
+{
+  "settings": "results/v100_wikitext2_causal_spectral_20k_20261203/settings.json",
+  "experiment": "Train the ungated causal Spectral model for 20,000 steps. Evaluate the final checkpoint and the best snapshot selected using validation only.",
+  "seed": 42,
+  "model_parameters": 11934720,
+  "test_windows": 1056,
+  "best_checkpoint": "results/v100_wikitext2_causal_spectral_20k_20261203/spectral_causal_dense_42.best.pt",
+  "last_checkpoint": "results/v100_wikitext2_causal_spectral_20k_20261203/spectral_causal_dense_42.last.pt",
+  "equivalent_train_corpus_token_passes": 53.510178157493016,
+  "schedule": "Same cosine schedule and peak learning rate as the short reference, with cosine decay stretched to the full run.",
+  "comparison": {
+    "spectral_long_best": {
+      "step": 3000,
+      "train_seconds": 147.22016355162486,
+      "supervised_tokens": 24744000,
+      "validation_bits_per_token": 6.168690919412307,
+      "test_bits_per_token": 6.438635576137174,
+      "test_first_token_bits": 6.496048888440008,
+      "test_teacher_forced_accuracy": 0.2426609992980957,
+      "greedy_eight_token_accuracy": 0.0556640625,
+      "greedy_exact_block": 0.0,
+      "graph_ms_for_64_tokens": 26.683547999709845,
+      "cached_matches_full_prefix": true,
+      "source": "results/v100_wikitext2_causal_spectral_20k_20261203/spectral_causal_dense_42.json"
+    },
+    "spectral_long_last": {
+      "step": 20000,
+      "train_seconds": 980.6158137451857,
+      "supervised_tokens": 164960000,
+      "validation_bits_per_token": 11.61135776613787,
+      "test_bits_per_token": 12.164119637039386,
+      "test_first_token_bits": 12.254387139101842,
+      "test_teacher_forced_accuracy": 0.2052556574344635,
+      "greedy_eight_token_accuracy": 0.04931640625,
+      "greedy_exact_block": 0.0,
+      "graph_ms_for_64_tokens": 27.84357196651399,
+      "cached_matches_full_prefix": true,
+      "source": "results/v100_wikitext2_causal_spectral_20k_20261203/spectral_causal_dense_42.json"
+    },
+    "spectral_short": {
+      "step": 1000,
+      "train_seconds": 49.30718557490036,
+      "supervised_tokens": 8248000,
+      "validation_bits_per_token": 6.539541924982005,
+      "test_bits_per_token": 6.69067408718481,
+      "test_first_token_bits": 6.7819507834425306,
+      "test_teacher_forced_accuracy": 0.19472065567970276,
+      "greedy_eight_token_accuracy": 0.05126953125,
+      "greedy_exact_block": 0.0,
+      "graph_ms_for_64_tokens": 27.8748688288033,
+      "cached_matches_full_prefix": true,
+      "source": "results/v100_wikitext2_causal_spectral_cache_20261203/spectral_causal_dense_42.json"
+    },
+    "gpt_short": {
+      "step": 1000,
+      "train_seconds": 50.61341192293912,
+      "supervised_tokens": 8248000,
+      "validation_bits_per_token": 6.1735270715545685,
+      "test_bits_per_token": 6.325174493779359,
+      "test_first_token_bits": 6.391006700807228,
+      "test_teacher_forced_accuracy": 0.23603220283985138,
+      "greedy_eight_token_accuracy": 0.06201171875,
+      "greedy_exact_block": 0.0,
+      "graph_ms_for_64_tokens": 75.3285784740001,
+      "source": "results/v100_wikitext2_20261203/bpe1024/gpt_42.json"
+    }
+  },
+  "differences": {
+    "spectral_long_best_minus_spectral_short": {
+      "delta_test_bits_per_token": -0.2520382079211148,
+      "paired_ci95": [
+        -0.3440219608220187,
+        -0.16419841159473766
+      ]
+    },
+    "spectral_long_best_minus_gpt_short": {
+      "delta_test_bits_per_token": 0.11346183039925316,
+      "paired_ci95": [
+        0.03969230678948489,
+        0.18385130356658588
+      ]
+    },
+    "spectral_long_last_minus_spectral_long_best": {
+      "delta_test_bits_per_token": 5.725484360348094,
+      "paired_ci95": [
+        5.510648947412317,
+        5.946702095324343
+      ]
+    }
+  },
+  "precision_checks": {
+    "cached_logit_max_abs_error": {
+      "fp32": 4.100799560546875e-05
+    },
+    "best_cached_logit_max_abs_error": {
+      "fp32": 9.5367431640625e-06,
+      "fp16": 0.0078125
+    },
+    "mixed_precision_verification_error": "Tensor-likes are not close!\n\nMismatched elements: 15 / 12288 (0.1%)\nGreatest absolute difference: 0.01611328125 at index (0, 1, 1635) (up to 0.008 allowed)\nGreatest relative difference: 0.26171875 at index (0, 2, 2388) (up to 0.02 allowed)"
+  },
+  "fp32_test_bits_per_token": {
+    "test_fp32": 12.164071481897144
+  },
+  "interval_method": "Paired percentile bootstrap over held-out text sections. The interval captures variation across text from seed 42."
+}

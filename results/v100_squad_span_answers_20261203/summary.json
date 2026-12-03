@@ -1,0 +1,1642 @@
+{
+  "dataset": "https://rajpurkar.github.io/SQuAD-explorer/",
+  "splits": {
+    "train": 40000,
+    "validation": 512,
+    "test": 96
+  },
+  "configuration": {
+    "data": "/tmp/spectral-squad1",
+    "output": "results/v100_squad_span_answers_20261203",
+    "checkpoints": [
+      "results/v100_wikitext2_causal_spectral_width640_dropout20_ema_20261203/spectral_causal_dense_42.ema.best.pt",
+      "results/v100_wikitext2_gpt_147s_20261203/gpt_42.last.pt"
+    ],
+    "prior_test": "results/v100_squad_passage_answers_20261203/model_0/spectral_causal_dense_42.json",
+    "steps": 2000,
+    "interval": 500,
+    "batch": 12,
+    "lr": 0.0003,
+    "max_length": 320,
+    "seed": 42,
+    "reader": null,
+    "question": null,
+    "passage": null
+  },
+  "models": [
+    {
+      "model": "spectral_causal_dense",
+      "source": "results/v100_wikitext2_causal_spectral_width640_dropout20_ema_20261203/spectral_causal_dense_42.ema.best.pt",
+      "checkpoint": "results/v100_squad_span_answers_20261203/spectral_causal_dense_span_reader.pt",
+      "selected_step": 2000,
+      "curve": [
+        {
+          "step": 500,
+          "validation_f1": 0.09377367184288982,
+          "validation_exact": 0.05078125,
+          "seconds": 15.157912495080382
+        },
+        {
+          "step": 1000,
+          "validation_f1": 0.11204670589088521,
+          "validation_exact": 0.0625,
+          "seconds": 30.019103383179754
+        },
+        {
+          "step": 1500,
+          "validation_f1": 0.1351723131375257,
+          "validation_exact": 0.064453125,
+          "seconds": 44.954765553120524
+        },
+        {
+          "step": 2000,
+          "validation_f1": 0.15898676136210607,
+          "validation_exact": 0.09765625,
+          "seconds": 59.78895322885364
+        }
+      ],
+      "test": {
+        "questions": 96,
+        "mean_f1": 0.20116041366041368,
+        "exact_match": 0.10416666666666667,
+        "examples": [
+          {
+            "question": "Manning was the number one pick in which draft?",
+            "evidence_span": "13 years and 48",
+            "reference": "1998",
+            "answer": "The answer is 13 years and 48.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "In Antigone, who was the target of civil disobedience?",
+            "evidence_span": "Sophocles",
+            "reference": "Creon, the current King of Thebes",
+            "answer": "The answer is Sophocles.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What is the Saxon Garden in Polish?",
+            "evidence_span": "Melodram. The Wojciech Bogus\u0142awski Theatre",
+            "reference": "Ogr\u00f3d Saski",
+            "answer": "The answer is Melodram. The Wojciech Bogus\u0142awski Theatre.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What did the Islamic State proclaim itself in 2014?",
+            "evidence_span": "Sunni Arabs",
+            "reference": "a caliphate",
+            "answer": "The answer is Sunni Arabs.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "When was the most recent Super Bowl hosted in the South Florida/Miami area?",
+            "evidence_span": "October 16, 2012",
+            "reference": "2010",
+            "answer": "The answer is October 16, 2012.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "when did the English High court find Microsoft's use of the term \"SkyDrive\" infringed on Sky's right?",
+            "evidence_span": "Microsoft",
+            "reference": "July 2013",
+            "answer": "The answer is Microsoft.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What BBC radio station will carry the game in the United Kingdom?",
+            "evidence_span": "Greg Brady, Darren Fletcher",
+            "reference": "BBC Radio 5",
+            "answer": "The answer is Greg Brady, Darren Fletcher.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Where did two of Triton's daughters set out on a journey through?",
+            "evidence_span": "Artur Oppman",
+            "reference": "depths of the oceans and seas",
+            "answer": "The answer is Artur Oppman.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What natural phenomenon did Tesla create artificially? ",
+            "evidence_span": "Colorado",
+            "reference": "lightning",
+            "answer": "The answer is Colorado.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How quick was the effect of Luther's preaching?",
+            "evidence_span": "sixth sermon, the Wittenberg",
+            "reference": "immediate",
+            "answer": "The answer is sixth sermon, the Wittenberg.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "In what treatment are nonconservative and conservative forces described?",
+            "evidence_span": "detailed treatment",
+            "reference": "statistical mechanics",
+            "answer": "The answer is detailed treatment.",
+            "f1": 0.6666666666666666,
+            "exact": false
+          },
+          {
+            "question": "What style of lace is erroneously believed by some to have Huguenot influence?",
+            "evidence_span": "Bedfordshire",
+            "reference": "'Bucks Point'",
+            "answer": "The answer is Bedfordshire.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What became the foundation of the Reformation?",
+            "evidence_span": "Reformation",
+            "reference": "Christ and His salvation",
+            "answer": "The answer is Reformation.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "When was the article published?",
+            "evidence_span": "20 December 1914",
+            "reference": "20 December 1914",
+            "answer": "The answer is 20 December 1914.",
+            "f1": 1.0,
+            "exact": true
+          },
+          {
+            "question": "Of what was the Diet of Worms an assembly? ",
+            "evidence_span": "Prince Frederick III",
+            "reference": "estates of the Holy Roman Empire",
+            "answer": "The answer is Prince Frederick III.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What is the guidebook for local churches and pastors?",
+            "evidence_span": "The Book of Discipline",
+            "reference": "The Book of Discipline",
+            "answer": "The answer is The Book of Discipline.",
+            "f1": 1.0,
+            "exact": true
+          },
+          {
+            "question": "How many times a year does The Council meet?",
+            "evidence_span": "nine",
+            "reference": "twice a year",
+            "answer": "The answer is nine.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Where did Turabi place students sympathetic to his views?",
+            "evidence_span": "Hassan al-Turabi. His National Islamic Front",
+            "reference": "university and military academy",
+            "answer": "The answer is Hassan al-Turabi. His National Islamic Front.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What is used to estimate emissions?",
+            "evidence_span": "Data Distribution Centre",
+            "reference": "default emission factors",
+            "answer": "The answer is Data Distribution Centre.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What did a survey of North American Lutherans find that Lutherans felt about Jews compared to other minority groups?",
+            "evidence_span": "Hitler and Nazism",
+            "reference": "least prejudiced",
+            "answer": "The answer is Hitler and Nazism.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Who makes up the Student Government?",
+            "evidence_span": "The University of Chicago Student Government",
+            "reference": "graduate and undergraduate students",
+            "answer": "The answer is The University of Chicago Student Government.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "When had the Brotherhood renounced violence as a means of achieving its goals?",
+            "evidence_span": "1966",
+            "reference": "By the 1970s",
+            "answer": "The answer is 1966.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Compounding was not popular in the construction of what machines?",
+            "evidence_span": "road engines and almost universal for marine engines",
+            "reference": "railway locomotives",
+            "answer": "The answer is road engines and almost universal for marine engines.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Who designed the Scottish Parliament building?",
+            "evidence_span": "Spanish architect Enric Miralles",
+            "reference": "Enric Miralles",
+            "answer": "The answer is Spanish architect Enric Miralles.",
+            "f1": 0.6666666666666666,
+            "exact": false
+          },
+          {
+            "question": "How many days was the 1996 film shown ahead of the BBC showing?",
+            "evidence_span": "12 May 1996",
+            "reference": "15 days",
+            "answer": "The answer is 12 May 1996.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What cancels our guilt and empowers us to resist the power of sin and to fully love God and neighbor?",
+            "evidence_span": "Today, justifying grace is also known as conversion, \"accepting Jesus",
+            "reference": "justifying grace",
+            "answer": "The answer is Today, justifying grace is also known as conversion, \"accepting Jesus.",
+            "f1": 0.3333333333333333,
+            "exact": false
+          },
+          {
+            "question": "What nationality is the band Coldplay?",
+            "evidence_span": "Pepsi confirmed to the Associated Press that Beyonc\u00e9, who headlined the Super Bowl",
+            "reference": "British",
+            "answer": "The answer is Pepsi confirmed to the Associated Press that Beyonc\u00e9, who headlined the Super Bowl.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "When was the University of Chicago established?",
+            "evidence_span": "1890",
+            "reference": "1890",
+            "answer": "The answer is 1890.",
+            "f1": 1.0,
+            "exact": true
+          },
+          {
+            "question": "When is the last time a fumble return touchdown happened in a Super Bowl?",
+            "evidence_span": "3rd-and-10",
+            "reference": "Super Bowl XXVIII",
+            "answer": "The answer is 3rd-and-10.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What does a writer for the International Crisis Group think the concept of political Islam is a creation of?",
+            "evidence_span": "Islamists and believe in Islamism",
+            "reference": "Americans",
+            "answer": "The answer is Islamists and believe in Islamism.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What type of animal did onlookers claim was piloting the boat?",
+            "evidence_span": "Madison Square Garden",
+            "reference": "monkey",
+            "answer": "The answer is Madison Square Garden.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Who produced the illumination for the 1524 Charter that is in the V&A library archive?",
+            "evidence_span": "Charles Dickens",
+            "reference": "Lucas Horenbout",
+            "answer": "The answer is Charles Dickens.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How many granal thylakoids can be in each granum?",
+            "evidence_span": "10\u201320",
+            "reference": "anywhere from two to a hundred",
+            "answer": "The answer is 10\u201320.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Who was Louis XIV's main rival?",
+            "evidence_span": "William III",
+            "reference": "William III of Orange",
+            "answer": "The answer is William III.",
+            "f1": 0.6666666666666666,
+            "exact": false
+          },
+          {
+            "question": "Who analyzed Tesla's belongings?",
+            "evidence_span": "Manhattan Storage and Warehouse Company",
+            "reference": "John G. Trump",
+            "answer": "The answer is Manhattan Storage and Warehouse Company.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Where was Tesla hoping to attend classes in Prague?",
+            "evidence_span": "Gospi\u0107",
+            "reference": "Charles-Ferdinand University",
+            "answer": "The answer is Gospi\u0107.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Who set up what became the Second Polish Republic?",
+            "evidence_span": "Pi\u0142s",
+            "reference": "underground leader Pi\u0142sudski",
+            "answer": "The answer is Pi\u0142s.",
+            "f1": 0.5,
+            "exact": false
+          },
+          {
+            "question": "How much did Tesla weigh?",
+            "evidence_span": "6 feet 2 inches",
+            "reference": "142 pounds",
+            "answer": "The answer is 6 feet 2 inches.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What seed was the Carolina Panthers?",
+            "evidence_span": "John Fox",
+            "reference": "number one",
+            "answer": "The answer is John Fox.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How many geomorphologic formations is Warsaw on?",
+            "evidence_span": "two",
+            "reference": "two",
+            "answer": "The answer is two.",
+            "f1": 1.0,
+            "exact": true
+          },
+          {
+            "question": "What part of the UMC calls for its bishops to uphold opposition to capital punishment?",
+            "evidence_span": "John 8:7. The General Conference of the United Methodist Church",
+            "reference": "The General Conference",
+            "answer": "The answer is John 8:7. The General Conference of the United Methodist Church.",
+            "f1": 0.8,
+            "exact": false
+          },
+          {
+            "question": "Purpose of Telnet ",
+            "evidence_span": "former ARPA IPTO director Larry Roberts",
+            "reference": "making ARPANET technology public",
+            "answer": "The answer is former ARPA IPTO director Larry Roberts.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What building from the 19th century was destroyed between the 1950s and 1960s?",
+            "evidence_span": "Wars",
+            "reference": "Leopold Kronenberg Palace",
+            "answer": "The answer is Wars.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Who did the Broncos beat tp become the AFC champions?",
+            "evidence_span": "New England Patriots",
+            "reference": "New England Patriots",
+            "answer": "The answer is New England Patriots.",
+            "f1": 1.0,
+            "exact": true
+          },
+          {
+            "question": "What right do private schools have that public schools don't?",
+            "evidence_span": "independent schools",
+            "reference": "to select their students",
+            "answer": "The answer is independent schools.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "When was John Gallagher born?",
+            "evidence_span": "1919\u20131980",
+            "reference": "1919",
+            "answer": "The answer is 1919\u20131980.",
+            "f1": 0.6666666666666666,
+            "exact": false
+          },
+          {
+            "question": "Along with the American Institute of Electrical Engineers what other institute eventually became the IEEE?",
+            "evidence_span": "Tesla served as a vice president of the American Institute of Electrical Engineers",
+            "reference": "the Institute of Radio Engineers",
+            "answer": "The answer is Tesla served as a vice president of the American Institute of Electrical Engineers.",
+            "f1": 0.4,
+            "exact": false
+          },
+          {
+            "question": "An illustrated, paraphrased version of this appeared when?",
+            "evidence_span": "Jean de R\u00e9ly, was printed in Paris",
+            "reference": "1487",
+            "answer": "The answer is Jean de R\u00e9ly, was printed in Paris.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Where was Parliament temporarily relocated to in May of 2000?",
+            "evidence_span": "General Assembly Hall of the Church of Scotland",
+            "reference": "former Strathclyde Regional Council debating chamber in Glasgow",
+            "answer": "The answer is General Assembly Hall of the Church of Scotland.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Who sacked Cam Newton at the end of the half?",
+            "evidence_span": "Kony Ealy",
+            "reference": "DeMarcus Ware",
+            "answer": "The answer is Kony Ealy.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "When did Prime Minister Wilson commit to some form of devolved legislature?",
+            "evidence_span": "1974. However, it was not until 1978",
+            "reference": "1974",
+            "answer": "The answer is 1974. However, it was not until 1978.",
+            "f1": 0.25,
+            "exact": false
+          },
+          {
+            "question": "How many museums are in Warsaw?",
+            "evidence_span": "60",
+            "reference": "60",
+            "answer": "The answer is 60.",
+            "f1": 1.0,
+            "exact": true
+          },
+          {
+            "question": "How do both chloroplast membranes compare to cyanobacterium's original double membranes?",
+            "evidence_span": "evidence that they are the descendants of endosymbiotic cyanobacteria",
+            "reference": "homologous",
+            "answer": "The answer is evidence that they are the descendants of endosymbiotic cyanobacteria.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Where did France win a war in the 1950's",
+            "evidence_span": "Charles de Gaulle",
+            "reference": "Algeria",
+            "answer": "The answer is Charles de Gaulle.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Where are pyrenoids found?",
+            "evidence_span": "pyrenoids",
+            "reference": "The chloroplasts of some hornworts and algae",
+            "answer": "The answer is pyrenoids.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Where was Super Bowl 50 held?",
+            "evidence_span": "Levi's Stadium in the San Francisco Bay Area at Santa Clara",
+            "reference": "Santa Clara, California.",
+            "answer": "The answer is Levi's Stadium in the San Francisco Bay Area at Santa Clara.",
+            "f1": 0.42857142857142855,
+            "exact": false
+          },
+          {
+            "question": "In what year did the Tenth Doctor appear in the Sarah Jane series?",
+            "evidence_span": "24 September 2007",
+            "reference": "2009",
+            "answer": "The answer is 24 September 2007.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What cataloging system was used by the National Art Library from the 1980s to the 1990s?",
+            "evidence_span": "MODES",
+            "reference": "MODES",
+            "answer": "The answer is MODES.",
+            "f1": 1.0,
+            "exact": true
+          },
+          {
+            "question": "Which team won Super Bowl 50.",
+            "evidence_span": "Levi's Stadium in the San Francisco Bay Area at Santa Clara",
+            "reference": "Denver Broncos",
+            "answer": "The answer is Levi's Stadium in the San Francisco Bay Area at Santa Clara.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What day was the game played on?",
+            "evidence_span": "February 7, 2016",
+            "reference": "February 7, 2016",
+            "answer": "The answer is February 7, 2016.",
+            "f1": 1.0,
+            "exact": true
+          },
+          {
+            "question": "What event was the worst example of Huguenot persecution?",
+            "evidence_span": "St. Bartholomew's Day massacre",
+            "reference": "St. Bartholomew's Day massacre",
+            "answer": "The answer is St. Bartholomew's Day massacre.",
+            "f1": 1.0,
+            "exact": true
+          },
+          {
+            "question": "What was the name of the set top box manufacturer that BSkyB was having issues with?",
+            "evidence_span": "Sky+",
+            "reference": "Thomson",
+            "answer": "The answer is Sky+.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What 2015 NFL team one the AFC playoff?",
+            "evidence_span": "Levi's Stadium",
+            "reference": "Denver Broncos",
+            "answer": "The answer is Levi's Stadium.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How much money did John Jacob Astor IV provide Tesla with?",
+            "evidence_span": "1899, John Jacob Astor IV invested $100,000",
+            "reference": "$100,000",
+            "answer": "The answer is 1899, John Jacob Astor IV invested $100,000.",
+            "f1": 0.4,
+            "exact": false
+          },
+          {
+            "question": "What was the name of the Doctor Who special created for Comic Relief?",
+            "evidence_span": "Doctor Who and the Curse",
+            "reference": "Doctor Who and the Curse of Fatal Death",
+            "answer": "The answer is Doctor Who and the Curse.",
+            "f1": 0.7272727272727273,
+            "exact": false
+          },
+          {
+            "question": "Where is the Congress Hall located?",
+            "evidence_span": "Teatr Wielki",
+            "reference": "in the Palace of Culture and Science",
+            "answer": "The answer is Teatr Wielki.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What is the full name of the ASER?",
+            "evidence_span": "Legally, only non-profit trusts and societies",
+            "reference": "Annual Status of Education Report",
+            "answer": "The answer is Legally, only non-profit trusts and societies.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "At what degree are the pistons of a two-cylinder compound connected to the cranks?",
+            "evidence_span": "4-cylinder",
+            "reference": "90",
+            "answer": "The answer is 4-cylinder.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What did the particle do to Tesla?",
+            "evidence_span": "Tesla",
+            "reference": "physically strike him",
+            "answer": "The answer is Tesla.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What is Victoria's largest non-Christian religion?",
+            "evidence_span": "Anglicans",
+            "reference": "Buddhism",
+            "answer": "The answer is Anglicans.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Unsurprisingly, the mujahideen's victory against the Soviets in the 1980s failed to produce what?",
+            "evidence_span": "Taliban",
+            "reference": "justice and prosperity",
+            "answer": "The answer is Taliban.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What did Luther use as accompaniment to his hymns?",
+            "evidence_span": "Gott\" (\"A Mighty Fortress Is Our God",
+            "reference": "lute",
+            "answer": "The answer is Gott\" (\"A Mighty Fortress Is Our God.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How do bills pass through Parliament?",
+            "evidence_span": "ministers",
+            "reference": "in a number of stages",
+            "answer": "The answer is ministers.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What time of day did these reformed supposedly gather to engage in Huguenot rituals?",
+            "evidence_span": "Roman Catholics",
+            "reference": "night",
+            "answer": "The answer is Roman Catholics.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How many people attended the funeral?",
+            "evidence_span": "10 January 1943",
+            "reference": "two thousand",
+            "answer": "The answer is 10 January 1943.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What type of power was displayed at the World's fair by Westinghouse and Tesla?",
+            "evidence_span": "Tesla Polyphase System",
+            "reference": "AC power",
+            "answer": "The answer is Tesla Polyphase System.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How did Luther express the destruction?",
+            "evidence_span": "May 1525",
+            "reference": "the devil's work",
+            "answer": "The answer is May 1525.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What is the universal band that digital recievers will receive free to air channels on?",
+            "evidence_span": "Sky service",
+            "reference": "Ku band",
+            "answer": "The answer is Sky service.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What was the one linear HD channel Virgin Media carried from November 2006 to July 2009?",
+            "evidence_span": "HD channel, BBC HD",
+            "reference": "BBC HD",
+            "answer": "The answer is HD channel, BBC HD.",
+            "f1": 0.6666666666666666,
+            "exact": false
+          },
+          {
+            "question": "At this time where was Luther's focus centered?",
+            "evidence_span": "Little Horn of Daniel",
+            "reference": "Daniel 8:9\u201312, 23\u201325",
+            "answer": "The answer is Little Horn of Daniel.",
+            "f1": 0.75,
+            "exact": false
+          },
+          {
+            "question": "Who contends that Luther did not intend to oppose the church?",
+            "evidence_span": "The Ninety",
+            "reference": "Hans Hillerbrand",
+            "answer": "The answer is The Ninety.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What theatre was the best example of \"Polish monumental theatre\"?",
+            "evidence_span": "Melodram. The Wojciech Bogus\u0142awski Theatre",
+            "reference": "Wojciech Bogus\u0142awski Theatre",
+            "answer": "The answer is Melodram. The Wojciech Bogus\u0142awski Theatre.",
+            "f1": 0.8888888888888888,
+            "exact": false
+          },
+          {
+            "question": "What was the theme of Super Bowl 50?",
+            "evidence_span": "Levi's Stadium in the San Francisco Bay Area at Santa Clara",
+            "reference": "\"golden anniversary\"",
+            "answer": "The answer is Levi's Stadium in the San Francisco Bay Area at Santa Clara.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How many interceptions did Aqib Talib have for the regular season?",
+            "evidence_span": "4,530",
+            "reference": "three.",
+            "answer": "The answer is 4,530.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What is the annual construction industry revenue in 2014?",
+            "evidence_span": "$960 billion",
+            "reference": "$960 billion",
+            "answer": "The answer is $960 billion.",
+            "f1": 1.0,
+            "exact": true
+          },
+          {
+            "question": "Where were Luther's hymns included?",
+            "evidence_span": "Johann Walter, Eyn geystlich Gesangk Buchley",
+            "reference": "early Lutheran hymnals",
+            "answer": "The answer is Johann Walter, Eyn geystlich Gesangk Buchley.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What Doctor Who story from 1970 is available on Blu-ray?",
+            "evidence_span": "BBC Video",
+            "reference": "Spearhead from Space",
+            "answer": "The answer is BBC Video.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How many full time teachers does Victoria have?",
+            "evidence_span": "540,800 students were enrolled in public schools, and just over 311,800",
+            "reference": "63,519",
+            "answer": "The answer is 540,800 students were enrolled in public schools, and just over 311,800.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What was the episode name of Simpson's first Doctor Who score?",
+            "evidence_span": "Dudley Simpson",
+            "reference": "Planet of Giants",
+            "answer": "The answer is Dudley Simpson.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "At what angle were the groups of pistons set in relation to one another in a 4-cylinder compound?",
+            "evidence_span": "cranks",
+            "reference": "90",
+            "answer": "The answer is cranks.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "The V&A is looking to open a branded gallery in which city in Scotland?",
+            "evidence_span": "University of Dundee",
+            "reference": "Dundee",
+            "answer": "The answer is University of Dundee.",
+            "f1": 0.5,
+            "exact": false
+          },
+          {
+            "question": "What social construct did Huguenot refugees in Canterbury practice?",
+            "evidence_span": "Turnagain",
+            "reference": "economic separation",
+            "answer": "The answer is Turnagain.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Who came up with the concept that falling objects fell at the same speed regardless of weight?",
+            "evidence_span": "Isaac Newton",
+            "reference": "Galileo",
+            "answer": "The answer is Isaac Newton.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What animals did Tesla care for?",
+            "evidence_span": "Tesla",
+            "reference": "pigeons",
+            "answer": "The answer is Tesla.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Which famous Indian practiced civil disobedience?",
+            "evidence_span": "Peterloo massacre of 1819, poet Percy Shelley",
+            "reference": "Gandhi",
+            "answer": "The answer is Peterloo massacre of 1819, poet Percy Shelley.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What was the theme of Super Bowl 50?",
+            "evidence_span": "Levi's Stadium in the San Francisco Bay Area at Santa Clara",
+            "reference": "\"golden anniversary\"",
+            "answer": "The answer is Levi's Stadium in the San Francisco Bay Area at Santa Clara.",
+            "f1": 0.0,
+            "exact": false
+          }
+        ]
+      }
+    },
+    {
+      "model": "gpt",
+      "source": "results/v100_wikitext2_gpt_147s_20261203/gpt_42.last.pt",
+      "checkpoint": "results/v100_squad_span_answers_20261203/gpt_span_reader.pt",
+      "selected_step": 500,
+      "curve": [
+        {
+          "step": 500,
+          "validation_f1": 0.1919991514126166,
+          "validation_exact": 0.1015625,
+          "seconds": 9.250342458020896
+        },
+        {
+          "step": 1000,
+          "validation_f1": 0.1809568258569167,
+          "validation_exact": 0.095703125,
+          "seconds": 18.39146132208407
+        },
+        {
+          "step": 1500,
+          "validation_f1": 0.1814891746963209,
+          "validation_exact": 0.10546875,
+          "seconds": 27.32857209024951
+        },
+        {
+          "step": 2000,
+          "validation_f1": 0.1792314454531161,
+          "validation_exact": 0.111328125,
+          "seconds": 36.34758636727929
+        }
+      ],
+      "test": {
+        "questions": 96,
+        "mean_f1": 0.15167044454728282,
+        "exact_match": 0.08333333333333333,
+        "examples": [
+          {
+            "question": "Manning was the number one pick in which draft?",
+            "evidence_span": "39",
+            "reference": "1998",
+            "answer": "The answer is 39.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "In Antigone, who was the target of civil disobedience?",
+            "evidence_span": "Sophocles",
+            "reference": "Creon, the current King of Thebes",
+            "answer": "The answer is Sophocles.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What is the Saxon Garden in Polish?",
+            "evidence_span": "Upati Institute",
+            "reference": "Ogr\u00f3d Saski",
+            "answer": "The answer is Upati Institute.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What did the Islamic State proclaim itself in 2014?",
+            "evidence_span": "Sunni Arabs from Iraq and Syria",
+            "reference": "a caliphate",
+            "answer": "The answer is Sunni Arabs from Iraq and Syria.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "When was the most recent Super Bowl hosted in the South Florida/Miami area?",
+            "evidence_span": "1985",
+            "reference": "2010",
+            "answer": "The answer is 1985.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "when did the English High court find Microsoft's use of the term \"SkyDrive\" infringed on Sky's right?",
+            "evidence_span": "27 January 2014",
+            "reference": "July 2013",
+            "answer": "The answer is 27 January 2014.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What BBC radio station will carry the game in the United Kingdom?",
+            "evidence_span": "BBC will carry",
+            "reference": "BBC Radio 5",
+            "answer": "The answer is BBC will carry.",
+            "f1": 0.3333333333333333,
+            "exact": false
+          },
+          {
+            "question": "Where did two of Triton's daughters set out on a journey through?",
+            "evidence_span": "Copenhagen. The second mermaid reached the mouth of the Vistula River",
+            "reference": "depths of the oceans and seas",
+            "answer": "The answer is Copenhagen. The second mermaid reached the mouth of the Vistula River.",
+            "f1": 0.15384615384615385,
+            "exact": false
+          },
+          {
+            "question": "What natural phenomenon did Tesla create artificially? ",
+            "evidence_span": "Cripple Creek, Colorado. People walking along the street observed sparks",
+            "reference": "lightning",
+            "answer": "The answer is Cripple Creek, Colorado. People walking along the street observed sparks.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How quick was the effect of Luther's preaching?",
+            "evidence_span": "six",
+            "reference": "immediate",
+            "answer": "The answer is six.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "In what treatment are nonconservative and conservative forces described?",
+            "evidence_span": "heat. According to the Second law of thermodynamics",
+            "reference": "statistical mechanics",
+            "answer": "The answer is heat. According to the Second law of thermodynamics.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What style of lace is erroneously believed by some to have Huguenot influence?",
+            "evidence_span": "Bedfordshire",
+            "reference": "'Bucks Point'",
+            "answer": "The answer is Bedfordshire.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What became the foundation of the Reformation?",
+            "evidence_span": "Luther's rediscovery of \"Christ and His salvation",
+            "reference": "Christ and His salvation",
+            "answer": "The answer is Luther's rediscovery of \"Christ and His salvation.",
+            "f1": 0.6666666666666666,
+            "exact": false
+          },
+          {
+            "question": "When was the article published?",
+            "evidence_span": "20 December 1914",
+            "reference": "20 December 1914",
+            "answer": "The answer is 20 December 1914.",
+            "f1": 1.0,
+            "exact": true
+          },
+          {
+            "question": "Of what was the Diet of Worms an assembly? ",
+            "evidence_span": "Emperor Charles V presiding. Prince Frederick III",
+            "reference": "estates of the Holy Roman Empire",
+            "answer": "The answer is Emperor Charles V presiding. Prince Frederick III.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What is the guidebook for local churches and pastors?",
+            "evidence_span": "All UM churches",
+            "reference": "The Book of Discipline",
+            "answer": "The answer is All UM churches.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How many times a year does The Council meet?",
+            "evidence_span": "nine",
+            "reference": "twice a year",
+            "answer": "The answer is nine.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Where did Turabi place students sympathetic to his views?",
+            "evidence_span": "1979",
+            "reference": "university and military academy",
+            "answer": "The answer is 1979.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What is used to estimate emissions?",
+            "evidence_span": "National Greenhouse Gas Inventories",
+            "reference": "default emission factors",
+            "answer": "The answer is National Greenhouse Gas Inventories.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What did a survey of North American Lutherans find that Lutherans felt about Jews compared to other minority groups?",
+            "evidence_span": "Nazis gained disproportionately",
+            "reference": "least prejudiced",
+            "answer": "The answer is Nazis gained disproportionately.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Who makes up the Student Government?",
+            "evidence_span": "President with the assistance of two Vice Presidents, one for Administration",
+            "reference": "graduate and undergraduate students",
+            "answer": "The answer is President with the assistance of two Vice Presidents, one for Administration.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "When had the Brotherhood renounced violence as a means of achieving its goals?",
+            "evidence_span": "1966",
+            "reference": "By the 1970s",
+            "answer": "The answer is 1966.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Compounding was not popular in the construction of what machines?",
+            "evidence_span": "harsh railway operating environment and limited space afforded by the loading gauge",
+            "reference": "railway locomotives",
+            "answer": "The answer is harsh railway operating environment and limited space afforded by the loading gauge.",
+            "f1": 0.15384615384615385,
+            "exact": false
+          },
+          {
+            "question": "Who designed the Scottish Parliament building?",
+            "evidence_span": "Design Principal Tony Kettle",
+            "reference": "Enric Miralles",
+            "answer": "The answer is Design Principal Tony Kettle.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How many days was the 1996 film shown ahead of the BBC showing?",
+            "evidence_span": "four",
+            "reference": "15 days",
+            "answer": "The answer is four.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What cancels our guilt and empowers us to resist the power of sin and to fully love God and neighbor?",
+            "evidence_span": "Jesus",
+            "reference": "justifying grace",
+            "answer": "The answer is Jesus.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What nationality is the band Coldplay?",
+            "evidence_span": "Super Bowl XLVII halftime",
+            "reference": "British",
+            "answer": "The answer is Super Bowl XLVII halftime.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "When was the University of Chicago established?",
+            "evidence_span": "1890",
+            "reference": "1890",
+            "answer": "The answer is 1890.",
+            "f1": 1.0,
+            "exact": true
+          },
+          {
+            "question": "When is the last time a fumble return touchdown happened in a Super Bowl?",
+            "evidence_span": "1993",
+            "reference": "Super Bowl XXVIII",
+            "answer": "The answer is 1993.",
+            "f1": 1.0,
+            "exact": true
+          },
+          {
+            "question": "What does a writer for the International Crisis Group think the concept of political Islam is a creation of?",
+            "evidence_span": "Similarly, a writer for the International Crisis Group",
+            "reference": "Americans",
+            "answer": "The answer is Similarly, a writer for the International Crisis Group.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What type of animal did onlookers claim was piloting the boat?",
+            "evidence_span": "Teleautomatics",
+            "reference": "monkey",
+            "answer": "The answer is Teleautomatics.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Who produced the illumination for the 1524 Charter that is in the V&A library archive?",
+            "evidence_span": "William Morris",
+            "reference": "Lucas Horenbout",
+            "answer": "The answer is William Morris.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How many granal thylakoids can be in each granum?",
+            "evidence_span": "20",
+            "reference": "anywhere from two to a hundred",
+            "answer": "The answer is 20.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Who was Louis XIV's main rival?",
+            "evidence_span": "the wealthy and Calvinist Dutch Republic",
+            "reference": "William III of Orange",
+            "answer": "The answer is the wealthy and Calvinist Dutch Republic.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Who analyzed Tesla's belongings?",
+            "evidence_span": "Manhattan Storage",
+            "reference": "John G. Trump",
+            "answer": "The answer is Manhattan Storage.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Where was Tesla hoping to attend classes in Prague?",
+            "evidence_span": "Czech, another required subject. Tesla",
+            "reference": "Charles-Ferdinand University",
+            "answer": "The answer is Czech, another required subject. Tesla.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Who set up what became the Second Polish Republic?",
+            "evidence_span": "4 August 1915 until November 1918. The Allied Armistice",
+            "reference": "underground leader Pi\u0142sudski",
+            "answer": "The answer is 4 August 1915 until November 1918. The Allied Armistice.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How much did Tesla weigh?",
+            "evidence_span": "142",
+            "reference": "142 pounds",
+            "answer": "The answer is 142.",
+            "f1": 0.6666666666666666,
+            "exact": false
+          },
+          {
+            "question": "What seed was the Carolina Panthers?",
+            "evidence_span": "John Fox in their last Super Bowl appearance prior to Super Bowl",
+            "reference": "number one",
+            "answer": "The answer is John Fox in their last Super Bowl appearance prior to Super Bowl.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How many geomorphologic formations is Warsaw on?",
+            "evidence_span": "two",
+            "reference": "two",
+            "answer": "The answer is two.",
+            "f1": 1.0,
+            "exact": true
+          },
+          {
+            "question": "What part of the UMC calls for its bishops to uphold opposition to capital punishment?",
+            "evidence_span": "ethnic and religious minorities",
+            "reference": "The General Conference",
+            "answer": "The answer is ethnic and religious minorities.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Purpose of Telnet ",
+            "evidence_span": "ARPA IPTO director",
+            "reference": "making ARPANET technology public",
+            "answer": "The answer is ARPA IPTO director.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What building from the 19th century was destroyed between the 1950s and 1960s?",
+            "evidence_span": "Warsaw's mixture of architectural styles",
+            "reference": "Leopold Kronenberg Palace",
+            "answer": "The answer is Warsaw's mixture of architectural styles.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Who did the Broncos beat tp become the AFC champions?",
+            "evidence_span": "Super Bowl XLIX champion New England",
+            "reference": "New England Patriots",
+            "answer": "The answer is Super Bowl XLIX champion New England.",
+            "f1": 0.4444444444444444,
+            "exact": false
+          },
+          {
+            "question": "What right do private schools have that public schools don't?",
+            "evidence_span": "mandatory taxation",
+            "reference": "to select their students",
+            "answer": "The answer is mandatory taxation.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "When was John Gallagher born?",
+            "evidence_span": "20th century",
+            "reference": "1919",
+            "answer": "The answer is 20th century.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Along with the American Institute of Electrical Engineers what other institute eventually became the IEEE?",
+            "evidence_span": "Tesla served as a vice president of the American Institute",
+            "reference": "the Institute of Radio Engineers",
+            "answer": "The answer is Tesla served as a vice president of the American Institute.",
+            "f1": 0.3333333333333333,
+            "exact": false
+          },
+          {
+            "question": "An illustrated, paraphrased version of this appeared when?",
+            "evidence_span": "1487",
+            "reference": "1487",
+            "answer": "The answer is 1487.",
+            "f1": 1.0,
+            "exact": true
+          },
+          {
+            "question": "Where was Parliament temporarily relocated to in May of 2000?",
+            "evidence_span": "General Assembly Hall",
+            "reference": "former Strathclyde Regional Council debating chamber in Glasgow",
+            "answer": "The answer is General Assembly Hall.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Who sacked Cam Newton at the end of the half?",
+            "evidence_span": "Manning pass to himself and then intercepted it, returning the ball 19 yards",
+            "reference": "DeMarcus Ware",
+            "answer": "The answer is Manning pass to himself and then intercepted it, returning the ball 19 yards.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "When did Prime Minister Wilson commit to some form of devolved legislature?",
+            "evidence_span": "1978",
+            "reference": "1974",
+            "answer": "The answer is 1978.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How many museums are in Warsaw?",
+            "evidence_span": "60",
+            "reference": "60",
+            "answer": "The answer is 60.",
+            "f1": 1.0,
+            "exact": true
+          },
+          {
+            "question": "How do both chloroplast membranes compare to cyanobacterium's original double membranes?",
+            "evidence_span": "about the outer and inner chloroplast membranes",
+            "reference": "homologous",
+            "answer": "The answer is about the outer and inner chloroplast membranes.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Where did France win a war in the 1950's",
+            "evidence_span": "Empire",
+            "reference": "Algeria",
+            "answer": "The answer is Empire.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Where are pyrenoids found?",
+            "evidence_span": "pyrenoids. They are not found in higher plants. Pyrenoids",
+            "reference": "The chloroplasts of some hornworts and algae",
+            "answer": "The answer is pyrenoids. They are not found in higher plants. Pyrenoids.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Where was Super Bowl 50 held?",
+            "evidence_span": "Super Bowl 50 was an American football game to determine the champion of the National Football League",
+            "reference": "Santa Clara, California.",
+            "answer": "The answer is Super Bowl 50 was an American football game to determine the champion of the National Football League.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "In what year did the Tenth Doctor appear in the Sarah Jane series?",
+            "evidence_span": "2008",
+            "reference": "2009",
+            "answer": "The answer is 2008.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What cataloging system was used by the National Art Library from the 1980s to the 1990s?",
+            "evidence_span": "MODES cataloging system",
+            "reference": "MODES",
+            "answer": "The answer is MODES cataloging system.",
+            "f1": 0.5,
+            "exact": false
+          },
+          {
+            "question": "Which team won Super Bowl 50.",
+            "evidence_span": "Super Bowl",
+            "reference": "Denver Broncos",
+            "answer": "The answer is Super Bowl.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What day was the game played on?",
+            "evidence_span": "Super Bowl 50 was an American football game to determine the champion of the National Football League",
+            "reference": "February 7, 2016",
+            "answer": "The answer is Super Bowl 50 was an American football game to determine the champion of the National Football League.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What event was the worst example of Huguenot persecution?",
+            "evidence_span": "St. Bartholomew's Day",
+            "reference": "St. Bartholomew's Day massacre",
+            "answer": "The answer is St. Bartholomew's Day.",
+            "f1": 0.8888888888888888,
+            "exact": false
+          },
+          {
+            "question": "What was the name of the set top box manufacturer that BSkyB was having issues with?",
+            "evidence_span": "Sky announced the total number of homes",
+            "reference": "Thomson",
+            "answer": "The answer is Sky announced the total number of homes.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What 2015 NFL team one the AFC playoff?",
+            "evidence_span": "Super Bowl L\"",
+            "reference": "Denver Broncos",
+            "answer": "The answer is Super Bowl L\".",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How much money did John Jacob Astor IV provide Tesla with?",
+            "evidence_span": "$100,000",
+            "reference": "$100,000",
+            "answer": "The answer is $100,000.",
+            "f1": 1.0,
+            "exact": true
+          },
+          {
+            "question": "What was the name of the Doctor Who special created for Comic Relief?",
+            "evidence_span": "Richard E. Grant, Jim Broadbent, Hugh Grant and Joanna Lumley",
+            "reference": "Doctor Who and the Curse of Fatal Death",
+            "answer": "The answer is Richard E. Grant, Jim Broadbent, Hugh Grant and Joanna Lumley.",
+            "f1": 0.11764705882352941,
+            "exact": false
+          },
+          {
+            "question": "Where is the Congress Hall located?",
+            "evidence_span": "International Fr\u00e9d\u00e9ric Chopin Piano Competition",
+            "reference": "in the Palace of Culture and Science",
+            "answer": "The answer is International Fr\u00e9d\u00e9ric Chopin Piano Competition.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What is the full name of the ASER?",
+            "evidence_span": "A key difference between the government and private schools is that the medium of education in private schools is English",
+            "reference": "Annual Status of Education Report",
+            "answer": "The answer is A key difference between the government and private schools is that the medium of education in private schools is English.",
+            "f1": 0.18181818181818182,
+            "exact": false
+          },
+          {
+            "question": "At what degree are the pistons of a two-cylinder compound connected to the cranks?",
+            "evidence_span": "135",
+            "reference": "90",
+            "answer": "The answer is 135.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What did the particle do to Tesla?",
+            "evidence_span": "Tesla said he could feel a sharp stinging",
+            "reference": "physically strike him",
+            "answer": "The answer is Tesla said he could feel a sharp stinging.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What is Victoria's largest non-Christian religion?",
+            "evidence_span": "Christian. Roman Catholics form the single largest religious group in the state with 26.7%",
+            "reference": "Buddhism",
+            "answer": "The answer is Christian. Roman Catholics form the single largest religious group in the state with 26.7%.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Unsurprisingly, the mujahideen's victory against the Soviets in the 1980s failed to produce what?",
+            "evidence_span": "Taliban rose to power, defeated most of the warlords and took over roughly 80%",
+            "reference": "justice and prosperity",
+            "answer": "The answer is Taliban rose to power, defeated most of the warlords and took over roughly 80%.",
+            "f1": 0.125,
+            "exact": false
+          },
+          {
+            "question": "What did Luther use as accompaniment to his hymns?",
+            "evidence_span": "German hymns",
+            "reference": "lute",
+            "answer": "The answer is German hymns.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How do bills pass through Parliament?",
+            "evidence_span": "one",
+            "reference": "in a number of stages",
+            "answer": "The answer is one.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What time of day did these reformed supposedly gather to engage in Huguenot rituals?",
+            "evidence_span": "Tours that the pr\u00e9tendus r\u00e9form\u00e9s",
+            "reference": "night",
+            "answer": "The answer is Tours that the pr\u00e9tendus r\u00e9form\u00e9s.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How many people attended the funeral?",
+            "evidence_span": "12 January, two",
+            "reference": "two thousand",
+            "answer": "The answer is 12 January, two.",
+            "f1": 0.4,
+            "exact": false
+          },
+          {
+            "question": "What type of power was displayed at the World's fair by Westinghouse and Tesla?",
+            "evidence_span": "Tesla Polyphase",
+            "reference": "AC power",
+            "answer": "The answer is Tesla Polyphase.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How did Luther express the destruction?",
+            "evidence_span": "1525",
+            "reference": "the devil's work",
+            "answer": "The answer is 1525.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What is the universal band that digital recievers will receive free to air channels on?",
+            "evidence_span": "VideoGuard UK",
+            "reference": "Ku band",
+            "answer": "The answer is VideoGuard UK.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What was the one linear HD channel Virgin Media carried from November 2006 to July 2009?",
+            "evidence_span": "NTL:Telewest) started to offer a high-definition",
+            "reference": "BBC HD",
+            "answer": "The answer is NTL:Telewest) started to offer a high-definition.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "At this time where was Luther's focus centered?",
+            "evidence_span": "1521",
+            "reference": "Daniel 8:9\u201312, 23\u201325",
+            "answer": "The answer is 1521.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Who contends that Luther did not intend to oppose the church?",
+            "evidence_span": "Luther had no intention",
+            "reference": "Hans Hillerbrand",
+            "answer": "The answer is Luther had no intention.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What theatre was the best example of \"Polish monumental theatre\"?",
+            "evidence_span": "Upati Institute",
+            "reference": "Wojciech Bogus\u0142awski Theatre",
+            "answer": "The answer is Upati Institute.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What was the theme of Super Bowl 50?",
+            "evidence_span": "Super Bowl L\"",
+            "reference": "\"golden anniversary\"",
+            "answer": "The answer is Super Bowl L\".",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How many interceptions did Aqib Talib have for the regular season?",
+            "evidence_span": "three",
+            "reference": "three.",
+            "answer": "The answer is three.",
+            "f1": 1.0,
+            "exact": true
+          },
+          {
+            "question": "What is the annual construction industry revenue in 2014?",
+            "evidence_span": "5.8 million as of April 2013, with a 13.2%",
+            "reference": "$960 billion",
+            "answer": "The answer is 5.8 million as of April 2013, with a 13.2%.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Where were Luther's hymns included?",
+            "evidence_span": "Johann Walter, Eyn geystlich Gesangk Buchley",
+            "reference": "early Lutheran hymnals",
+            "answer": "The answer is Johann Walter, Eyn geystlich Gesangk Buchley.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What Doctor Who story from 1970 is available on Blu-ray?",
+            "evidence_span": "Laserdisc and many have also been released on Betamax tape",
+            "reference": "Spearhead from Space",
+            "answer": "The answer is Laserdisc and many have also been released on Betamax tape.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "How many full time teachers does Victoria have?",
+            "evidence_span": "462,000 students were enrolled in primary schools and more than 390,000",
+            "reference": "63,519",
+            "answer": "The answer is 462,000 students were enrolled in primary schools and more than 390,000.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What was the episode name of Simpson's first Doctor Who score?",
+            "evidence_span": "Simpson's first Doctor Who score was Planet of Giants",
+            "reference": "Planet of Giants",
+            "answer": "The answer is Simpson's first Doctor Who score was Planet of Giants.",
+            "f1": 0.46153846153846156,
+            "exact": false
+          },
+          {
+            "question": "At what angle were the groups of pistons set in relation to one another in a 4-cylinder compound?",
+            "evidence_span": "135",
+            "reference": "90",
+            "answer": "The answer is 135.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "The V&A is looking to open a branded gallery in which city in Scotland?",
+            "evidence_span": "\u00a376 million",
+            "reference": "Dundee",
+            "answer": "The answer is \u00a376 million.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What social construct did Huguenot refugees in Canterbury practice?",
+            "evidence_span": "Such economic separation",
+            "reference": "economic separation",
+            "answer": "The answer is Such economic separation.",
+            "f1": 0.8,
+            "exact": false
+          },
+          {
+            "question": "Who came up with the concept that falling objects fell at the same speed regardless of weight?",
+            "evidence_span": "celestial objects",
+            "reference": "Galileo",
+            "answer": "The answer is celestial objects.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "What animals did Tesla care for?",
+            "evidence_span": "Tesla",
+            "reference": "pigeons",
+            "answer": "The answer is Tesla.",
+            "f1": 0.0,
+            "exact": false
+          },
+          {
+            "question": "Which famous Indian practiced civil disobedience?",
+            "evidence_span": "Gandhi would often quote Shelley",
+            "reference": "Gandhi",
+            "answer": "The answer is Gandhi would often quote Shelley.",
+            "f1": 0.3333333333333333,
+            "exact": false
+          },
+          {
+            "question": "What was the theme of Super Bowl 50?",
+            "evidence_span": "Super Bowl L\"",
+            "reference": "\"golden anniversary\"",
+            "answer": "The answer is Super Bowl L\".",
+            "f1": 0.0,
+            "exact": false
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "experiment": "Train the existing GPT baseline for the V100 time required to reach the Spectral validation-selected checkpoint.",
+  "train_seconds_budget": 147.22016355162486,
+  "settings": "results/v100_wikitext2_gpt_147s_20261203/settings.json",
+  "seed": 42,
+  "test_windows": 1056,
+  "gpt_parameters": 12220416,
+  "spectral_parameters": 11934720,
+  "comparison": {
+    "gpt_time_budget": {
+      "source": "results/v100_wikitext2_gpt_147s_20261203/gpt_42.json",
+      "step": 2902,
+      "train_seconds": 147.25163124222308,
+      "supervised_tokens": 23935696,
+      "validation_bits_per_token": 5.6925882513410775,
+      "test_bits_per_token": 5.825262891487984,
+      "test_first_token_bits": 5.965759646561434,
+      "test_teacher_forced_token_accuracy": 0.29403406381607056,
+      "greedy_eight_token_accuracy": 0.06787109375,
+      "graph_ms_for_64_tokens": 75.72184409946203
+    },
+    "gpt_best_validation": {
+      "source": "results/v100_wikitext2_gpt_147s_20261203/gpt_42.json",
+      "step": 2500,
+      "train_seconds": 126.8694455199875,
+      "supervised_tokens": 20620000,
+      "validation_bits_per_token": 5.651749938997799,
+      "test_bits_per_token": 5.824338312756947,
+      "test_first_token_bits": 5.898937507395198,
+      "test_teacher_forced_token_accuracy": 0.2930871248245239,
+      "greedy_eight_token_accuracy": 0.076171875,
+      "graph_ms_for_64_tokens": 75.71511226706207
+    },
+    "spectral_time_reference": {
+      "source": "results/v100_wikitext2_causal_spectral_20k_20261203/spectral_causal_dense_42.json",
+      "step": 3000,
+      "train_seconds": 147.22016355162486,
+      "supervised_tokens": 24744000,
+      "validation_bits_per_token": 6.168690919412307,
+      "test_bits_per_token": 6.438635576137174,
+      "test_first_token_bits": 6.496048888440008,
+      "test_teacher_forced_token_accuracy": 0.2426609992980957,
+      "greedy_eight_token_accuracy": 0.0556640625,
+      "graph_ms_for_64_tokens": 26.683547999709845
+    },
+    "gpt_1000_steps": {
+      "source": "results/v100_wikitext2_20261203/bpe1024/gpt_42.json",
+      "step": 1000,
+      "train_seconds": 50.61341192293912,
+      "supervised_tokens": 8248000,
+      "validation_bits_per_token": 6.1735270715545685,
+      "test_bits_per_token": 6.325174493779359,
+      "test_first_token_bits": 6.391006700807228,
+      "test_teacher_forced_token_accuracy": 0.23603220283985138,
+      "greedy_eight_token_accuracy": 0.06201171875,
+      "graph_ms_for_64_tokens": 75.3285784740001
+    }
+  },
+  "test_gap_spectral_minus_gpt": 0.6133725318041715,
+  "paired_test_text_sections_ci95": [
+    0.5583345787091688,
+    0.6667994407090274
+  ],
+  "latest_gpt_checkpoint": "results/v100_wikitext2_gpt_147s_20261203/gpt_42.last.pt",
+  "best_gpt_checkpoint": "results/v100_wikitext2_gpt_147s_20261203/gpt_42.best.pt",
+  "method": "Same V100, WikiText-2 files, tokenizer, seed, architecture sizes as before, batch size, evaluation windows, and 20,000-step cosine schedule for the equal-budget runs. Validation and checkpoint I/O are excluded from the training timer. GPT stops after the first measured optimizer step at or above the budget.",
+  "selection": "Primary comparison uses GPT at the time limit and the previously selected 3,000-step Spectral snapshot. The 1,000-step GPT reference used a shorter cosine schedule."
+}

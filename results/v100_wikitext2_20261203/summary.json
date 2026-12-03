@@ -1,0 +1,365 @@
+{
+  "method": {
+    "source": "Official WikiText-2 raw held-out test split",
+    "bootstrap_seed": 20261203,
+    "bootstrap_draws": 10000,
+    "sampling_unit": "8,192-byte/token contiguous text segment; 24 windows per segment",
+    "interval_scope": "Paired differences resampled over test text segments, after averaging the observed seeds per segment. Intervals do not include training-seed uncertainty.",
+    "difference_direction": "Spectral minus GPT; positive means GPT had lower loss.",
+    "latency_method": "Mean across seeds of each seed's median of 20 repetitions; batch one, greedy decoding, prompt processing included, synchronized CUDA."
+  },
+  "experiments": {
+    "context2048": {
+      "spectral": {
+        "seeds": [
+          42,
+          43
+        ],
+        "parameters": 7651840,
+        "test_windows_per_seed": 3768,
+        "training_seconds": 24.638606971129775,
+        "supervised_targets_per_seed": 64000,
+        "validation_curve": [
+          {
+            "step": 1,
+            "bits_per_byte": 8.155947354444345,
+            "training_seconds": 0.7725507584400475
+          },
+          {
+            "step": 250,
+            "bits_per_byte": 4.658242453302686,
+            "training_seconds": 6.72094775759615
+          },
+          {
+            "step": 500,
+            "bits_per_byte": 4.6313701641053715,
+            "training_seconds": 12.693667297484353
+          },
+          {
+            "step": 750,
+            "bits_per_byte": 4.60839310996745,
+            "training_seconds": 18.666034624679014
+          },
+          {
+            "step": 1000,
+            "bits_per_byte": 4.5840228243748875,
+            "training_seconds": 24.638606971129775
+          }
+        ],
+        "bits_per_byte": 4.5650668965967895,
+        "first_byte_bits": 4.404994732236833,
+        "teacher_forced_byte_accuracy": 0.19134822487831116,
+        "greedy_eight_byte_accuracy": 0.2041015625,
+        "greedy_exact_block": 0.0,
+        "ms_to_first_output": 2.9962881235405803,
+        "ms_for_64_bytes": 23.95716868340969
+      },
+      "gpt": {
+        "seeds": [
+          42,
+          43
+        ],
+        "parameters": 7480320,
+        "test_windows_per_seed": 3768,
+        "training_seconds": 74.53107600403018,
+        "supervised_targets_per_seed": 16440000,
+        "validation_curve": [
+          {
+            "step": 1,
+            "bits_per_byte": 7.783686779068175,
+            "training_seconds": 0.13786635943688452
+          },
+          {
+            "step": 250,
+            "bits_per_byte": 2.7256986870069815,
+            "training_seconds": 18.67255623685196
+          },
+          {
+            "step": 500,
+            "bits_per_byte": 2.333771637530673,
+            "training_seconds": 37.288282464956865
+          },
+          {
+            "step": 750,
+            "bits_per_byte": 2.1334845979368158,
+            "training_seconds": 55.90729926596396
+          },
+          {
+            "step": 1000,
+            "bits_per_byte": 2.0417442364523697,
+            "training_seconds": 74.53107600403018
+          }
+        ],
+        "bits_per_byte": 2.1079857621892923,
+        "first_byte_bits": 2.107528030364021,
+        "teacher_forced_byte_accuracy": 0.5754213035106659,
+        "greedy_eight_byte_accuracy": 0.25390625,
+        "greedy_exact_block": 0.025390625,
+        "ms_to_first_output": 3.7163993110880256,
+        "ms_for_64_bytes": 219.4742059800774
+      }
+    },
+    "bpe1024": {
+      "spectral": {
+        "seeds": [
+          42,
+          43
+        ],
+        "parameters": 11320320,
+        "test_windows_per_seed": 1056,
+        "training_seconds": 17.423338651191443,
+        "supervised_targets_per_seed": 64000,
+        "validation_curve": [
+          {
+            "step": 1,
+            "bits_per_token": 12.180054173607125,
+            "training_seconds": 0.4926709171850234
+          },
+          {
+            "step": 250,
+            "bits_per_token": 10.449164021049036,
+            "training_seconds": 4.715480350190774
+          },
+          {
+            "step": 500,
+            "bits_per_token": 10.388457240982179,
+            "training_seconds": 8.950978907756507
+          },
+          {
+            "step": 750,
+            "bits_per_token": 10.276074489845275,
+            "training_seconds": 13.187559618148953
+          },
+          {
+            "step": 1000,
+            "bits_per_token": 10.185955924758463,
+            "training_seconds": 17.423338651191443
+          }
+        ],
+        "bits_per_token": 10.214543912880785,
+        "first_token_bits": 10.134708534454365,
+        "teacher_forced_token_accuracy": 0.039476802572607994,
+        "greedy_eight_token_accuracy": 0.0400390625,
+        "greedy_exact_block": 0.0,
+        "ms_to_first_output": 2.945828135125339,
+        "ms_for_64_tokens": 23.473242879845202,
+        "graph_ms_for_64_tokens": 8.218875620514154
+      },
+      "gpt": {
+        "seeds": [
+          42,
+          43
+        ],
+        "parameters": 12220416,
+        "test_windows_per_seed": 1056,
+        "training_seconds": 50.61257423623465,
+        "supervised_targets_per_seed": 8248000,
+        "validation_curve": [
+          {
+            "step": 1,
+            "bits_per_token": 11.967938339269576,
+            "training_seconds": 0.0618358445353806
+          },
+          {
+            "step": 250,
+            "bits_per_token": 7.290327371809372,
+            "training_seconds": 12.660354941384867
+          },
+          {
+            "step": 500,
+            "bits_per_token": 6.647440056515013,
+            "training_seconds": 25.310954168904573
+          },
+          {
+            "step": 750,
+            "bits_per_token": 6.335096860838238,
+            "training_seconds": 37.961035140324384
+          },
+          {
+            "step": 1000,
+            "bits_per_token": 6.198571185173211,
+            "training_seconds": 50.61257423623465
+          }
+        ],
+        "bits_per_token": 6.329594447906533,
+        "first_token_bits": 6.399375376598213,
+        "teacher_forced_token_accuracy": 0.23508522659540176,
+        "greedy_eight_token_accuracy": 0.0625,
+        "greedy_exact_block": 0.0,
+        "ms_to_first_output": 3.7361577851697803,
+        "ms_for_64_tokens": 221.21344483457506,
+        "graph_ms_for_64_tokens": 75.34076180309057
+      },
+      "gpt_block": {
+        "seeds": [
+          42,
+          43
+        ],
+        "parameters": 12220416,
+        "test_windows_per_seed": 1056,
+        "training_seconds": 36.40669331490062,
+        "supervised_targets_per_seed": 64000,
+        "validation_curve": [
+          {
+            "step": 1,
+            "bits_per_token": 12.046839163971208,
+            "training_seconds": 0.041532819624990225
+          },
+          {
+            "step": 250,
+            "bits_per_token": 9.84045069037702,
+            "training_seconds": 9.104101377306506
+          },
+          {
+            "step": 500,
+            "bits_per_token": 9.613714266924323,
+            "training_seconds": 18.204372571781278
+          },
+          {
+            "step": 750,
+            "bits_per_token": 9.407704848588306,
+            "training_seconds": 27.304957067826763
+          },
+          {
+            "step": 1000,
+            "bits_per_token": 9.322577220029535,
+            "training_seconds": 36.40669331490062
+          }
+        ],
+        "bits_per_token": 9.335790991060627,
+        "first_token_bits": 9.396053367957652,
+        "teacher_forced_token_accuracy": 0.08019649237394333,
+        "greedy_eight_token_accuracy": 0.02392578125,
+        "greedy_exact_block": 0.0,
+        "ms_to_first_output": 3.7743463180959225,
+        "ms_for_64_tokens": 222.13935875333846,
+        "graph_ms_for_64_tokens": 75.30828937888145
+      }
+    },
+    "bpe1024_equal_time": {
+      "spectral": {
+        "seeds": [
+          42
+        ],
+        "parameters": 11320320,
+        "test_windows_per_seed": 1056,
+        "training_seconds": 51.754226649180055,
+        "supervised_targets_per_seed": 192000,
+        "validation_curve": [
+          {
+            "step": 1,
+            "bits_per_token": 12.176386815560127,
+            "training_seconds": 0.8792067840695381
+          },
+          {
+            "step": 500,
+            "bits_per_token": 10.316142663877988,
+            "training_seconds": 9.34029182093218
+          },
+          {
+            "step": 1000,
+            "bits_per_token": 10.31966486856766,
+            "training_seconds": 17.817837107926607
+          },
+          {
+            "step": 1500,
+            "bits_per_token": 10.165384047992857,
+            "training_seconds": 26.296954578720033
+          },
+          {
+            "step": 2000,
+            "bits_per_token": 10.048433093683734,
+            "training_seconds": 34.781211947556585
+          },
+          {
+            "step": 2500,
+            "bits_per_token": 10.00229152431845,
+            "training_seconds": 43.2691584834829
+          },
+          {
+            "step": 3000,
+            "bits_per_token": 9.970877173311848,
+            "training_seconds": 51.754226649180055
+          }
+        ],
+        "bits_per_token": 10.00911442004348,
+        "first_token_bits": 9.925480632790102,
+        "teacher_forced_token_accuracy": 0.03953598439693451,
+        "greedy_eight_token_accuracy": 0.0419921875,
+        "greedy_exact_block": 0.0,
+        "ms_to_first_output": 2.9935359489172697,
+        "ms_for_64_tokens": 23.981641046702862
+      }
+    }
+  },
+  "comparisons": {
+    "byte_spectral_vs_gpt": {
+      "n_segments": 157,
+      "bits_per_byte": {
+        "delta": 2.45707970895585,
+        "percentile_ci95": [
+          2.4206000894497914,
+          2.49204506149907
+        ]
+      },
+      "first_byte_bits": {
+        "delta": 2.2974661732934845,
+        "percentile_ci95": [
+          2.2345525486928643,
+          2.3600225891467113
+        ]
+      }
+    },
+    "bpe_spectral_vs_gpt": {
+      "n_segments": 44,
+      "bits_per_token": {
+        "delta": 3.884950139305808,
+        "percentile_ci95": [
+          3.7724510757760568,
+          4.0019888249310585
+        ]
+      },
+      "first_token_bits": {
+        "delta": 3.7353356859900733,
+        "percentile_ci95": [
+          3.521247052198107,
+          3.9547911224040115
+        ]
+      }
+    },
+    "bpe_spectral_vs_gpt_block": {
+      "n_segments": 44,
+      "bits_per_token": {
+        "delta": 0.8787523182955655,
+        "percentile_ci95": [
+          0.847313657132062,
+          0.9112625458023765
+        ]
+      },
+      "first_token_bits": {
+        "delta": 0.7386590459130027,
+        "percentile_ci95": [
+          0.6608229721134359,
+          0.8178614123301071
+        ]
+      }
+    },
+    "bpe_spectral_3000_vs_gpt_1000_seed42": {
+      "n_segments": 44,
+      "bits_per_token": {
+        "delta": 3.683939218521118,
+        "percentile_ci95": [
+          3.5709990861740977,
+          3.8024112086404456
+        ]
+      },
+      "first_token_bits": {
+        "delta": 3.5344738851894033,
+        "percentile_ci95": [
+          3.3140195112336763,
+          3.7581212070855226
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "model": "gpt",
+  "parameters": 1015615488,
+  "training": [
+    {
+      "step": 1,
+      "loss_nats": 8.723774909973145,
+      "gradient_norm": 35.1171760559082,
+      "peak_allocated_bytes": 16273824768,
+      "peak_reserved_bytes": 19501416448,
+      "elapsed_seconds": 1.9684874908998609
+    },
+    {
+      "step": 2,
+      "loss_nats": 12.405832290649414,
+      "gradient_norm": 119.21015167236328,
+      "peak_allocated_bytes": 18802955776,
+      "peak_reserved_bytes": 20057161728,
+      "elapsed_seconds": 3.7863107342272997
+    }
+  ],
+  "initialized_from": null,
+  "optimizer_updated_parameters": 1015615488,
+  "skipped_updates": 0
+}

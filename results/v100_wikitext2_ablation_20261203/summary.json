@@ -1,0 +1,309 @@
+{
+  "settings": {
+    "data": "/tmp/spectral-wikitext2",
+    "output": "results/v100_wikitext2_ablation_20261203",
+    "context": 1024,
+    "width": 512,
+    "depth": 6,
+    "batch": 8,
+    "steps": 1000,
+    "interval": 250,
+    "lr": 0.0006,
+    "bpe_vocab": 4096,
+    "tokenizer": "results/v100_wikitext2_20261203/bpe1024/tokenizer.json",
+    "cuda_graph": true,
+    "models": [
+      "spectral",
+      "spectral_readout",
+      "spectral_ar",
+      "spectral_readout_ar"
+    ],
+    "seeds": [
+      42,
+      43
+    ],
+    "vocab": 4096,
+    "unit": "token",
+    "dataset": "Salesforce/wikitext: wikitext-2-raw-v1@b08601e",
+    "sha256": {
+      "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+      "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+      "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+    },
+    "split_tokens": {
+      "train": 3082778,
+      "validation": 322721,
+      "test": 367951
+    },
+    "torch": "2.5.0+cu121",
+    "gpu": "Tesla V100-SXM2-32GB",
+    "encoding": "train-only byte-level BPE",
+    "precision": "CUDA FP16 autocast; FP32 FFT"
+  },
+  "averages": {
+    "spectral": {
+      "source": "results/v100_wikitext2_ablation_20261203",
+      "parameters": 11320320,
+      "windows_per_seed": 1056,
+      "training_seconds": 17.36079298122786,
+      "test": {
+        "bits_per_token": 10.223979225072421,
+        "first_token_bits": 10.148715489471234,
+        "teacher_forced_token_accuracy": 0.039476796984672546
+      },
+      "generation": {
+        "ms_to_first_output": 2.9123412678018212,
+        "ms_for_64_tokens": 23.14274082891643,
+        "graph_ms_for_64_tokens": 8.218007162213326,
+        "greedy_eight_token_accuracy": 0.0400390625,
+        "greedy_exact_block": 0.0
+      }
+    },
+    "spectral_readout": {
+      "source": "results/v100_wikitext2_ablation_20261203",
+      "parameters": 11582464,
+      "windows_per_seed": 1056,
+      "training_seconds": 17.745404328918085,
+      "test": {
+        "bits_per_token": 10.163758467976901,
+        "first_token_bits": 10.113241316008367,
+        "teacher_forced_token_accuracy": 0.03924005478620529
+      },
+      "generation": {
+        "ms_to_first_output": 3.113298211246729,
+        "ms_for_64_tokens": 24.629265419207513,
+        "graph_ms_for_64_tokens": 9.280046564526856,
+        "greedy_eight_token_accuracy": 0.03759765625,
+        "greedy_exact_block": 0.0
+      }
+    },
+    "spectral_ar": {
+      "source": "results/v100_wikitext2_ablation_20261203",
+      "parameters": 11320320,
+      "windows_per_seed": 1056,
+      "training_seconds": 17.107880926458165,
+      "test": {
+        "bits_per_token": 9.441700315219055,
+        "first_token_bits": 9.793969627258932,
+        "teacher_forced_token_accuracy": 0.08173532038927078
+      },
+      "generation": {
+        "ms_to_first_output": 3.1221722019836307,
+        "ms_for_64_tokens": 79.34429368469864,
+        "graph_ms_for_64_tokens": 19.07641359139234,
+        "greedy_eight_token_accuracy": 0.02099609375,
+        "greedy_exact_block": 0.0
+      }
+    },
+    "spectral_readout_ar": {
+      "source": "results/v100_wikitext2_ablation_20261203",
+      "parameters": 11582464,
+      "windows_per_seed": 1056,
+      "training_seconds": 17.91738173412159,
+      "test": {
+        "bits_per_token": 9.488042416355245,
+        "first_token_bits": 9.894087951597509,
+        "teacher_forced_token_accuracy": 0.07836174964904785
+      },
+      "generation": {
+        "ms_to_first_output": 3.33904183935374,
+        "ms_for_64_tokens": 88.64936977624893,
+        "graph_ms_for_64_tokens": 28.155196574516594,
+        "greedy_eight_token_accuracy": 0.0205078125,
+        "greedy_exact_block": 0.0
+      }
+    },
+    "gpt": {
+      "source": "results/v100_wikitext2_20261203/bpe1024",
+      "parameters": 12220416,
+      "windows_per_seed": 1056,
+      "training_seconds": 50.61257423623465,
+      "test": {
+        "bits_per_token": 6.329594447906533,
+        "first_token_bits": 6.399375376598213,
+        "teacher_forced_token_accuracy": 0.23508522659540176
+      },
+      "generation": {
+        "ms_to_first_output": 3.7361577851697803,
+        "ms_for_64_tokens": 221.21344483457506,
+        "graph_ms_for_64_tokens": 75.34076180309057,
+        "greedy_eight_token_accuracy": 0.0625,
+        "greedy_exact_block": 0.0
+      }
+    },
+    "gpt_block": {
+      "source": "results/v100_wikitext2_20261203/bpe1024",
+      "parameters": 12220416,
+      "windows_per_seed": 1056,
+      "training_seconds": 36.40669331490062,
+      "test": {
+        "bits_per_token": 9.335790991060627,
+        "first_token_bits": 9.396053367957652,
+        "teacher_forced_token_accuracy": 0.08019649237394333
+      },
+      "generation": {
+        "ms_to_first_output": 3.7743463180959225,
+        "ms_for_64_tokens": 222.13935875333846,
+        "graph_ms_for_64_tokens": 75.30828937888145,
+        "greedy_eight_token_accuracy": 0.02392578125,
+        "greedy_exact_block": 0.0
+      }
+    }
+  },
+  "contrasts": {
+    "add_readout_to_parallel": {
+      "bits_per_token": {
+        "delta": -0.06022097847678445,
+        "ci95": [
+          -0.0723764788020741,
+          -0.048016251759095636
+        ]
+      },
+      "first_token_bits": {
+        "delta": -0.03547491810538552,
+        "ci95": [
+          -0.05903289968317205,
+          -0.013036152449521153
+        ]
+      }
+    },
+    "add_ar_to_summary": {
+      "bits_per_token": {
+        "delta": -0.7822784402153709,
+        "ci95": [
+          -0.8264532357454301,
+          -0.7394087645140561
+        ]
+      },
+      "first_token_bits": {
+        "delta": -0.3547454205426303,
+        "ci95": [
+          -0.423015635934743,
+          -0.28897892047058454
+        ]
+      }
+    },
+    "add_readout_to_ar": {
+      "bits_per_token": {
+        "delta": 0.04634338075464422,
+        "ci95": [
+          0.036185633594339545,
+          0.05682194449684837
+        ]
+      },
+      "first_token_bits": {
+        "delta": 0.10011780261993408,
+        "ci95": [
+          0.07820461934263057,
+          0.1216294841332869
+        ]
+      }
+    },
+    "add_ar_to_readout": {
+      "bits_per_token": {
+        "delta": -0.6757140809839423,
+        "ci95": [
+          -0.718376349048181,
+          -0.6356890618801116
+        ]
+      },
+      "first_token_bits": {
+        "delta": -0.21915269981731067,
+        "ci95": [
+          -0.2891727225346999,
+          -0.15013011206280102
+        ]
+      }
+    },
+    "both_vs_original": {
+      "bits_per_token": {
+        "delta": -0.7359350594607267,
+        "ci95": [
+          -0.7770717975768177,
+          -0.6959871538660743
+        ]
+      },
+      "first_token_bits": {
+        "delta": -0.2546276179226962,
+        "ci95": [
+          -0.32268056896599856,
+          -0.189080701362003
+        ]
+      }
+    },
+    "factor_interaction": {
+      "bits_per_token": {
+        "delta": 0.10656435923142867,
+        "ci95": [
+          0.09167201979593798,
+          0.1215582869269631
+        ]
+      },
+      "first_token_bits": {
+        "delta": 0.1355927207253196,
+        "ci95": [
+          0.10378505804321983,
+          0.16867403442209417
+        ]
+      }
+    },
+    "both_vs_prior_gpt": {
+      "bits_per_token": {
+        "delta": 3.1584495197642934,
+        "ci95": [
+          3.052611214599826,
+          3.2744508607821032
+        ]
+      },
+      "first_token_bits": {
+        "delta": 3.4947128946130928,
+        "ci95": [
+          3.2695780540054495,
+          3.724930568852208
+        ]
+      }
+    },
+    "ar_vs_prior_gpt_block": {
+      "bits_per_token": {
+        "delta": 0.1059083179994063,
+        "ci95": [
+          0.08189370984380896,
+          0.13040583512999793
+        ]
+      },
+      "first_token_bits": {
+        "delta": 0.39791845191608777,
+        "ci95": [
+          0.34493456455794247,
+          0.44464970529079434
+        ]
+      }
+    },
+    "both_vs_prior_gpt_block": {
+      "bits_per_token": {
+        "delta": 0.1522516987540505,
+        "ci95": [
+          0.13128684650767933,
+          0.17268787757916884
+        ]
+      },
+      "first_token_bits": {
+        "delta": 0.49803625453602185,
+        "ci95": [
+          0.4503427104516463,
+          0.5428837020288814
+        ]
+      }
+    }
+  },
+  "bootstrap": {
+    "description": "Paired percentile bootstrap over 8192-token held-out sections after averaging the two seeds. Negative deltas favor the modified model. Intervals reflect test-text variation.",
+    "seeds": [
+      42,
+      43
+    ],
+    "segments": 44,
+    "draws": 10000,
+    "rng_seed": 20261203
+  }
+}

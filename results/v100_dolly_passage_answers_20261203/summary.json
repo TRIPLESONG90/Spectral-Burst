@@ -1,0 +1,117 @@
+{
+  "dataset": "https://huggingface.co/datasets/databricks/databricks-dolly-15k/tree/bdd27f4d94b9c1f951818a7da7fd7aeea5dbff1a",
+  "dataset_sha256": "2df9083338b4abd6bceb5635764dab5d833b393b55759dffb0959b6fcbf794ec",
+  "splits": {
+    "train": 813,
+    "validation": 102,
+    "test": 109
+  },
+  "configuration": {
+    "data": "/tmp/spectral-dolly-bdd27f4.jsonl",
+    "output": "results/v100_dolly_passage_answers_20261203",
+    "checkpoints": [
+      "results/v100_wikitext2_causal_spectral_width640_dropout20_ema_20261203/spectral_causal_dense_42.ema.best.pt",
+      "results/v100_wikitext2_gpt_147s_20261203/gpt_42.last.pt"
+    ],
+    "max_length": 384,
+    "max_new_tokens": 48,
+    "examples": 48,
+    "steps": 1000,
+    "interval": 200,
+    "lr": 0.0002,
+    "batch": 8,
+    "seed": 42
+  },
+  "comparison": [
+    {
+      "source": "results/v100_wikitext2_causal_spectral_width640_dropout20_ema_20261203/spectral_causal_dense_42.ema.best.pt",
+      "model": "spectral_causal_dense",
+      "before": {
+        "validation_response_bits": 10.522887229919434,
+        "test_response_bits": 10.285112380981445,
+        "mean_reference_token_f1": 0.0909398664611188,
+        "ends_with_punctuation_rate": 0.0625
+      },
+      "curve": [
+        {
+          "step": 200,
+          "validation_response_bits": 5.551944732666016,
+          "training_seconds": 6.606564651243389
+        },
+        {
+          "step": 400,
+          "validation_response_bits": 5.863985061645508,
+          "training_seconds": 13.028172066435218
+        },
+        {
+          "step": 600,
+          "validation_response_bits": 6.273384094238281,
+          "training_seconds": 19.46479820040986
+        },
+        {
+          "step": 800,
+          "validation_response_bits": 6.536569118499756,
+          "training_seconds": 25.912494014482945
+        },
+        {
+          "step": 1000,
+          "validation_response_bits": 6.865671634674072,
+          "training_seconds": 32.34755874751136
+        }
+      ],
+      "after": {
+        "step": 200,
+        "checkpoint": "results/v100_dolly_passage_answers_20261203/model_0/spectral_causal_dense_42.answers.pt",
+        "validation_response_bits": 5.551944732666016,
+        "test_response_bits": 5.685301780700684,
+        "mean_reference_token_f1": 0.08474077772765264,
+        "ends_with_punctuation_rate": 0.75
+      }
+    },
+    {
+      "source": "results/v100_wikitext2_gpt_147s_20261203/gpt_42.last.pt",
+      "model": "gpt",
+      "before": {
+        "validation_response_bits": 10.202892303466797,
+        "test_response_bits": 10.081002235412598,
+        "mean_reference_token_f1": 0.08198366513082975,
+        "ends_with_punctuation_rate": 0.020833333333333332
+      },
+      "curve": [
+        {
+          "step": 200,
+          "validation_response_bits": 5.372499465942383,
+          "training_seconds": 4.8247909736819565
+        },
+        {
+          "step": 400,
+          "validation_response_bits": 5.612067222595215,
+          "training_seconds": 9.604414003901184
+        },
+        {
+          "step": 600,
+          "validation_response_bits": 5.913705348968506,
+          "training_seconds": 14.389205276966095
+        },
+        {
+          "step": 800,
+          "validation_response_bits": 6.0655198097229,
+          "training_seconds": 19.170085437130183
+        },
+        {
+          "step": 1000,
+          "validation_response_bits": 6.2226996421813965,
+          "training_seconds": 23.962290728930384
+        }
+      ],
+      "after": {
+        "step": 200,
+        "checkpoint": "results/v100_dolly_passage_answers_20261203/model_1/gpt_42.answers.pt",
+        "validation_response_bits": 5.372499465942383,
+        "test_response_bits": 5.5255446434021,
+        "mean_reference_token_f1": 0.08424964871572421,
+        "ends_with_punctuation_rate": 0.6041666666666666
+      }
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "experiment": "Same causal Spectral model with loss at the last eight positions or all positions.",
+  "settings": "results/v100_wikitext2_causal_spectral_20261203/settings.json",
+  "tokenizer_sha256": "15adeb9cb29b6dd874405ae89b5caa84a7b7ec401b25f330e2cb36cfb4580e4f",
+  "seeds": [
+    42,
+    43
+  ],
+  "targets_per_window": {
+    "spectral_causal_block": 8,
+    "spectral_causal_dense": 1031,
+    "gpt_block": 8,
+    "gpt": 1031,
+    "spectral_ar": 8
+  },
+  "evaluation": "All test scores use the final eight targets of the same windows, with teacher forcing. Greedy metrics use self-generated tokens.",
+  "generation": "Causal Spectral recomputes the growing input for each token. The GPT reference uses a KV cache.",
+  "averages": {
+    "spectral_causal_block": {
+      "source": "results/v100_wikitext2_causal_spectral_20261203",
+      "parameters": 11934720,
+      "test_windows_per_seed": 1056,
+      "training_seconds": 35.1476561028976,
+      "supervised_targets_per_seed": 64000,
+      "test": {
+        "bits_per_token": 9.255081940767822,
+        "first_token_bits": 9.311987216320006,
+        "teacher_forced_token_accuracy": 0.08209043368697166
+      },
+      "test_bits_per_seed": {
+        "42": 9.23715584510309,
+        "43": 9.273008036432554
+      },
+      "generation": {
+        "ms_to_first_output": 3.5098791122436523,
+        "ms_for_64_tokens": 223.81444682832807,
+        "graph_ms_for_64_tokens": 131.6822593798861,
+        "greedy_eight_token_accuracy": 0.024658203125,
+        "greedy_exact_block": 0.0
+      }
+    },
+    "spectral_causal_dense": {
+      "source": "results/v100_wikitext2_causal_spectral_20261203",
+      "parameters": 11934720,
+      "test_windows_per_seed": 1056,
+      "training_seconds": 49.04015402542427,
+      "supervised_targets_per_seed": 8248000,
+      "test": {
+        "bits_per_token": 6.689483623275538,
+        "first_token_bits": 6.774395929555428,
+        "teacher_forced_token_accuracy": 0.1964370310306549
+      },
+      "test_bits_per_seed": {
+        "42": 6.69067408718481,
+        "43": 6.688293159366266
+      },
+      "generation": {
+        "ms_to_first_output": 3.0982682947069407,
+        "ms_for_64_tokens": 200.08345926180482,
+        "graph_ms_for_64_tokens": 131.8646416766569,
+        "greedy_eight_token_accuracy": 0.05126953125,
+        "greedy_exact_block": 0.0
+      }
+    },
+    "gpt_block": {
+      "source": "results/v100_wikitext2_20261203/bpe1024",
+      "parameters": 12220416,
+      "test_windows_per_seed": 1056,
+      "training_seconds": 36.40669331490062,
+      "supervised_targets_per_seed": 64000,
+      "test": {
+        "bits_per_token": 9.335790991060627,
+        "first_token_bits": 9.396053367957652,
+        "teacher_forced_token_accuracy": 0.08019649237394333
+      },
+      "test_bits_per_seed": {
+        "42": 9.340440370044051,
+        "43": 9.3311416120772
+      },
+      "generation": {
+        "ms_to_first_output": 3.7743463180959225,
+        "ms_for_64_tokens": 222.13935875333846,
+        "graph_ms_for_64_tokens": 75.30828937888145,
+        "greedy_eight_token_accuracy": 0.02392578125,
+        "greedy_exact_block": 0.0
+      }
+    },
+    "gpt": {
+      "source": "results/v100_wikitext2_20261203/bpe1024",
+      "parameters": 12220416,
+      "test_windows_per_seed": 1056,
+      "training_seconds": 50.61257423623465,
+      "supervised_targets_per_seed": 8248000,
+      "test": {
+        "bits_per_token": 6.329594447906533,
+        "first_token_bits": 6.399375376598213,
+        "teacher_forced_token_accuracy": 0.23508522659540176
+      },
+      "test_bits_per_seed": {
+        "42": 6.325174493779359,
+        "43": 6.3340144020337075
+      },
+      "generation": {
+        "ms_to_first_output": 3.7361577851697803,
+        "ms_for_64_tokens": 221.21344483457506,
+        "graph_ms_for_64_tokens": 75.34076180309057,
+        "greedy_eight_token_accuracy": 0.0625,
+        "greedy_exact_block": 0.0
+      }
+    },
+    "spectral_ar": {
+      "source": "results/v100_wikitext2_ablation_20261203",
+      "parameters": 11320320,
+      "test_windows_per_seed": 1056,
+      "training_seconds": 17.107880926458165,
+      "supervised_targets_per_seed": 64000,
+      "test": {
+        "bits_per_token": 9.441700315219055,
+        "first_token_bits": 9.793969627258932,
+        "teacher_forced_token_accuracy": 0.08173532038927078
+      },
+      "test_bits_per_seed": {
+        "42": 9.442234149367334,
+        "43": 9.441166481070777
+      },
+      "generation": {
+        "ms_to_first_output": 3.1221722019836307,
+        "ms_for_64_tokens": 79.34429368469864,
+        "graph_ms_for_64_tokens": 19.07641359139234,
+        "greedy_eight_token_accuracy": 0.02099609375,
+        "greedy_exact_block": 0.0
+      }
+    }
+  },
+  "comparisons": {
+    "spectral_causal_dense_minus_spectral_causal_block": {
+      "bits_per_token": {
+        "delta": -2.5655986883423547,
+        "paired_ci95": [
+          -2.6675805121660234,
+          -2.471159738437696
+        ]
+      },
+      "first_token_bits": {
+        "delta": -2.537590899250724,
+        "paired_ci95": [
+          -2.7368160952221263,
+          -2.3400507115504956
+        ]
+      }
+    },
+    "spectral_causal_dense_minus_gpt": {
+      "bits_per_token": {
+        "delta": 0.3598901195959611,
+        "paired_ci95": [
+          0.33136536478996276,
+          0.3881861624392596
+        ]
+      },
+      "first_token_bits": {
+        "delta": 0.3750206503001126,
+        "paired_ci95": [
+          0.30984710590405895,
+          0.44014386575330383
+        ]
+      }
+    },
+    "spectral_causal_block_minus_gpt_block": {
+      "bits_per_token": {
+        "delta": -0.08070901307192715,
+        "paired_ci95": [
+          -0.0925918094136498,
+          -0.06941856796091254
+        ]
+      },
+      "first_token_bits": {
+        "delta": -0.08406509052623402,
+        "paired_ci95": [
+          -0.114174254915931,
+          -0.05563255819407377
+        ]
+      }
+    },
+    "spectral_causal_dense_minus_spectral_ar": {
+      "bits_per_token": {
+        "delta": -2.7522160194136878,
+        "paired_ci95": [
+          -2.849290297790007,
+          -2.663497299904173
+        ]
+      },
+      "first_token_bits": {
+        "delta": -3.0195744416930457,
+        "paired_ci95": [
+          -3.224504373290322,
+          -2.821345551176505
+        ]
+      }
+    }
+  },
+  "bootstrap": {
+    "description": "Paired percentile bootstrap over held-out text sections, after averaging the two seeds. Intervals reflect text variation.",
+    "segment_length_tokens": 8192,
+    "segments": 44,
+    "draws": 10000,
+    "rng_seed": 20261203
+  }
+}

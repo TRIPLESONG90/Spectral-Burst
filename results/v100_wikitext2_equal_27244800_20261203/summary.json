@@ -1,0 +1,119 @@
+{
+  "experiment": "Compare FFT convolution and attention language models with identical learned parameter totals.",
+  "settings": "results/v100_wikitext2_equal_27244800_20261203/settings.json",
+  "parameter_count_each": 27244800,
+  "training_time_budget_seconds_each": 195.08701877109706,
+  "seed": 42,
+  "test_windows": 1056,
+  "method": "Six layers of width 640, batch eight, same data windows, fixed shared tokenizer, residual dropout 0.20, EMA 0.995, and same optimizer schedule for both models. Spectral uses 642 learnable lags and FFN width 2560 per layer. GPT uses 20 full attention heads and FFN width 1920 per layer. Each model stops after the first measured optimizer step at or above the training time budget. Held-out generation times are batch one CUDA Graph with prompt processing included.",
+  "models": {
+    "spectral_causal_dense": {
+      "source": "results/v100_wikitext2_equal_27244800_20261203/spectral_causal_dense_42.json",
+      "comparison": {
+        "raw_at_time_limit": {
+          "checkpoint": "results/v100_wikitext2_equal_27244800_20261203/spectral_causal_dense_42.best.pt",
+          "step": 3059,
+          "train_seconds": 195.1162614398636,
+          "supervised_tokens": 25230632,
+          "validation_bits_per_token": 5.905016062207293,
+          "test_bits_per_token": 6.150110601743692,
+          "test_teacher_forced_token_accuracy": 0.2695312798023224,
+          "greedy_eight_token_accuracy": 0.06884765625,
+          "graph_ms_for_64_tokens": 35.55738553404808,
+          "ms_for_64_tokens": 136.1754611134529,
+          "cached_matches_full_prefix": true
+        },
+        "raw_best_validation": {
+          "checkpoint": "results/v100_wikitext2_equal_27244800_20261203/spectral_causal_dense_42.best.pt",
+          "step": 3059,
+          "train_seconds": 195.1162614398636,
+          "supervised_tokens": 25230632,
+          "validation_bits_per_token": 5.905016062207293,
+          "test_bits_per_token": 6.150110601743692,
+          "test_teacher_forced_token_accuracy": 0.2695312798023224,
+          "greedy_eight_token_accuracy": 0.06884765625,
+          "graph_ms_for_64_tokens": 35.55738553404808,
+          "ms_for_64_tokens": 136.1754611134529,
+          "cached_matches_full_prefix": true
+        },
+        "ema_best_validation": {
+          "checkpoint": "results/v100_wikitext2_equal_27244800_20261203/spectral_causal_dense_42.ema.best.pt",
+          "step": 2500,
+          "train_seconds": 159.48384484741837,
+          "supervised_tokens": 20620000,
+          "validation_bits_per_token": 5.67658870533131,
+          "test_bits_per_token": 5.888336496796015,
+          "test_teacher_forced_token_accuracy": 0.28113168478012085,
+          "greedy_eight_token_accuracy": 0.0703125,
+          "graph_ms_for_64_tokens": 35.4120263364166,
+          "ms_for_64_tokens": 137.74901698343456,
+          "cached_matches_full_prefix": true
+        }
+      }
+    },
+    "gpt": {
+      "source": "results/v100_wikitext2_equal_27244800_20261203/gpt_42.json",
+      "comparison": {
+        "raw_at_time_limit": {
+          "checkpoint": "results/v100_wikitext2_equal_27244800_20261203/gpt_42.best.pt",
+          "step": 2513,
+          "train_seconds": 195.08748742518947,
+          "supervised_tokens": 20727224,
+          "validation_bits_per_token": 5.4178163855717925,
+          "test_bits_per_token": 5.531249606740168,
+          "test_teacher_forced_token_accuracy": 0.31214484572410583,
+          "greedy_eight_token_accuracy": 0.08056640625,
+          "graph_ms_for_64_tokens": 84.08367703668773,
+          "ms_for_64_tokens": 230.27604655362666
+        },
+        "raw_best_validation": {
+          "checkpoint": "results/v100_wikitext2_equal_27244800_20261203/gpt_42.best.pt",
+          "step": 2513,
+          "train_seconds": 195.08748742518947,
+          "supervised_tokens": 20727224,
+          "validation_bits_per_token": 5.4178163855717925,
+          "test_bits_per_token": 5.531249606740168,
+          "test_teacher_forced_token_accuracy": 0.31214484572410583,
+          "greedy_eight_token_accuracy": 0.08056640625,
+          "graph_ms_for_64_tokens": 84.08367703668773,
+          "ms_for_64_tokens": 230.27604655362666
+        },
+        "ema_best_validation": {
+          "checkpoint": "results/v100_wikitext2_equal_27244800_20261203/gpt_42.ema.best.pt",
+          "step": 2513,
+          "train_seconds": 195.08748742518947,
+          "supervised_tokens": 20727224,
+          "validation_bits_per_token": 5.25060694120103,
+          "test_bits_per_token": 5.3538350558325085,
+          "test_teacher_forced_token_accuracy": 0.33404356241226196,
+          "greedy_eight_token_accuracy": 0.08740234375,
+          "graph_ms_for_64_tokens": 84.29881022311747,
+          "ms_for_64_tokens": 303.9187404792756
+        }
+      }
+    }
+  },
+  "paired_test_comparison": {
+    "raw_at_time_limit": {
+      "spectral_minus_gpt_bits_per_token": 0.6188611442392523,
+      "paired_text_segment_interval_95": [
+        0.5646480766209689,
+        0.674842663786628
+      ]
+    },
+    "raw_best_validation": {
+      "spectral_minus_gpt_bits_per_token": 0.6188611442392523,
+      "paired_text_segment_interval_95": [
+        0.5646480766209689,
+        0.674842663786628
+      ]
+    },
+    "ema_best_validation": {
+      "spectral_minus_gpt_bits_per_token": 0.5345020944421942,
+      "paired_text_segment_interval_95": [
+        0.4827019645409151,
+        0.5882581055164336
+      ]
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "experiment": "Apply residual dropout after the FFT projection and the MLP in each causal Spectral layer, using the same parameters.",
+  "settings": "results/v100_wikitext2_causal_spectral_dropout_20261203/settings.json",
+  "seed": 42,
+  "dropout": 0.1,
+  "test_windows": 1056,
+  "method": "Same initial weights, randomly selected training windows, optimizer settings, and 20,000-step cosine learning rate horizon. Both best snapshots are selected by validation only. The dropout run stops at 6,000 steps.",
+  "matched_validation": [
+    {
+      "step": 1,
+      "dropout_bits_per_token": 12.00658903229388,
+      "baseline_bits_per_token": 12.00445644742318,
+      "dropout_train_seconds": 0.516974750906229,
+      "baseline_train_seconds": 0.24648840771988034
+    },
+    {
+      "step": 500,
+      "dropout_bits_per_token": 6.979247216720534,
+      "baseline_bits_per_token": 6.930673124741446,
+      "dropout_train_seconds": 25.258375107310712,
+      "baseline_train_seconds": 24.690486210864037
+    },
+    {
+      "step": 1000,
+      "dropout_bits_per_token": 6.425502292986687,
+      "baseline_bits_per_token": 6.395551858304231,
+      "dropout_train_seconds": 50.055967934429646,
+      "baseline_train_seconds": 49.193291740026325
+    },
+    {
+      "step": 1500,
+      "dropout_bits_per_token": 6.175086610232593,
+      "baseline_bits_per_token": 6.2023616827982275,
+      "dropout_train_seconds": 74.8584562400356,
+      "baseline_train_seconds": 73.69744245801121
+    },
+    {
+      "step": 2000,
+      "dropout_bits_per_token": 6.075847117239925,
+      "baseline_bits_per_token": 6.197531722031396,
+      "dropout_train_seconds": 99.66468411963433,
+      "baseline_train_seconds": 98.20220927195624
+    },
+    {
+      "step": 2500,
+      "dropout_bits_per_token": 6.001388260444776,
+      "baseline_bits_per_token": 6.169385041391189,
+      "dropout_train_seconds": 124.47176048066467,
+      "baseline_train_seconds": 122.71040476253256
+    },
+    {
+      "step": 3000,
+      "dropout_bits_per_token": 5.913083424393966,
+      "baseline_bits_per_token": 6.168690919412307,
+      "dropout_train_seconds": 149.2771726436913,
+      "baseline_train_seconds": 147.22016355162486
+    },
+    {
+      "step": 3500,
+      "dropout_bits_per_token": 5.925761985415572,
+      "baseline_bits_per_token": 6.341586454185895,
+      "dropout_train_seconds": 174.08338639559224,
+      "baseline_train_seconds": 171.729146160651
+    },
+    {
+      "step": 4000,
+      "dropout_bits_per_token": 5.91618186383191,
+      "baseline_bits_per_token": 6.326615020462985,
+      "dropout_train_seconds": 198.8898345902562,
+      "baseline_train_seconds": 196.23889218037948
+    },
+    {
+      "step": 4500,
+      "dropout_bits_per_token": 5.975066659695526,
+      "baseline_bits_per_token": 6.5803231390851975,
+      "dropout_train_seconds": 223.69725330220535,
+      "baseline_train_seconds": 220.75102407531813
+    },
+    {
+      "step": 5000,
+      "dropout_bits_per_token": 6.060708516380377,
+      "baseline_bits_per_token": 6.615614666972849,
+      "dropout_train_seconds": 248.50772294122726,
+      "baseline_train_seconds": 245.26279354421422
+    },
+    {
+      "step": 5500,
+      "dropout_bits_per_token": 6.080485145368392,
+      "baseline_bits_per_token": 6.836668783641041,
+      "dropout_train_seconds": 273.3166119479574,
+      "baseline_train_seconds": 269.7767228279263
+    },
+    {
+      "step": 6000,
+      "dropout_bits_per_token": 6.096403171601651,
+      "baseline_bits_per_token": 6.909407125996958,
+      "dropout_train_seconds": 298.1254057358019,
+      "baseline_train_seconds": 294.2893760050647
+    }
+  ],
+  "comparison": {
+    "dropout_final": {
+      "source": "results/v100_wikitext2_causal_spectral_dropout_20261203/spectral_causal_dense_42.json",
+      "step": 6000,
+      "validation_bits_per_token": 6.096403171601651,
+      "test_bits_per_token": 6.416736681237511,
+      "test_first_token_bits": 6.49911293134778,
+      "test_teacher_forced_token_accuracy": 0.26231062412261963,
+      "greedy_eight_token_accuracy": 0.06298828125,
+      "graph_ms_for_64_tokens": 27.838851558044553,
+      "cached_matches_full_prefix": true
+    },
+    "dropout_best_validation": {
+      "source": "results/v100_wikitext2_causal_spectral_dropout_20261203/spectral_causal_dense_42.json",
+      "step": 3000,
+      "validation_bits_per_token": 5.913083424393966,
+      "test_bits_per_token": 6.207997210301699,
+      "test_first_token_bits": 6.377673229851136,
+      "test_teacher_forced_token_accuracy": 0.25662878155708313,
+      "greedy_eight_token_accuracy": 0.05810546875,
+      "graph_ms_for_64_tokens": 26.7203776165843,
+      "cached_matches_full_prefix": false
+    },
+    "baseline_best_validation": {
+      "source": "results/v100_wikitext2_causal_spectral_20k_20261203/spectral_causal_dense_42.json",
+      "step": 3000,
+      "validation_bits_per_token": 6.168690919412307,
+      "test_bits_per_token": 6.438635576137174,
+      "test_first_token_bits": 6.496048888440008,
+      "test_teacher_forced_token_accuracy": 0.2426609992980957,
+      "greedy_eight_token_accuracy": 0.0556640625,
+      "graph_ms_for_64_tokens": 26.683547999709845,
+      "cached_matches_full_prefix": true
+    }
+  },
+  "best_test_delta_dropout_minus_baseline": -0.2306389266794378,
+  "paired_test_text_sections_ci95": [
+    -0.27027360119602895,
+    -0.1927813372828744
+  ],
+  "latest_dropout_checkpoint": "results/v100_wikitext2_causal_spectral_dropout_20261203/spectral_causal_dense_42.last.pt",
+  "best_dropout_checkpoint": "results/v100_wikitext2_causal_spectral_dropout_20261203/spectral_causal_dense_42.best.pt",
+  "precision_checks": {
+    "cached_logit_max_abs_error": {
+      "fp32": 1.0967254638671875e-05,
+      "fp16": 0.0078125
+    },
+    "best_cached_logit_max_abs_error": {
+      "fp32": 1.049041748046875e-05,
+      "fp16": 0.015625
+    }
+  },
+  "best_checkpoint_generation_precision_check": {
+    "fp16": {
+      "matching_tokens": 2,
+      "tokens": 64,
+      "first_difference_position": 3,
+      "candidate_token_ids": [
+        64,
+        288
+      ],
+      "cached_candidate_logits": [
+        8.4140625,
+        8.4140625
+      ],
+      "full_prefix_candidate_logits": [
+        8.4140625,
+        8.421875
+      ],
+      "max_abs_logit_error_at_divergence": 0.015625
+    },
+    "fp32": {
+      "matching_tokens": 64,
+      "tokens": 64
+    }
+  }
+}

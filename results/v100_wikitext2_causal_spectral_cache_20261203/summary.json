@@ -1,0 +1,53 @@
+{
+  "experiment": "Causal Spectral prompt FFT followed by cached single-position convolution during greedy decoding.",
+  "hardware": "Tesla V100-SXM2-32GB",
+  "prompt_tokens": 1024,
+  "generated_tokens": 64,
+  "batch": 1,
+  "latency_method": "Each row uses the median of 20 synchronized CUDA Graph replays including the prompt. Averages are across seeds. The two Spectral paths share weights and the prompt. GPT uses the prior cached baseline with the same benchmark inputs and device.",
+  "quality_method": "All teacher-forced scores use the final eight targets. The cached and full-prefix Spectral paths generated the same 64 greedy tokens on the timed prompt for each seed.",
+  "average": {
+    "full_prefix_graph_ms": 129.9625813262537,
+    "cached_graph_ms": 27.749855536967516,
+    "gpt_graph_ms": 75.34076180309057,
+    "cached_eager_ms": 123.38239175733179,
+    "cached_first_token_eager_ms": 3.3925233874469995,
+    "spectral_test_bits_per_token": 6.689483623275538,
+    "gpt_test_bits_per_token": 6.329594447906533,
+    "cached_speedup_over_full_prefix": 4.683360644999449,
+    "cached_speedup_over_gpt": 2.714996541251319
+  },
+  "by_seed": {
+    "42": {
+      "full_prefix_graph_ms": 129.6349649783224,
+      "cached_graph_ms": 27.8748688288033,
+      "cached_eager_ms": 122.75362201035023,
+      "cached_first_token_eager_ms": 3.3443684224039316,
+      "gpt_graph_ms": 75.3285784740001,
+      "spectral_test_bits_per_token": 6.69067408718481,
+      "gpt_test_bits_per_token": 6.325174493779359,
+      "cached_matches_full_prefix": true,
+      "cached_logit_max_abs_error": {
+        "fp32": 7.62939453125e-06,
+        "fp16": 0.0078125
+      },
+      "source": "results/v100_wikitext2_causal_spectral_cache_20261203/spectral_causal_dense_42.json"
+    },
+    "43": {
+      "full_prefix_graph_ms": 130.29019767418504,
+      "cached_graph_ms": 27.62484224513173,
+      "cached_eager_ms": 124.01116150431335,
+      "cached_first_token_eager_ms": 3.4406783524900675,
+      "gpt_graph_ms": 75.35294513218105,
+      "spectral_test_bits_per_token": 6.688293159366266,
+      "gpt_test_bits_per_token": 6.3340144020337075,
+      "cached_matches_full_prefix": true,
+      "cached_logit_max_abs_error": {
+        "fp32": 6.67572021484375e-06,
+        "fp16": 0.0078125
+      },
+      "source": "results/v100_wikitext2_causal_spectral_cache_20261203/spectral_causal_dense_43.json"
+    }
+  },
+  "gpt_reference": "results/v100_wikitext2_20261203/bpe1024"
+}
