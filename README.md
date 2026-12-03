@@ -1,3 +1,5 @@
+> **GitHub import status (2026-12-03):** All 204 source/document/log files and the original architecture diagram are uploaded, along with 55 model checkpoints and 11 experiment ZIP snapshots. Four large binary files remain to be transferred; see [upload status and recovery instructions](docs/UPLOAD_STATUS.md). This repository is **public**.
+
 # Spectral Burst LM Research Archive
 
 **Research snapshot · 2026-12-03 · experimental / not production-ready**
