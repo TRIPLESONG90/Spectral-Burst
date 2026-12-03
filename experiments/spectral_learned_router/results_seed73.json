@@ -1,0 +1,786 @@
+{
+  "config": {
+    "dim": 512,
+    "keys": 512,
+    "values": 64,
+    "heads": [
+      1,
+      4,
+      8
+    ],
+    "pairs": [
+      64,
+      128,
+      256
+    ],
+    "train_pairs": 128,
+    "steps": 300,
+    "batch": 24,
+    "eval_episodes": 2048,
+    "eval_batch": 64,
+    "balance": 0.1,
+    "lr": 0.025,
+    "seed": 73,
+    "threads": 4,
+    "output": "/mnt/data/spectral_learned_router/results_seed73.json"
+  },
+  "environment": {
+    "torch": "2.10.0+cpu",
+    "cuda": false,
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "results": [
+    {
+      "condition": "uniform",
+      "pairs": 64,
+      "heads": 1,
+      "method": "random_balanced",
+      "accuracy": 0.66992,
+      "cross_entropy": 1.59617,
+      "samples": 2048,
+      "dynamic_bytes": 2056,
+      "router_param_bytes": 0,
+      "head_key_loads": null
+    },
+    {
+      "condition": "uniform",
+      "pairs": 64,
+      "heads": 1,
+      "method": "popularity_balanced",
+      "accuracy": 0.66992,
+      "cross_entropy": 1.59617,
+      "samples": 2048,
+      "dynamic_bytes": 2056,
+      "router_param_bytes": 0,
+      "head_key_loads": null
+    },
+    {
+      "condition": "uniform",
+      "pairs": 64,
+      "heads": 1,
+      "method": "learned",
+      "accuracy": 0.66992,
+      "cross_entropy": 1.59617,
+      "samples": 2048,
+      "dynamic_bytes": 2056,
+      "router_param_bytes": 0,
+      "head_key_loads": [
+        512
+      ]
+    },
+    {
+      "condition": "uniform",
+      "pairs": 128,
+      "heads": 1,
+      "method": "random_balanced",
+      "accuracy": 0.39014,
+      "cross_entropy": 2.31973,
+      "samples": 2048,
+      "dynamic_bytes": 2056,
+      "router_param_bytes": 0,
+      "head_key_loads": null
+    },
+    {
+      "condition": "uniform",
+      "pairs": 128,
+      "heads": 1,
+      "method": "popularity_balanced",
+      "accuracy": 0.39014,
+      "cross_entropy": 2.31973,
+      "samples": 2048,
+      "dynamic_bytes": 2056,
+      "router_param_bytes": 0,
+      "head_key_loads": null
+    },
+    {
+      "condition": "uniform",
+      "pairs": 128,
+      "heads": 1,
+      "method": "learned",
+      "accuracy": 0.39014,
+      "cross_entropy": 2.31973,
+      "samples": 2048,
+      "dynamic_bytes": 2056,
+      "router_param_bytes": 0,
+      "head_key_loads": [
+        512
+      ]
+    },
+    {
+      "condition": "uniform",
+      "pairs": 256,
+      "heads": 1,
+      "method": "random_balanced",
+      "accuracy": 0.20752,
+      "cross_entropy": 3.84185,
+      "samples": 2048,
+      "dynamic_bytes": 2056,
+      "router_param_bytes": 0,
+      "head_key_loads": null
+    },
+    {
+      "condition": "uniform",
+      "pairs": 256,
+      "heads": 1,
+      "method": "popularity_balanced",
+      "accuracy": 0.20752,
+      "cross_entropy": 3.84185,
+      "samples": 2048,
+      "dynamic_bytes": 2056,
+      "router_param_bytes": 0,
+      "head_key_loads": null
+    },
+    {
+      "condition": "uniform",
+      "pairs": 256,
+      "heads": 1,
+      "method": "learned",
+      "accuracy": 0.20752,
+      "cross_entropy": 3.84185,
+      "samples": 2048,
+      "dynamic_bytes": 2056,
+      "router_param_bytes": 0,
+      "head_key_loads": [
+        512
+      ]
+    },
+    {
+      "condition": "uniform",
+      "pairs": 64,
+      "heads": 4,
+      "method": "random_balanced",
+      "accuracy": 0.66309,
+      "cross_entropy": 1.58875,
+      "samples": 2048,
+      "dynamic_bytes": 2080,
+      "router_param_bytes": 272,
+      "head_key_loads": null
+    },
+    {
+      "condition": "uniform",
+      "pairs": 64,
+      "heads": 4,
+      "method": "popularity_balanced",
+      "accuracy": 0.68115,
+      "cross_entropy": 1.55899,
+      "samples": 2048,
+      "dynamic_bytes": 2080,
+      "router_param_bytes": 272,
+      "head_key_loads": null
+    },
+    {
+      "condition": "uniform",
+      "pairs": 64,
+      "heads": 4,
+      "method": "learned",
+      "accuracy": 0.66113,
+      "cross_entropy": 1.60218,
+      "samples": 2048,
+      "dynamic_bytes": 2080,
+      "router_param_bytes": 272,
+      "head_key_loads": [
+        111,
+        139,
+        98,
+        164
+      ]
+    },
+    {
+      "condition": "uniform",
+      "pairs": 128,
+      "heads": 4,
+      "method": "random_balanced",
+      "accuracy": 0.37598,
+      "cross_entropy": 2.37028,
+      "samples": 2048,
+      "dynamic_bytes": 2080,
+      "router_param_bytes": 272,
+      "head_key_loads": null
+    },
+    {
+      "condition": "uniform",
+      "pairs": 128,
+      "heads": 4,
+      "method": "popularity_balanced",
+      "accuracy": 0.37305,
+      "cross_entropy": 2.37806,
+      "samples": 2048,
+      "dynamic_bytes": 2080,
+      "router_param_bytes": 272,
+      "head_key_loads": null
+    },
+    {
+      "condition": "uniform",
+      "pairs": 128,
+      "heads": 4,
+      "method": "learned",
+      "accuracy": 0.39355,
+      "cross_entropy": 2.36652,
+      "samples": 2048,
+      "dynamic_bytes": 2080,
+      "router_param_bytes": 272,
+      "head_key_loads": [
+        111,
+        139,
+        98,
+        164
+      ]
+    },
+    {
+      "condition": "uniform",
+      "pairs": 256,
+      "heads": 4,
+      "method": "random_balanced",
+      "accuracy": 0.19971,
+      "cross_entropy": 3.72739,
+      "samples": 2048,
+      "dynamic_bytes": 2080,
+      "router_param_bytes": 272,
+      "head_key_loads": null
+    },
+    {
+      "condition": "uniform",
+      "pairs": 256,
+      "heads": 4,
+      "method": "popularity_balanced",
+      "accuracy": 0.2041,
+      "cross_entropy": 3.74316,
+      "samples": 2048,
+      "dynamic_bytes": 2080,
+      "router_param_bytes": 272,
+      "head_key_loads": null
+    },
+    {
+      "condition": "uniform",
+      "pairs": 256,
+      "heads": 4,
+      "method": "learned",
+      "accuracy": 0.19141,
+      "cross_entropy": 3.88949,
+      "samples": 2048,
+      "dynamic_bytes": 2080,
+      "router_param_bytes": 272,
+      "head_key_loads": [
+        111,
+        139,
+        98,
+        164
+      ]
+    },
+    {
+      "condition": "uniform",
+      "pairs": 64,
+      "heads": 8,
+      "method": "random_balanced",
+      "accuracy": 0.67578,
+      "cross_entropy": 1.61453,
+      "samples": 2048,
+      "dynamic_bytes": 2112,
+      "router_param_bytes": 544,
+      "head_key_loads": null
+    },
+    {
+      "condition": "uniform",
+      "pairs": 64,
+      "heads": 8,
+      "method": "popularity_balanced",
+      "accuracy": 0.66504,
+      "cross_entropy": 1.62918,
+      "samples": 2048,
+      "dynamic_bytes": 2112,
+      "router_param_bytes": 544,
+      "head_key_loads": null
+    },
+    {
+      "condition": "uniform",
+      "pairs": 64,
+      "heads": 8,
+      "method": "learned",
+      "accuracy": 0.68262,
+      "cross_entropy": 1.57327,
+      "samples": 2048,
+      "dynamic_bytes": 2112,
+      "router_param_bytes": 544,
+      "head_key_loads": [
+        72,
+        58,
+        66,
+        61,
+        57,
+        60,
+        69,
+        69
+      ]
+    },
+    {
+      "condition": "uniform",
+      "pairs": 128,
+      "heads": 8,
+      "method": "random_balanced",
+      "accuracy": 0.39697,
+      "cross_entropy": 2.34875,
+      "samples": 2048,
+      "dynamic_bytes": 2112,
+      "router_param_bytes": 544,
+      "head_key_loads": null
+    },
+    {
+      "condition": "uniform",
+      "pairs": 128,
+      "heads": 8,
+      "method": "popularity_balanced",
+      "accuracy": 0.37402,
+      "cross_entropy": 2.36398,
+      "samples": 2048,
+      "dynamic_bytes": 2112,
+      "router_param_bytes": 544,
+      "head_key_loads": null
+    },
+    {
+      "condition": "uniform",
+      "pairs": 128,
+      "heads": 8,
+      "method": "learned",
+      "accuracy": 0.37988,
+      "cross_entropy": 2.40627,
+      "samples": 2048,
+      "dynamic_bytes": 2112,
+      "router_param_bytes": 544,
+      "head_key_loads": [
+        72,
+        58,
+        66,
+        61,
+        57,
+        60,
+        69,
+        69
+      ]
+    },
+    {
+      "condition": "uniform",
+      "pairs": 256,
+      "heads": 8,
+      "method": "random_balanced",
+      "accuracy": 0.2041,
+      "cross_entropy": 3.71087,
+      "samples": 2048,
+      "dynamic_bytes": 2112,
+      "router_param_bytes": 544,
+      "head_key_loads": null
+    },
+    {
+      "condition": "uniform",
+      "pairs": 256,
+      "heads": 8,
+      "method": "popularity_balanced",
+      "accuracy": 0.2041,
+      "cross_entropy": 3.77449,
+      "samples": 2048,
+      "dynamic_bytes": 2112,
+      "router_param_bytes": 544,
+      "head_key_loads": null
+    },
+    {
+      "condition": "uniform",
+      "pairs": 256,
+      "heads": 8,
+      "method": "learned",
+      "accuracy": 0.20605,
+      "cross_entropy": 3.75636,
+      "samples": 2048,
+      "dynamic_bytes": 2112,
+      "router_param_bytes": 544,
+      "head_key_loads": [
+        72,
+        58,
+        66,
+        61,
+        57,
+        60,
+        69,
+        69
+      ]
+    },
+    {
+      "condition": "skew",
+      "pairs": 64,
+      "heads": 1,
+      "method": "random_balanced",
+      "accuracy": 0.67676,
+      "cross_entropy": 1.57676,
+      "samples": 2048,
+      "dynamic_bytes": 2056,
+      "router_param_bytes": 0,
+      "head_key_loads": null
+    },
+    {
+      "condition": "skew",
+      "pairs": 64,
+      "heads": 1,
+      "method": "popularity_balanced",
+      "accuracy": 0.67676,
+      "cross_entropy": 1.57676,
+      "samples": 2048,
+      "dynamic_bytes": 2056,
+      "router_param_bytes": 0,
+      "head_key_loads": null
+    },
+    {
+      "condition": "skew",
+      "pairs": 64,
+      "heads": 1,
+      "method": "learned",
+      "accuracy": 0.67676,
+      "cross_entropy": 1.57676,
+      "samples": 2048,
+      "dynamic_bytes": 2056,
+      "router_param_bytes": 0,
+      "head_key_loads": [
+        512
+      ]
+    },
+    {
+      "condition": "skew",
+      "pairs": 128,
+      "heads": 1,
+      "method": "random_balanced",
+      "accuracy": 0.38232,
+      "cross_entropy": 2.37062,
+      "samples": 2048,
+      "dynamic_bytes": 2056,
+      "router_param_bytes": 0,
+      "head_key_loads": null
+    },
+    {
+      "condition": "skew",
+      "pairs": 128,
+      "heads": 1,
+      "method": "popularity_balanced",
+      "accuracy": 0.38232,
+      "cross_entropy": 2.37062,
+      "samples": 2048,
+      "dynamic_bytes": 2056,
+      "router_param_bytes": 0,
+      "head_key_loads": null
+    },
+    {
+      "condition": "skew",
+      "pairs": 128,
+      "heads": 1,
+      "method": "learned",
+      "accuracy": 0.38232,
+      "cross_entropy": 2.37062,
+      "samples": 2048,
+      "dynamic_bytes": 2056,
+      "router_param_bytes": 0,
+      "head_key_loads": [
+        512
+      ]
+    },
+    {
+      "condition": "skew",
+      "pairs": 256,
+      "heads": 1,
+      "method": "random_balanced",
+      "accuracy": 0.18555,
+      "cross_entropy": 3.8765,
+      "samples": 2048,
+      "dynamic_bytes": 2056,
+      "router_param_bytes": 0,
+      "head_key_loads": null
+    },
+    {
+      "condition": "skew",
+      "pairs": 256,
+      "heads": 1,
+      "method": "popularity_balanced",
+      "accuracy": 0.18555,
+      "cross_entropy": 3.8765,
+      "samples": 2048,
+      "dynamic_bytes": 2056,
+      "router_param_bytes": 0,
+      "head_key_loads": null
+    },
+    {
+      "condition": "skew",
+      "pairs": 256,
+      "heads": 1,
+      "method": "learned",
+      "accuracy": 0.18555,
+      "cross_entropy": 3.8765,
+      "samples": 2048,
+      "dynamic_bytes": 2056,
+      "router_param_bytes": 0,
+      "head_key_loads": [
+        512
+      ]
+    },
+    {
+      "condition": "skew",
+      "pairs": 64,
+      "heads": 4,
+      "method": "random_balanced",
+      "accuracy": 0.69482,
+      "cross_entropy": 1.5554,
+      "samples": 2048,
+      "dynamic_bytes": 2080,
+      "router_param_bytes": 272,
+      "head_key_loads": null
+    },
+    {
+      "condition": "skew",
+      "pairs": 64,
+      "heads": 4,
+      "method": "popularity_balanced",
+      "accuracy": 0.66797,
+      "cross_entropy": 1.60685,
+      "samples": 2048,
+      "dynamic_bytes": 2080,
+      "router_param_bytes": 272,
+      "head_key_loads": null
+    },
+    {
+      "condition": "skew",
+      "pairs": 64,
+      "heads": 4,
+      "method": "learned",
+      "accuracy": 0.68066,
+      "cross_entropy": 1.5992,
+      "samples": 2048,
+      "dynamic_bytes": 2080,
+      "router_param_bytes": 272,
+      "head_key_loads": [
+        137,
+        112,
+        112,
+        151
+      ]
+    },
+    {
+      "condition": "skew",
+      "pairs": 128,
+      "heads": 4,
+      "method": "random_balanced",
+      "accuracy": 0.39258,
+      "cross_entropy": 2.33184,
+      "samples": 2048,
+      "dynamic_bytes": 2080,
+      "router_param_bytes": 272,
+      "head_key_loads": null
+    },
+    {
+      "condition": "skew",
+      "pairs": 128,
+      "heads": 4,
+      "method": "popularity_balanced",
+      "accuracy": 0.39551,
+      "cross_entropy": 2.29624,
+      "samples": 2048,
+      "dynamic_bytes": 2080,
+      "router_param_bytes": 272,
+      "head_key_loads": null
+    },
+    {
+      "condition": "skew",
+      "pairs": 128,
+      "heads": 4,
+      "method": "learned",
+      "accuracy": 0.37695,
+      "cross_entropy": 2.3536,
+      "samples": 2048,
+      "dynamic_bytes": 2080,
+      "router_param_bytes": 272,
+      "head_key_loads": [
+        137,
+        112,
+        112,
+        151
+      ]
+    },
+    {
+      "condition": "skew",
+      "pairs": 256,
+      "heads": 4,
+      "method": "random_balanced",
+      "accuracy": 0.19336,
+      "cross_entropy": 3.74284,
+      "samples": 2048,
+      "dynamic_bytes": 2080,
+      "router_param_bytes": 272,
+      "head_key_loads": null
+    },
+    {
+      "condition": "skew",
+      "pairs": 256,
+      "heads": 4,
+      "method": "popularity_balanced",
+      "accuracy": 0.19873,
+      "cross_entropy": 3.79485,
+      "samples": 2048,
+      "dynamic_bytes": 2080,
+      "router_param_bytes": 272,
+      "head_key_loads": null
+    },
+    {
+      "condition": "skew",
+      "pairs": 256,
+      "heads": 4,
+      "method": "learned",
+      "accuracy": 0.20068,
+      "cross_entropy": 3.82843,
+      "samples": 2048,
+      "dynamic_bytes": 2080,
+      "router_param_bytes": 272,
+      "head_key_loads": [
+        137,
+        112,
+        112,
+        151
+      ]
+    },
+    {
+      "condition": "skew",
+      "pairs": 64,
+      "heads": 8,
+      "method": "random_balanced",
+      "accuracy": 0.66992,
+      "cross_entropy": 1.60737,
+      "samples": 2048,
+      "dynamic_bytes": 2112,
+      "router_param_bytes": 544,
+      "head_key_loads": null
+    },
+    {
+      "condition": "skew",
+      "pairs": 64,
+      "heads": 8,
+      "method": "popularity_balanced",
+      "accuracy": 0.68408,
+      "cross_entropy": 1.58228,
+      "samples": 2048,
+      "dynamic_bytes": 2112,
+      "router_param_bytes": 544,
+      "head_key_loads": null
+    },
+    {
+      "condition": "skew",
+      "pairs": 64,
+      "heads": 8,
+      "method": "learned",
+      "accuracy": 0.69531,
+      "cross_entropy": 1.56251,
+      "samples": 2048,
+      "dynamic_bytes": 2112,
+      "router_param_bytes": 544,
+      "head_key_loads": [
+        79,
+        67,
+        69,
+        47,
+        57,
+        60,
+        77,
+        56
+      ]
+    },
+    {
+      "condition": "skew",
+      "pairs": 128,
+      "heads": 8,
+      "method": "random_balanced",
+      "accuracy": 0.37158,
+      "cross_entropy": 2.43174,
+      "samples": 2048,
+      "dynamic_bytes": 2112,
+      "router_param_bytes": 544,
+      "head_key_loads": null
+    },
+    {
+      "condition": "skew",
+      "pairs": 128,
+      "heads": 8,
+      "method": "popularity_balanced",
+      "accuracy": 0.38672,
+      "cross_entropy": 2.28718,
+      "samples": 2048,
+      "dynamic_bytes": 2112,
+      "router_param_bytes": 544,
+      "head_key_loads": null
+    },
+    {
+      "condition": "skew",
+      "pairs": 128,
+      "heads": 8,
+      "method": "learned",
+      "accuracy": 0.36572,
+      "cross_entropy": 2.42919,
+      "samples": 2048,
+      "dynamic_bytes": 2112,
+      "router_param_bytes": 544,
+      "head_key_loads": [
+        79,
+        67,
+        69,
+        47,
+        57,
+        60,
+        77,
+        56
+      ]
+    },
+    {
+      "condition": "skew",
+      "pairs": 256,
+      "heads": 8,
+      "method": "random_balanced",
+      "accuracy": 0.21045,
+      "cross_entropy": 3.67467,
+      "samples": 2048,
+      "dynamic_bytes": 2112,
+      "router_param_bytes": 544,
+      "head_key_loads": null
+    },
+    {
+      "condition": "skew",
+      "pairs": 256,
+      "heads": 8,
+      "method": "popularity_balanced",
+      "accuracy": 0.2002,
+      "cross_entropy": 3.7375,
+      "samples": 2048,
+      "dynamic_bytes": 2112,
+      "router_param_bytes": 544,
+      "head_key_loads": null
+    },
+    {
+      "condition": "skew",
+      "pairs": 256,
+      "heads": 8,
+      "method": "learned",
+      "accuracy": 0.20215,
+      "cross_entropy": 3.76559,
+      "samples": 2048,
+      "dynamic_bytes": 2112,
+      "router_param_bytes": 544,
+      "head_key_loads": [
+        79,
+        67,
+        69,
+        47,
+        57,
+        60,
+        77,
+        56
+      ]
+    }
+  ],
+  "notes": [
+    "Synthetic episodic lookup only; not language modeling.",
+    "Codes are fixed across episodes; key-value assignments resampled for every episode.",
+    "Learned routes are trained for known key identities; unseen keys have not been tested.",
+    "Dynamic state bytes fixed across methods at same head count (plus rFFT endpoints).",
+    "Router weights are counted separately, static FFT codebooks excluded but identical across methods.",
+    "Same held-out episode seed for all route methods; no exact match route oracle used."
+  ]
+}

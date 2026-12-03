@@ -1,0 +1,216 @@
+{
+  "note": "Synthetic associative recall, not a language model. Training and test associations are freshly resampled. Same dynamic spectral memory dimension. Model parameters and fixed codebooks are additional memory.",
+  "device": "cpu",
+  "torch": "2.10.0+cpu",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "config": {
+    "seeds": [
+      61
+    ],
+    "steps": 30,
+    "batch": 8,
+    "eval_samples": 128,
+    "threads": 3,
+    "device": "cpu",
+    "out": "quick.json",
+    "save_models": false
+  },
+  "per_seed": [
+    {
+      "seed": 61,
+      "steps": 30,
+      "train_seconds": 0.418,
+      "dynamic_spectral_memory_bytes": 2056,
+      "key_value_fixed_codebook_bytes": 1710592,
+      "trainable_parameters": {
+        "writer": 3632,
+        "writer_reader8": 82376
+      },
+      "trainable_fp32_bytes": {
+        "writer": 14528,
+        "writer_reader8": 329504
+      },
+      "train_last_loss": {
+        "writer": 3.354743003845215,
+        "writer_reader8": 3.3436691761016846
+      },
+      "results": {
+        "eval_64": {
+          "raw": {
+            "accuracy": 0.640625,
+            "nll": 2.1945111751556396
+          },
+          "writer": {
+            "accuracy": 0.6484375,
+            "nll": 2.1086844205856323
+          },
+          "writer_reader8": {
+            "accuracy": 0.640625,
+            "nll": 2.1101911067962646
+          }
+        },
+        "eval_128": {
+          "raw": {
+            "accuracy": 0.375,
+            "nll": 2.8444772958755493
+          },
+          "writer": {
+            "accuracy": 0.3828125,
+            "nll": 2.779522657394409
+          },
+          "writer_reader8": {
+            "accuracy": 0.3828125,
+            "nll": 2.782160758972168
+          }
+        },
+        "eval_256": {
+          "raw": {
+            "accuracy": 0.1796875,
+            "nll": 3.412596344947815
+          },
+          "writer": {
+            "accuracy": 0.171875,
+            "nll": 3.395680785179138
+          },
+          "writer_reader8": {
+            "accuracy": 0.1796875,
+            "nll": 3.3958579301834106
+          }
+        },
+        "unseen_64": {
+          "raw": {
+            "accuracy": 0.71875,
+            "nll": 2.0719598531723022
+          },
+          "writer": {
+            "accuracy": 0.7265625,
+            "nll": 1.9771408438682556
+          },
+          "writer_reader8": {
+            "accuracy": 0.703125,
+            "nll": 1.9799108505249023
+          }
+        },
+        "unseen_128": {
+          "raw": {
+            "accuracy": 0.328125,
+            "nll": 2.9183437824249268
+          },
+          "writer": {
+            "accuracy": 0.328125,
+            "nll": 2.860172390937805
+          },
+          "writer_reader8": {
+            "accuracy": 0.3203125,
+            "nll": 2.862560510635376
+          }
+        },
+        "unseen_256": {
+          "raw": {
+            "accuracy": 0.203125,
+            "nll": 3.363338351249695
+          },
+          "writer": {
+            "accuracy": 0.203125,
+            "nll": 3.3444252014160156
+          },
+          "writer_reader8": {
+            "accuracy": 0.1953125,
+            "nll": 3.342499017715454
+          }
+        }
+      },
+      "latency_ms_batch1_episode128": {
+        "raw": 0.088,
+        "writer": 0.3482,
+        "writer_reader8": 0.5028
+      }
+    }
+  ],
+  "summary": {
+    "eval_64": {
+      "raw": {
+        "accuracy": 0.640625,
+        "nll": 2.194511
+      },
+      "writer": {
+        "accuracy": 0.648438,
+        "nll": 2.108684
+      },
+      "writer_reader8": {
+        "accuracy": 0.640625,
+        "nll": 2.110191
+      }
+    },
+    "eval_128": {
+      "raw": {
+        "accuracy": 0.375,
+        "nll": 2.844477
+      },
+      "writer": {
+        "accuracy": 0.382812,
+        "nll": 2.779523
+      },
+      "writer_reader8": {
+        "accuracy": 0.382812,
+        "nll": 2.782161
+      }
+    },
+    "eval_256": {
+      "raw": {
+        "accuracy": 0.179688,
+        "nll": 3.412596
+      },
+      "writer": {
+        "accuracy": 0.171875,
+        "nll": 3.395681
+      },
+      "writer_reader8": {
+        "accuracy": 0.179688,
+        "nll": 3.395858
+      }
+    },
+    "unseen_64": {
+      "raw": {
+        "accuracy": 0.71875,
+        "nll": 2.07196
+      },
+      "writer": {
+        "accuracy": 0.726562,
+        "nll": 1.977141
+      },
+      "writer_reader8": {
+        "accuracy": 0.703125,
+        "nll": 1.979911
+      }
+    },
+    "unseen_128": {
+      "raw": {
+        "accuracy": 0.328125,
+        "nll": 2.918344
+      },
+      "writer": {
+        "accuracy": 0.328125,
+        "nll": 2.860172
+      },
+      "writer_reader8": {
+        "accuracy": 0.320312,
+        "nll": 2.862561
+      }
+    },
+    "unseen_256": {
+      "raw": {
+        "accuracy": 0.203125,
+        "nll": 3.363338
+      },
+      "writer": {
+        "accuracy": 0.203125,
+        "nll": 3.344425
+      },
+      "writer_reader8": {
+        "accuracy": 0.195312,
+        "nll": 3.342499
+      }
+    }
+  }
+}

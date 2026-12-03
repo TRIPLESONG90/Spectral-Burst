@@ -1,0 +1,97 @@
+{
+  "description": "8 learnable spectral-band gain parameters in online single-pass writer; toy associative memory, not LLM",
+  "config": {
+    "device": "cpu",
+    "seeds": [
+      61
+    ],
+    "steps": 12,
+    "batch": 5,
+    "eval_samples": 32,
+    "threads": 4,
+    "out": "smoke_learned.json"
+  },
+  "learned_params": 8,
+  "learned_extra_bytes_fp32": 32,
+  "shared_memory_bytes": 2056,
+  "runs": [
+    {
+      "seed": 61,
+      "seconds": 0.27,
+      "learned_band_gains": [
+        0.47413,
+        0.53074,
+        0.40186,
+        0.45164,
+        0.43557,
+        0.56455,
+        0.47927,
+        0.4568
+      ],
+      "results": {
+        "eval_64": {
+          "baseline": 0.78125,
+          "fixed_soft": 0.84375,
+          "learned_8band": 0.84375
+        },
+        "eval_128": {
+          "baseline": 0.4375,
+          "fixed_soft": 0.5625,
+          "learned_8band": 0.53125
+        },
+        "eval_256": {
+          "baseline": 0.1875,
+          "fixed_soft": 0.21875,
+          "learned_8band": 0.21875
+        },
+        "unseen_64": {
+          "baseline": 0.6875,
+          "fixed_soft": 0.65625,
+          "learned_8band": 0.65625
+        },
+        "unseen_128": {
+          "baseline": 0.5,
+          "fixed_soft": 0.5,
+          "learned_8band": 0.5
+        },
+        "unseen_256": {
+          "baseline": 0.25,
+          "fixed_soft": 0.25,
+          "learned_8band": 0.25
+        }
+      }
+    }
+  ],
+  "summary": {
+    "eval_64": {
+      "baseline": 0.78125,
+      "fixed_soft": 0.84375,
+      "learned_8band": 0.84375
+    },
+    "eval_128": {
+      "baseline": 0.4375,
+      "fixed_soft": 0.5625,
+      "learned_8band": 0.53125
+    },
+    "eval_256": {
+      "baseline": 0.1875,
+      "fixed_soft": 0.21875,
+      "learned_8band": 0.21875
+    },
+    "unseen_64": {
+      "baseline": 0.6875,
+      "fixed_soft": 0.65625,
+      "learned_8band": 0.65625
+    },
+    "unseen_128": {
+      "baseline": 0.5,
+      "fixed_soft": 0.5,
+      "learned_8band": 0.5
+    },
+    "unseen_256": {
+      "baseline": 0.25,
+      "fixed_soft": 0.25,
+      "learned_8band": 0.25
+    }
+  }
+}

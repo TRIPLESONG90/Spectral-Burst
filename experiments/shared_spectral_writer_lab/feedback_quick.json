@@ -1,0 +1,190 @@
+{
+  "note": "Episodic offline consolidation. Input pairs must be kept for four passes, so overall working memory is NOT 2056 bytes. Test episodes contain newly randomized associations. Not a language model.",
+  "config": {
+    "seeds": [
+      61
+    ],
+    "steps": 20,
+    "batch": 8,
+    "eval_samples": 128,
+    "threads": 4,
+    "device": "cpu",
+    "out": "feedback_quick.json"
+  },
+  "device": "cpu",
+  "torch": "2.10.0+cpu",
+  "runs": [
+    {
+      "seed": 61,
+      "train_time_seconds": 0.59,
+      "steps": 20,
+      "initial_rates": {
+        "64": [
+          0.4013,
+          0.4013,
+          0.4013,
+          0.4013
+        ],
+        "128": [
+          0.2405,
+          0.2405,
+          0.2405,
+          0.2405
+        ],
+        "256": [
+          0.1301,
+          0.1301,
+          0.1301,
+          0.1301
+        ]
+      },
+      "trained_rates": {
+        "64": [
+          0.5746,
+          0.5673,
+          0.5665,
+          0.5638
+        ],
+        "128": [
+          0.4047,
+          0.3929,
+          0.3901,
+          0.3852
+        ],
+        "256": [
+          0.2549,
+          0.2421,
+          0.2383,
+          0.233
+        ]
+      },
+      "dynamic_state_bytes": 2056,
+      "additional_trainable_parameters": 8,
+      "write_time_ms_batch1_128pairs": 1.936,
+      "results": {
+        "eval_64": {
+          "raw": {
+            "accuracy": 0.765625,
+            "nll": 2.0824045538902283
+          },
+          "feedback": {
+            "accuracy": 1.0,
+            "nll": 1.8384193778038025
+          }
+        },
+        "eval_128": {
+          "raw": {
+            "accuracy": 0.3671875,
+            "nll": 2.8531050086021423
+          },
+          "feedback": {
+            "accuracy": 0.5,
+            "nll": 2.8683988451957703
+          }
+        },
+        "eval_256": {
+          "raw": {
+            "accuracy": 0.1953125,
+            "nll": 3.439652681350708
+          },
+          "feedback": {
+            "accuracy": 0.1953125,
+            "nll": 3.5393617749214172
+          }
+        },
+        "unseen_64": {
+          "raw": {
+            "accuracy": 0.65625,
+            "nll": 2.1864539086818695
+          },
+          "feedback": {
+            "accuracy": 0.9921875,
+            "nll": 1.884330004453659
+          }
+        },
+        "unseen_128": {
+          "raw": {
+            "accuracy": 0.390625,
+            "nll": 2.9382678866386414
+          },
+          "feedback": {
+            "accuracy": 0.5078125,
+            "nll": 2.8854928016662598
+          }
+        },
+        "unseen_256": {
+          "raw": {
+            "accuracy": 0.1796875,
+            "nll": 3.446726620197296
+          },
+          "feedback": {
+            "accuracy": 0.1796875,
+            "nll": 3.5280853509902954
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "eval_64": {
+      "raw": {
+        "accuracy": 0.765625,
+        "nll": 2.082405
+      },
+      "feedback": {
+        "accuracy": 1.0,
+        "nll": 1.838419
+      }
+    },
+    "eval_128": {
+      "raw": {
+        "accuracy": 0.367188,
+        "nll": 2.853105
+      },
+      "feedback": {
+        "accuracy": 0.5,
+        "nll": 2.868399
+      }
+    },
+    "eval_256": {
+      "raw": {
+        "accuracy": 0.195312,
+        "nll": 3.439653
+      },
+      "feedback": {
+        "accuracy": 0.195312,
+        "nll": 3.539362
+      }
+    },
+    "unseen_64": {
+      "raw": {
+        "accuracy": 0.65625,
+        "nll": 2.186454
+      },
+      "feedback": {
+        "accuracy": 0.992188,
+        "nll": 1.88433
+      }
+    },
+    "unseen_128": {
+      "raw": {
+        "accuracy": 0.390625,
+        "nll": 2.938268
+      },
+      "feedback": {
+        "accuracy": 0.507812,
+        "nll": 2.885493
+      }
+    },
+    "unseen_256": {
+      "raw": {
+        "accuracy": 0.179688,
+        "nll": 3.446727
+      },
+      "feedback": {
+        "accuracy": 0.179688,
+        "nll": 3.528085
+      }
+    }
+  }
+}

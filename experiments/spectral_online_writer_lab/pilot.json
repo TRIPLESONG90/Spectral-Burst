@@ -1,0 +1,265 @@
+{
+  "description": "true one-pass spectral-state writing vs raw HRR and offline 4-pass feedback; independent episodes; not LLM",
+  "hardware": {
+    "torch": "2.10.0+cpu",
+    "device": "cpu",
+    "cuda_available": false,
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "memory": {
+    "state_bytes": 2056,
+    "state_complex64_coefficients": 257,
+    "codebook_bytes": 1710592,
+    "online_previous_pair_storage_bytes": 0,
+    "offline_requires_revisiting_input": true
+  },
+  "config": {
+    "device": "cpu",
+    "seeds": [
+      61
+    ],
+    "lengths": [
+      64,
+      128
+    ],
+    "gains": [
+      0.0,
+      0.25,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "samples": 96,
+    "calib_samples": 48,
+    "batch": 32,
+    "bench_runs": 4,
+    "threads": 4,
+    "out": "/mnt/data/spectral_online_writer_lab/pilot.json"
+  },
+  "calibration": {
+    "0.0": {
+      "raw": 0.25,
+      "online_perceptron": 0.25,
+      "online_soft": 0.25
+    },
+    "0.25": {
+      "raw": 0.25,
+      "online_perceptron": 0.25,
+      "online_soft": 0.27083
+    },
+    "0.5": {
+      "raw": 0.25,
+      "online_perceptron": 0.3125,
+      "online_soft": 0.3125
+    },
+    "1.0": {
+      "raw": 0.25,
+      "online_perceptron": 0.29167,
+      "online_soft": 0.29167
+    },
+    "2.0": {
+      "raw": 0.25,
+      "online_perceptron": 0.27083,
+      "online_soft": 0.27083
+    }
+  },
+  "eta_selected": 0.5,
+  "summary": {
+    "eval_64": {
+      "raw": {
+        "accuracy": 0.625,
+        "nll": 2.288732
+      },
+      "online_perceptron": {
+        "accuracy": 0.65625,
+        "nll": 2.351961
+      },
+      "online_soft": {
+        "accuracy": 0.677083,
+        "nll": 2.342583
+      },
+      "online_delta": {
+        "accuracy": 0.052083,
+        "nll": 4.144568
+      },
+      "offline_4pass": {
+        "accuracy": 0.989583,
+        "nll": 2.02921
+      }
+    },
+    "eval_128": {
+      "raw": {
+        "accuracy": 0.385417,
+        "nll": 2.895791
+      },
+      "online_perceptron": {
+        "accuracy": 0.375,
+        "nll": 2.969639
+      },
+      "online_soft": {
+        "accuracy": 0.354167,
+        "nll": 2.954456
+      },
+      "online_delta": {
+        "accuracy": 0.083333,
+        "nll": 4.137682
+      },
+      "offline_4pass": {
+        "accuracy": 0.46875,
+        "nll": 2.880222
+      }
+    },
+    "unseen_64": {
+      "raw": {
+        "accuracy": 0.6875,
+        "nll": 2.162966
+      },
+      "online_perceptron": {
+        "accuracy": 0.6875,
+        "nll": 2.173825
+      },
+      "online_soft": {
+        "accuracy": 0.739583,
+        "nll": 2.156377
+      },
+      "online_delta": {
+        "accuracy": 0.145833,
+        "nll": 4.069341
+      },
+      "offline_4pass": {
+        "accuracy": 1.0,
+        "nll": 1.978796
+      }
+    },
+    "unseen_128": {
+      "raw": {
+        "accuracy": 0.427083,
+        "nll": 2.664968
+      },
+      "online_perceptron": {
+        "accuracy": 0.364583,
+        "nll": 2.783005
+      },
+      "online_soft": {
+        "accuracy": 0.427083,
+        "nll": 2.745613
+      },
+      "online_delta": {
+        "accuracy": 0.09375,
+        "nll": 4.138077
+      },
+      "offline_4pass": {
+        "accuracy": 0.5625,
+        "nll": 2.753613
+      }
+    }
+  },
+  "runs": {
+    "61": {
+      "eval_64": {
+        "raw": {
+          "accuracy": 0.625,
+          "nll": 2.2887324492136636
+        },
+        "online_perceptron": {
+          "accuracy": 0.65625,
+          "nll": 2.3519605000813804
+        },
+        "online_soft": {
+          "accuracy": 0.6770833333333334,
+          "nll": 2.342583258946737
+        },
+        "online_delta": {
+          "accuracy": 0.052083333333333336,
+          "nll": 4.144567648569743
+        },
+        "offline_4pass": {
+          "accuracy": 0.9895833333333334,
+          "nll": 2.0292104482650757
+        }
+      },
+      "eval_128": {
+        "raw": {
+          "accuracy": 0.3854166666666667,
+          "nll": 2.895790974299113
+        },
+        "online_perceptron": {
+          "accuracy": 0.375,
+          "nll": 2.9696390628814697
+        },
+        "online_soft": {
+          "accuracy": 0.3541666666666667,
+          "nll": 2.954456011454264
+        },
+        "online_delta": {
+          "accuracy": 0.08333333333333333,
+          "nll": 4.137682278951009
+        },
+        "offline_4pass": {
+          "accuracy": 0.46875,
+          "nll": 2.8802218437194824
+        }
+      },
+      "unseen_64": {
+        "raw": {
+          "accuracy": 0.6875,
+          "nll": 2.1629660924275718
+        },
+        "online_perceptron": {
+          "accuracy": 0.6875,
+          "nll": 2.17382542292277
+        },
+        "online_soft": {
+          "accuracy": 0.7395833333333334,
+          "nll": 2.156377077102661
+        },
+        "online_delta": {
+          "accuracy": 0.14583333333333334,
+          "nll": 4.0693410237630205
+        },
+        "offline_4pass": {
+          "accuracy": 1.0,
+          "nll": 1.978796402613322
+        }
+      },
+      "unseen_128": {
+        "raw": {
+          "accuracy": 0.4270833333333333,
+          "nll": 2.6649680137634277
+        },
+        "online_perceptron": {
+          "accuracy": 0.3645833333333333,
+          "nll": 2.7830046017964682
+        },
+        "online_soft": {
+          "accuracy": 0.4270833333333333,
+          "nll": 2.7456134955088296
+        },
+        "online_delta": {
+          "accuracy": 0.09375,
+          "nll": 4.138077259063721
+        },
+        "offline_4pass": {
+          "accuracy": 0.5625,
+          "nll": 2.7536125977834067
+        }
+      }
+    }
+  },
+  "timing_ms_batch1_write_plus_query": {
+    "64": {
+      "raw": 0.6578,
+      "online_perceptron": 4.7379,
+      "online_soft": 3.2048,
+      "online_delta": 0.966,
+      "offline_4pass": 1.0707
+    },
+    "128": {
+      "raw": 1.2898,
+      "online_perceptron": 9.2022,
+      "online_soft": 6.3607,
+      "online_delta": 2.0384,
+      "offline_4pass": 1.4187
+    }
+  }
+}

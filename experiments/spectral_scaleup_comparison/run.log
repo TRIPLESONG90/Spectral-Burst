@@ -1,0 +1,32 @@
+EVAL 512 61 64 spectral_raw:0.708 spectral_online_fixed:0.682 spectral_online_learned:0.698 attention_sdpa:1.000
+BENCH 512 64 {'spectral_raw': 0.0431, 'spectral_online_fixed': 2.9526, 'spectral_online_learned': 3.058, 'attention_sdpa': 0.0466, 'spectral_query_only': 0.017, 'attention_query_only': 0.0114}
+EVAL 512 61 128 spectral_raw:0.417 spectral_online_fixed:0.411 spectral_online_learned:0.422 attention_sdpa:1.000
+BENCH 512 128 {'spectral_raw': 0.0651, 'spectral_online_fixed': 5.9629, 'spectral_online_learned': 5.9525, 'attention_sdpa': 0.062, 'spectral_query_only': 0.0147, 'attention_query_only': 0.017}
+EVAL 512 61 256 spectral_raw:0.182 spectral_online_fixed:0.198 spectral_online_learned:0.188 attention_sdpa:1.000
+BENCH 512 256 {'spectral_raw': 0.0902, 'spectral_online_fixed': 11.4306, 'spectral_online_learned': 11.4657, 'attention_sdpa': 0.0835, 'spectral_query_only': 0.0146, 'attention_query_only': 0.0302}
+EVAL 512 61 512 spectral_raw:0.115 spectral_online_fixed:0.115 spectral_online_learned:0.125 attention_sdpa:1.000
+BENCH 512 512 {'spectral_raw': 0.1021, 'spectral_online_fixed': 22.9148, 'spectral_online_learned': 22.8325, 'attention_sdpa': 0.135, 'spectral_query_only': 0.0144, 'attention_query_only': 0.0547}
+EVAL 512 61 1024 spectral_raw:0.073 spectral_online_fixed:0.057 spectral_online_learned:0.062 attention_sdpa:1.000
+BENCH 512 1024 {'spectral_raw': 0.1966, 'spectral_online_fixed': 44.9058, 'spectral_online_learned': 45.8881, 'attention_sdpa': 0.2862, 'spectral_query_only': 0.0207, 'attention_query_only': 0.1802}
+EVAL 512 62 64 spectral_raw:0.740 spectral_online_fixed:0.734 spectral_online_learned:0.734 attention_sdpa:1.000
+EVAL 512 62 128 spectral_raw:0.354 spectral_online_fixed:0.422 spectral_online_learned:0.432 attention_sdpa:1.000
+EVAL 512 62 256 spectral_raw:0.172 spectral_online_fixed:0.156 spectral_online_learned:0.141 attention_sdpa:1.000
+EVAL 512 62 512 spectral_raw:0.115 spectral_online_fixed:0.089 spectral_online_learned:0.104 attention_sdpa:1.000
+EVAL 512 62 1024 spectral_raw:0.036 spectral_online_fixed:0.036 spectral_online_learned:0.036 attention_sdpa:1.000
+EVAL 512 63 64 spectral_raw:0.599 spectral_online_fixed:0.635 spectral_online_learned:0.620 attention_sdpa:1.000
+EVAL 512 63 128 spectral_raw:0.365 spectral_online_fixed:0.401 spectral_online_learned:0.365 attention_sdpa:1.000
+EVAL 512 63 256 spectral_raw:0.193 spectral_online_fixed:0.198 spectral_online_learned:0.188 attention_sdpa:1.000
+EVAL 512 63 512 spectral_raw:0.135 spectral_online_fixed:0.146 spectral_online_learned:0.141 attention_sdpa:1.000
+EVAL 512 63 1024 spectral_raw:0.062 spectral_online_fixed:0.073 spectral_online_learned:0.073 attention_sdpa:1.000
+EVAL 2048 61 64 spectral_raw:0.995 spectral_online_fixed:0.995 spectral_online_learned:0.995 attention_sdpa:1.000
+BENCH 2048 64 {'spectral_raw': 0.1208, 'spectral_online_fixed': 5.0057, 'spectral_online_learned': 5.0238, 'attention_sdpa': 0.0785, 'spectral_query_only': 0.0295, 'attention_query_only': 0.0362}
+EVAL 2048 61 128 spectral_raw:0.938 spectral_online_fixed:0.943 spectral_online_learned:0.943 attention_sdpa:1.000
+BENCH 2048 128 {'spectral_raw': 0.1635, 'spectral_online_fixed': 10.282, 'spectral_online_learned': 10.6034, 'attention_sdpa': 0.1312, 'spectral_query_only': 0.0302, 'attention_query_only': 0.0487}
+EVAL 2048 61 256 spectral_raw:0.667 spectral_online_fixed:0.646 spectral_online_learned:0.661 attention_sdpa:1.000
+BENCH 2048 256 {'spectral_raw': 0.3283, 'spectral_online_fixed': 20.7331, 'spectral_online_learned': 20.8265, 'attention_sdpa': 0.2158, 'spectral_query_only': 0.0303, 'attention_query_only': 0.0829}
+EVAL 2048 61 512 spectral_raw:0.401 spectral_online_fixed:0.380 spectral_online_learned:0.406 attention_sdpa:1.000
+BENCH 2048 512 {'spectral_raw': 0.2512, 'spectral_online_fixed': 40.7317, 'spectral_online_learned': 41.4576, 'attention_sdpa': 0.4007, 'spectral_query_only': 0.0318, 'attention_query_only': 0.1565}
+EVAL 2048 61 1024 spectral_raw:0.229 spectral_online_fixed:0.198 spectral_online_learned:0.203 attention_sdpa:1.000
+BENCH 2048 1024 {'spectral_raw': 1.0291, 'spectral_online_fixed': 81.9952, 'spectral_online_learned': 80.9, 'attention_sdpa': 1.0799, 'spectral_query_only': 0.0445, 'attention_query_only': 0.4563}
+EVAL 2048 62 64 spectral_raw:1.000 spectral_online_fixed:1.000 spectral_online_learned:1.000 attention_sdpa:1.000
+EVAL 2048 62 128 spectral_raw:0.943 spectral_online_fixed:0.969 spectral_online_learned:0.969 attention_sdpa:1.000

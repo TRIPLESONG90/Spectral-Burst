@@ -1,0 +1,310 @@
+{
+  "method": "Conditional 8-character-block prediction on procedurally-generated Korean text; independent train/validation generators. Not an autoregressive language model.",
+  "cpu_environment": {
+    "torch": "2.10.0+cpu",
+    "cpu_visible": 5,
+    "cuda_available": false
+  },
+  "medium_2_seeds": {
+    "128": {
+      "spectral": {
+        "params": 261594,
+        "val_ppl": 36.1345,
+        "val_char_accuracy": 0.2288,
+        "training_sec": 2.879,
+        "median_ms": 0.958,
+        "val_block_exact": 0.0
+      },
+      "transformer": {
+        "params": 266410,
+        "val_ppl": 43.7438,
+        "val_char_accuracy": 0.1954,
+        "training_sec": 4.9405,
+        "median_ms": 1.3335,
+        "val_block_exact": 0.0
+      }
+    },
+    "512": {
+      "spectral": {
+        "params": 458202,
+        "val_ppl": 35.99,
+        "val_char_accuracy": 0.2249,
+        "training_sec": 10.819,
+        "median_ms": 1.4245,
+        "val_block_exact": 0.0
+      },
+      "transformer": {
+        "params": 478594,
+        "val_ppl": 43.7657,
+        "val_char_accuracy": 0.1976,
+        "training_sec": 37.5765,
+        "median_ms": 5.29,
+        "val_block_exact": 0.0
+      }
+    }
+  },
+  "large_1_seed": [
+    {
+      "task": "text",
+      "context": 512,
+      "seed": 42,
+      "model": "spectral",
+      "model_dim": 256,
+      "params": 1441882,
+      "training_sec": 18.602,
+      "train_loss_last20": 3.6959,
+      "val_nll": 3.7072,
+      "val_ppl": 40.7383,
+      "val_char_accuracy": 0.1909,
+      "val_block_exact": 0.0,
+      "peak_train_cuda_bytes": null,
+      "median_ms": 3.306,
+      "min_ms": 3.062,
+      "max_ms": 5.022,
+      "cuda_peak_alloc_bytes": null
+    },
+    {
+      "task": "text",
+      "context": 512,
+      "seed": 42,
+      "model": "transformer",
+      "model_dim": 168,
+      "params": 1398522,
+      "training_sec": 51.509,
+      "train_loss_last20": 3.7999,
+      "val_nll": 3.8186,
+      "val_ppl": 45.5401,
+      "val_char_accuracy": 0.1958,
+      "val_block_exact": 0.0,
+      "peak_train_cuda_bytes": null,
+      "median_ms": 9.912,
+      "min_ms": 9.158,
+      "max_ms": 20.178,
+      "cuda_peak_alloc_bytes": null
+    }
+  ],
+  "untrained_forward_sweep_medium": [
+    {
+      "context": 128,
+      "model": "spectral",
+      "params": 261594,
+      "model_dim": 128,
+      "median_ms": 0.851,
+      "min_ms": 0.761,
+      "max_ms": 0.994,
+      "cuda_peak_alloc_bytes": null
+    },
+    {
+      "context": 128,
+      "model": "transformer",
+      "params": 266410,
+      "model_dim": 80,
+      "median_ms": 1.341,
+      "min_ms": 1.206,
+      "max_ms": 3.083,
+      "cuda_peak_alloc_bytes": null
+    },
+    {
+      "context": 512,
+      "model": "spectral",
+      "params": 458202,
+      "model_dim": 128,
+      "median_ms": 1.739,
+      "min_ms": 1.58,
+      "max_ms": 2.394,
+      "cuda_peak_alloc_bytes": null
+    },
+    {
+      "context": 512,
+      "model": "transformer",
+      "params": 478594,
+      "model_dim": 104,
+      "median_ms": 5.26,
+      "min_ms": 4.441,
+      "max_ms": 6.255,
+      "cuda_peak_alloc_bytes": null
+    },
+    {
+      "context": 1024,
+      "model": "spectral",
+      "params": 720346,
+      "model_dim": 128,
+      "median_ms": 2.37,
+      "min_ms": 2.133,
+      "max_ms": 4.458,
+      "cuda_peak_alloc_bytes": null
+    },
+    {
+      "context": 1024,
+      "model": "transformer",
+      "params": 684690,
+      "model_dim": 120,
+      "median_ms": 17.008,
+      "min_ms": 15.264,
+      "max_ms": 25.902,
+      "cuda_peak_alloc_bytes": null
+    },
+    {
+      "context": 2048,
+      "model": "spectral",
+      "params": 1244634,
+      "model_dim": 128,
+      "median_ms": 3.473,
+      "min_ms": 3.352,
+      "max_ms": 3.988,
+      "cuda_peak_alloc_bytes": null
+    },
+    {
+      "context": 2048,
+      "model": "transformer",
+      "params": 1202866,
+      "model_dim": 152,
+      "median_ms": 77.255,
+      "min_ms": 74.555,
+      "max_ms": 140.054,
+      "cuda_peak_alloc_bytes": null
+    }
+  ],
+  "untrained_forward_sweep_large": [
+    {
+      "context": 512,
+      "model": "spectral",
+      "params": 1441882,
+      "model_dim": 256,
+      "median_ms": 3.548,
+      "min_ms": 3.159,
+      "max_ms": 4.849,
+      "cuda_peak_alloc_bytes": null
+    },
+    {
+      "context": 512,
+      "model": "transformer",
+      "params": 1398522,
+      "model_dim": 168,
+      "median_ms": 10.017,
+      "min_ms": 8.527,
+      "max_ms": 13.344,
+      "cuda_peak_alloc_bytes": null
+    },
+    {
+      "context": 1024,
+      "model": "spectral",
+      "params": 2097242,
+      "model_dim": 256,
+      "median_ms": 5.544,
+      "min_ms": 5.316,
+      "max_ms": 5.966,
+      "cuda_peak_alloc_bytes": null
+    },
+    {
+      "context": 1024,
+      "model": "transformer",
+      "params": 2055290,
+      "model_dim": 200,
+      "median_ms": 40.829,
+      "min_ms": 31.592,
+      "max_ms": 66.578,
+      "cuda_peak_alloc_bytes": null
+    },
+    {
+      "context": 2048,
+      "model": "spectral",
+      "params": 3407962,
+      "model_dim": 256,
+      "median_ms": 11.944,
+      "min_ms": 10.903,
+      "max_ms": 12.725,
+      "cuda_peak_alloc_bytes": null
+    },
+    {
+      "context": 2048,
+      "model": "transformer",
+      "params": 3338170,
+      "model_dim": 248,
+      "median_ms": 173.435,
+      "min_ms": 155.099,
+      "max_ms": 185.659,
+      "cuda_peak_alloc_bytes": null
+    }
+  ],
+  "retrieval_probe": [
+    {
+      "task": "retrieval",
+      "context": 128,
+      "seed": 42,
+      "model": "spectral",
+      "params": 271360,
+      "training_sec": 4.07,
+      "val_token_accuracy": 0.0105,
+      "val_ppl": 175.767,
+      "chance_accuracy": 0.0079
+    },
+    {
+      "task": "retrieval",
+      "context": 128,
+      "seed": 42,
+      "model": "transformer",
+      "params": 272528,
+      "training_sec": 6.94,
+      "val_token_accuracy": 0.0059,
+      "val_ppl": 144.118,
+      "chance_accuracy": 0.0079
+    },
+    {
+      "task": "retrieval",
+      "context": 512,
+      "seed": 42,
+      "model": "spectral",
+      "params": 467968,
+      "training_sec": 13.12,
+      "val_token_accuracy": 0.0156,
+      "val_ppl": 167.869,
+      "chance_accuracy": 0.0079
+    },
+    {
+      "task": "retrieval",
+      "context": 512,
+      "seed": 42,
+      "model": "transformer",
+      "params": 486536,
+      "training_sec": 52.32,
+      "val_token_accuracy": 0.0059,
+      "val_ppl": 134.531,
+      "chance_accuracy": 0.0079
+    }
+  ],
+  "copy_probe": [
+    {
+      "task": "repeat",
+      "context": 128,
+      "seed": 42,
+      "model": "spectral",
+      "params": 254912,
+      "training_sec": 23.98,
+      "val_token_accuracy": 0.1405,
+      "val_ppl": 37.882,
+      "chance_accuracy": 0.0161
+    },
+    {
+      "task": "repeat",
+      "context": 128,
+      "seed": 42,
+      "model": "transformer",
+      "params": 262224,
+      "training_sec": 26.55,
+      "val_token_accuracy": 0.1511,
+      "val_ppl": 12.397,
+      "chance_accuracy": 0.0161
+    }
+  ],
+  "limitations": [
+    "No GPU in this session; GPU throughput and peak VRAM are not measured.",
+    "Training data is templated and synthetic, not real-world held-out text; text training runs are short.",
+    "Comparisons match parameter count within about 5%, not training FLOPs.",
+    "Both models generate 8 character positions concurrently conditioned on a fixed known prefix. It is not standard autoregressive LLM pretraining.",
+    "Transformer benchmark does not use KV-cache incremental decoding.",
+    "Untrained forward sweeps reflect computational cost only and MUST NOT be interpreted as trained language generation speed.",
+    "Spectral layers in this original model perform FFT and IFFT each time, not persistent in-frequency state.",
+    "For these probes key/value precise retrieval remains near chance for both, copy benchmark Transformer has lower PPL."
+  ]
+}

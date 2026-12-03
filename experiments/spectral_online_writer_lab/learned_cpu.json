@@ -1,0 +1,191 @@
+{
+  "description": "8 learnable spectral-band gain parameters in online single-pass writer; toy associative memory, not LLM",
+  "config": {
+    "device": "cpu",
+    "seeds": [
+      61,
+      62,
+      63
+    ],
+    "steps": 70,
+    "batch": 8,
+    "eval_samples": 384,
+    "threads": 4,
+    "out": "learned_cpu.json"
+  },
+  "learned_params": 8,
+  "learned_extra_bytes_fp32": 32,
+  "shared_memory_bytes": 2056,
+  "runs": [
+    {
+      "seed": 61,
+      "seconds": 1.68,
+      "learned_band_gains": [
+        0.42256,
+        0.3169,
+        0.32843,
+        0.29735,
+        0.23396,
+        0.26792,
+        0.271,
+        0.26175
+      ],
+      "results": {
+        "eval_64": {
+          "baseline": 0.684896,
+          "fixed_soft": 0.705729,
+          "learned_8band": 0.705729
+        },
+        "eval_128": {
+          "baseline": 0.40625,
+          "fixed_soft": 0.380208,
+          "learned_8band": 0.388021
+        },
+        "eval_256": {
+          "baseline": 0.195312,
+          "fixed_soft": 0.231771,
+          "learned_8band": 0.21875
+        },
+        "unseen_64": {
+          "baseline": 0.661458,
+          "fixed_soft": 0.682292,
+          "learned_8band": 0.695312
+        },
+        "unseen_128": {
+          "baseline": 0.390625,
+          "fixed_soft": 0.367188,
+          "learned_8band": 0.395833
+        },
+        "unseen_256": {
+          "baseline": 0.192708,
+          "fixed_soft": 0.226562,
+          "learned_8band": 0.21875
+        }
+      }
+    },
+    {
+      "seed": 62,
+      "seconds": 1.62,
+      "learned_band_gains": [
+        0.46713,
+        0.33059,
+        0.35677,
+        0.52552,
+        0.27177,
+        0.42308,
+        0.40163,
+        0.51412
+      ],
+      "results": {
+        "eval_64": {
+          "baseline": 0.658854,
+          "fixed_soft": 0.65625,
+          "learned_8band": 0.674479
+        },
+        "eval_128": {
+          "baseline": 0.364583,
+          "fixed_soft": 0.364583,
+          "learned_8band": 0.375
+        },
+        "eval_256": {
+          "baseline": 0.213542,
+          "fixed_soft": 0.21875,
+          "learned_8band": 0.234375
+        },
+        "unseen_64": {
+          "baseline": 0.671875,
+          "fixed_soft": 0.695312,
+          "learned_8band": 0.692708
+        },
+        "unseen_128": {
+          "baseline": 0.401042,
+          "fixed_soft": 0.432292,
+          "learned_8band": 0.4375
+        },
+        "unseen_256": {
+          "baseline": 0.200521,
+          "fixed_soft": 0.200521,
+          "learned_8band": 0.205729
+        }
+      }
+    },
+    {
+      "seed": 63,
+      "seconds": 1.61,
+      "learned_band_gains": [
+        0.36601,
+        0.20987,
+        0.25655,
+        0.38957,
+        0.40044,
+        0.27044,
+        0.34278,
+        0.28266
+      ],
+      "results": {
+        "eval_64": {
+          "baseline": 0.690104,
+          "fixed_soft": 0.710938,
+          "learned_8band": 0.716146
+        },
+        "eval_128": {
+          "baseline": 0.393229,
+          "fixed_soft": 0.427083,
+          "learned_8band": 0.40625
+        },
+        "eval_256": {
+          "baseline": 0.197917,
+          "fixed_soft": 0.190104,
+          "learned_8band": 0.200521
+        },
+        "unseen_64": {
+          "baseline": 0.695312,
+          "fixed_soft": 0.700521,
+          "learned_8band": 0.734375
+        },
+        "unseen_128": {
+          "baseline": 0.346354,
+          "fixed_soft": 0.398438,
+          "learned_8band": 0.388021
+        },
+        "unseen_256": {
+          "baseline": 0.223958,
+          "fixed_soft": 0.221354,
+          "learned_8band": 0.205729
+        }
+      }
+    }
+  ],
+  "summary": {
+    "eval_64": {
+      "baseline": 0.677951,
+      "fixed_soft": 0.690972,
+      "learned_8band": 0.698785
+    },
+    "eval_128": {
+      "baseline": 0.388021,
+      "fixed_soft": 0.390625,
+      "learned_8band": 0.389757
+    },
+    "eval_256": {
+      "baseline": 0.202257,
+      "fixed_soft": 0.213542,
+      "learned_8band": 0.217882
+    },
+    "unseen_64": {
+      "baseline": 0.676215,
+      "fixed_soft": 0.692708,
+      "learned_8band": 0.707465
+    },
+    "unseen_128": {
+      "baseline": 0.37934,
+      "fixed_soft": 0.399306,
+      "learned_8band": 0.407118
+    },
+    "unseen_256": {
+      "baseline": 0.205729,
+      "fixed_soft": 0.216146,
+      "learned_8band": 0.210069
+    }
+  }
+}

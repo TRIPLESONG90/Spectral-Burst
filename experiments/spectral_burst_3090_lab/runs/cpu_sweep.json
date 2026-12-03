@@ -1,0 +1,79 @@
+{
+  "device": "cpu",
+  "gpu": null,
+  "torch": "2.10.0+cpu",
+  "notes": [
+    "Forward-only random model, no training or quality comparison",
+    "Full-prefix reprocessing, not autoregressive incremental decode",
+    "CUDA peak allocated bytes exclude CUDA context and allocator reserved bytes",
+    "Autoregressive causal SDPA with KV cache is a separate required reference"
+  ],
+  "rows": [
+    {
+      "latency_median_ms": 0.5827319999980318,
+      "latency_p10_ms": 0.5413000001226465,
+      "latency_p90_ms": 0.6041340000138007,
+      "peak_allocated_bytes": null,
+      "model": "spectral",
+      "context": 128,
+      "batch": 1,
+      "params": 48544,
+      "status": "ok"
+    },
+    {
+      "latency_median_ms": 0.9618889999956082,
+      "latency_p10_ms": 0.945954999906462,
+      "latency_p90_ms": 1.0100009999405302,
+      "peak_allocated_bytes": null,
+      "model": "transformer",
+      "context": 128,
+      "batch": 1,
+      "params": 81568,
+      "status": "ok"
+    },
+    {
+      "latency_median_ms": 0.9210279999933846,
+      "latency_p10_ms": 0.8624310000868718,
+      "latency_p90_ms": 0.9909030000017083,
+      "peak_allocated_bytes": null,
+      "model": "spectral",
+      "context": 512,
+      "batch": 1,
+      "params": 103840,
+      "status": "ok"
+    },
+    {
+      "latency_median_ms": 3.9261039999018976,
+      "latency_p10_ms": 3.8199850000637525,
+      "latency_p90_ms": 4.016659999933836,
+      "peak_allocated_bytes": null,
+      "model": "transformer",
+      "context": 512,
+      "batch": 1,
+      "params": 100000,
+      "status": "ok"
+    },
+    {
+      "latency_median_ms": 1.2662945000556647,
+      "latency_p10_ms": 1.1670160001813201,
+      "latency_p90_ms": 1.3416270001016528,
+      "peak_allocated_bytes": null,
+      "model": "spectral",
+      "context": 1024,
+      "batch": 1,
+      "params": 177568,
+      "status": "ok"
+    },
+    {
+      "latency_median_ms": 9.300339500100563,
+      "latency_p10_ms": 8.428639999920051,
+      "latency_p90_ms": 9.516948000054981,
+      "peak_allocated_bytes": null,
+      "model": "transformer",
+      "context": 1024,
+      "batch": 1,
+      "params": 124576,
+      "status": "ok"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "device": "cpu",
+  "torch": "2.10.0+cpu",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "args": {
+    "device": "cpu",
+    "threads": 4,
+    "contexts": [
+      512
+    ],
+    "sweep": [
+      512
+    ],
+    "width": 256,
+    "depth": 4,
+    "refine": 2,
+    "block": 8,
+    "lines": 10000,
+    "batch": 8,
+    "steps": 5,
+    "lr": 0.001,
+    "eval_iters": 1,
+    "eval_batch": 8,
+    "reps": 3,
+    "seeds": [
+      42
+    ],
+    "retrieval": false,
+    "retrieve_steps": 150,
+    "retrieve_train": 3000,
+    "retrieve_val": 256,
+    "retrieve_vocab": 128,
+    "bench_vocab": 90,
+    "save": false,
+    "output": "pilot_large"
+  },
+  "text": [
+    {
+      "task": "text",
+      "context": 512,
+      "seed": 42,
+      "model": "spectral",
+      "model_dim": 256,
+      "params": 1441882,
+      "training_sec": 0.699,
+      "train_loss_last20": 4.091,
+      "val_nll": 3.9323,
+      "val_ppl": 51.0234,
+      "val_char_accuracy": 0.1562,
+      "val_block_exact": 0.0,
+      "peak_train_cuda_bytes": null,
+      "median_ms": 4.362,
+      "min_ms": 4.229,
+      "max_ms": 4.702,
+      "cuda_peak_alloc_bytes": null
+    },
+    {
+      "task": "text",
+      "context": 512,
+      "seed": 42,
+      "model": "transformer",
+      "model_dim": 168,
+      "params": 1398522,
+      "training_sec": 1.442,
+      "train_loss_last20": 4.0501,
+      "val_nll": 3.9511,
+      "val_ppl": 51.9923,
+      "val_char_accuracy": 0.2188,
+      "val_block_exact": 0.0,
+      "peak_train_cuda_bytes": null,
+      "median_ms": 9.061,
+      "min_ms": 8.991,
+      "max_ms": 9.678,
+      "cuda_peak_alloc_bytes": null
+    }
+  ],
+  "retrieval": [],
+  "sweep": [
+    {
+      "context": 512,
+      "model": "spectral",
+      "params": 1441882,
+      "model_dim": 256,
+      "median_ms": 3.76,
+      "min_ms": 3.5,
+      "max_ms": 3.84,
+      "cuda_peak_alloc_bytes": null
+    },
+    {
+      "context": 512,
+      "model": "transformer",
+      "params": 1398522,
+      "model_dim": 168,
+      "median_ms": 10.286,
+      "min_ms": 9.632,
+      "max_ms": 10.98,
+      "cuda_peak_alloc_bytes": null
+    }
+  ],
+  "notes": [
+    "Both models predict a fixed 8-character block in parallel given the full preceding context. No target leakage.",
+    "Transformer has encoder and decoder attention, uses PyTorch SDPA backend when supported. No KV cache.",
+    "A separate baseline with cached autoregressive token-by-token decoding is NOT measured.",
+    "Both train/validation streams sample from the same grammar but have different seeds. This is templated text, not real open-domain natural language.",
+    "Model parameters are approximately matched by varying Transformer width. Training steps matched, not FLOPs.",
+    "The original spectral implementation uses an FFT and IFFT per context layer. There is no persistent frequency-domain state.",
+    "CUDA peak memory is only reported when CUDA is available."
+  ]
+}

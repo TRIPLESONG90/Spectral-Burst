@@ -1,0 +1,31 @@
+seed 61 step 17 loss 2.1054 gains [0.593, 0.438, 0.494, 0.438, 0.384, 0.362, 0.393, 0.391]
+seed 61 step 34 loss 2.8806 gains [0.558, 0.371, 0.409, 0.363, 0.336, 0.308, 0.35, 0.329]
+seed 61 step 51 loss 2.3259 gains [0.503, 0.348, 0.372, 0.313, 0.294, 0.28, 0.304, 0.29]
+seed 61 step 68 loss 2.8049 gains [0.434, 0.325, 0.338, 0.298, 0.241, 0.272, 0.277, 0.267]
+eval 61 eval 64 {'baseline': 0.684896, 'fixed_soft': 0.705729, 'learned_8band': 0.705729}
+eval 61 eval 128 {'baseline': 0.40625, 'fixed_soft': 0.380208, 'learned_8band': 0.388021}
+eval 61 eval 256 {'baseline': 0.195312, 'fixed_soft': 0.231771, 'learned_8band': 0.21875}
+eval 61 unseen 64 {'baseline': 0.661458, 'fixed_soft': 0.682292, 'learned_8band': 0.695312}
+eval 61 unseen 128 {'baseline': 0.390625, 'fixed_soft': 0.367188, 'learned_8band': 0.395833}
+eval 61 unseen 256 {'baseline': 0.192708, 'fixed_soft': 0.226562, 'learned_8band': 0.21875}
+seed 62 step 17 loss 1.9644 gains [0.531, 0.393, 0.441, 0.581, 0.421, 0.563, 0.52, 0.534]
+seed 62 step 34 loss 2.9166 gains [0.506, 0.378, 0.384, 0.563, 0.374, 0.521, 0.488, 0.522]
+seed 62 step 51 loss 1.9166 gains [0.478, 0.381, 0.359, 0.56, 0.331, 0.468, 0.466, 0.526]
+seed 62 step 68 loss 3.078 gains [0.46, 0.333, 0.358, 0.529, 0.275, 0.425, 0.401, 0.51]
+eval 62 eval 64 {'baseline': 0.658854, 'fixed_soft': 0.65625, 'learned_8band': 0.674479}
+eval 62 eval 128 {'baseline': 0.364583, 'fixed_soft': 0.364583, 'learned_8band': 0.375}
+eval 62 eval 256 {'baseline': 0.213542, 'fixed_soft': 0.21875, 'learned_8band': 0.234375}
+eval 62 unseen 64 {'baseline': 0.671875, 'fixed_soft': 0.695312, 'learned_8band': 0.692708}
+eval 62 unseen 128 {'baseline': 0.401042, 'fixed_soft': 0.432292, 'learned_8band': 0.4375}
+eval 62 unseen 256 {'baseline': 0.200521, 'fixed_soft': 0.200521, 'learned_8band': 0.205729}
+seed 63 step 17 loss 2.7026 gains [0.493, 0.382, 0.45, 0.461, 0.514, 0.407, 0.405, 0.417]
+seed 63 step 34 loss 2.4462 gains [0.507, 0.317, 0.368, 0.454, 0.486, 0.384, 0.384, 0.411]
+seed 63 step 51 loss 2.4514 gains [0.461, 0.255, 0.293, 0.391, 0.417, 0.322, 0.379, 0.349]
+seed 63 step 68 loss 2.6746 gains [0.373, 0.214, 0.262, 0.394, 0.399, 0.274, 0.348, 0.288]
+eval 63 eval 64 {'baseline': 0.690104, 'fixed_soft': 0.710938, 'learned_8band': 0.716146}
+eval 63 eval 128 {'baseline': 0.393229, 'fixed_soft': 0.427083, 'learned_8band': 0.40625}
+eval 63 eval 256 {'baseline': 0.197917, 'fixed_soft': 0.190104, 'learned_8band': 0.200521}
+eval 63 unseen 64 {'baseline': 0.695312, 'fixed_soft': 0.700521, 'learned_8band': 0.734375}
+eval 63 unseen 128 {'baseline': 0.346354, 'fixed_soft': 0.398438, 'learned_8band': 0.388021}
+eval 63 unseen 256 {'baseline': 0.223958, 'fixed_soft': 0.221354, 'learned_8band': 0.205729}
+saved learned_cpu.json

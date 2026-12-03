@@ -1,0 +1,25 @@
+device cpu threads 4 torch 2.10.0+cpu
+calibration 0.0 {'raw': 0.35417, 'online_perceptron': 0.35417, 'online_soft': 0.35417}
+calibration 0.25 {'raw': 0.35417, 'online_perceptron': 0.35938, 'online_soft': 0.36719}
+calibration 0.5 {'raw': 0.35417, 'online_perceptron': 0.39323, 'online_soft': 0.41667}
+calibration 1.0 {'raw': 0.35417, 'online_perceptron': 0.31771, 'online_soft': 0.35417}
+calibration 2.0 {'raw': 0.35417, 'online_perceptron': 0.26562, 'online_soft': 0.28906}
+selected eta 0.5
+test 61 eval 64 raw=66.02% online_perceptron=68.36% online_soft=71.29% online_delta=6.84% offline_4pass=99.80%
+test 61 eval 128 raw=37.11% online_perceptron=36.91% online_soft=38.67% online_delta=3.71% offline_4pass=49.02%
+test 61 eval 256 raw=18.95% online_perceptron=18.36% online_soft=19.14% online_delta=1.56% offline_4pass=22.27%
+test 61 unseen 64 raw=68.55% online_perceptron=67.58% online_soft=70.70% online_delta=9.38% offline_4pass=99.80%
+test 61 unseen 128 raw=43.16% online_perceptron=41.80% online_soft=44.34% online_delta=5.66% offline_4pass=55.66%
+test 61 unseen 256 raw=19.53% online_perceptron=18.55% online_soft=18.75% online_delta=2.54% offline_4pass=21.68%
+test 62 eval 64 raw=71.88% online_perceptron=71.68% online_soft=74.41% online_delta=7.03% offline_4pass=100.00%
+test 62 eval 128 raw=38.87% online_perceptron=38.09% online_soft=38.28% online_delta=3.52% offline_4pass=51.37%
+test 62 eval 256 raw=16.99% online_perceptron=17.97% online_soft=17.38% online_delta=2.54% offline_4pass=19.73%
+test 62 unseen 64 raw=68.75% online_perceptron=69.73% online_soft=70.31% online_delta=7.42% offline_4pass=99.80%
+test 62 unseen 128 raw=36.52% online_perceptron=37.89% online_soft=38.48% online_delta=3.71% offline_4pass=52.73%
+test 62 unseen 256 raw=23.24% online_perceptron=17.58% online_soft=18.36% online_delta=3.71% offline_4pass=23.83%
+test 63 eval 64 raw=68.16% online_perceptron=67.19% online_soft=69.14% online_delta=6.84% offline_4pass=99.61%
+test 63 eval 128 raw=34.38% online_perceptron=39.65% online_soft=40.62% online_delta=5.66% offline_4pass=46.88%
+test 63 eval 256 raw=19.92% online_perceptron=20.70% online_soft=20.31% online_delta=2.73% offline_4pass=20.51%
+test 63 unseen 64 raw=66.80% online_perceptron=66.02% online_soft=69.14% online_delta=6.64% offline_4pass=100.00%
+test 63 unseen 128 raw=38.09% online_perceptron=37.11% online_soft=39.06% online_delta=3.52% offline_4pass=51.76%
+test 63 unseen 256 raw=17.77% online_perceptron=19.73% online_soft=20.31% online_delta=2.15% offline_4pass=21.09%

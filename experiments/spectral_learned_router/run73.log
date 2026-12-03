@@ -1,0 +1,61 @@
+uniform H=1 N= 64 random_balanced    :  66.99% | dynamic=2056B
+uniform H=1 N= 64 popularity_balanced:  66.99% | dynamic=2056B
+uniform H=1 N= 64 learned            :  66.99% | dynamic=2056B
+uniform H=1 N=128 random_balanced    :  39.01% | dynamic=2056B
+uniform H=1 N=128 popularity_balanced:  39.01% | dynamic=2056B
+uniform H=1 N=128 learned            :  39.01% | dynamic=2056B
+uniform H=1 N=256 random_balanced    :  20.75% | dynamic=2056B
+uniform H=1 N=256 popularity_balanced:  20.75% | dynamic=2056B
+uniform H=1 N=256 learned            :  20.75% | dynamic=2056B
+history []
+uniform H=4 N= 64 random_balanced    :  66.31% | dynamic=2080B
+uniform H=4 N= 64 popularity_balanced:  68.12% | dynamic=2080B
+uniform H=4 N= 64 learned            :  66.11% | dynamic=2080B
+uniform H=4 N=128 random_balanced    :  37.60% | dynamic=2080B
+uniform H=4 N=128 popularity_balanced:  37.30% | dynamic=2080B
+uniform H=4 N=128 learned            :  39.36% | dynamic=2080B
+uniform H=4 N=256 random_balanced    :  19.97% | dynamic=2080B
+uniform H=4 N=256 popularity_balanced:  20.41% | dynamic=2080B
+uniform H=4 N=256 learned            :  19.14% | dynamic=2080B
+history [{'step': 1, 'loss': 1.9721, 'head_key_counts': [83, 130, 135, 164]}, {'step': 151, 'loss': 2.2353, 'head_key_counts': [119, 105, 150, 138]}, {'step': 300, 'loss': 2.3868, 'head_key_counts': [111, 139, 98, 164]}]
+uniform H=8 N= 64 random_balanced    :  67.58% | dynamic=2112B
+uniform H=8 N= 64 popularity_balanced:  66.50% | dynamic=2112B
+uniform H=8 N= 64 learned            :  68.26% | dynamic=2112B
+uniform H=8 N=128 random_balanced    :  39.70% | dynamic=2112B
+uniform H=8 N=128 popularity_balanced:  37.40% | dynamic=2112B
+uniform H=8 N=128 learned            :  37.99% | dynamic=2112B
+uniform H=8 N=256 random_balanced    :  20.41% | dynamic=2112B
+uniform H=8 N=256 popularity_balanced:  20.41% | dynamic=2112B
+uniform H=8 N=256 learned            :  20.61% | dynamic=2112B
+history [{'step': 1, 'loss': 2.6274, 'head_key_counts': [51, 53, 76, 53, 83, 46, 56, 94]}, {'step': 151, 'loss': 2.6095, 'head_key_counts': [75, 61, 65, 48, 59, 51, 71, 82]}, {'step': 300, 'loss': 2.1253, 'head_key_counts': [72, 58, 66, 61, 57, 60, 69, 69]}]
+skew    H=1 N= 64 random_balanced    :  67.68% | dynamic=2056B
+skew    H=1 N= 64 popularity_balanced:  67.68% | dynamic=2056B
+skew    H=1 N= 64 learned            :  67.68% | dynamic=2056B
+skew    H=1 N=128 random_balanced    :  38.23% | dynamic=2056B
+skew    H=1 N=128 popularity_balanced:  38.23% | dynamic=2056B
+skew    H=1 N=128 learned            :  38.23% | dynamic=2056B
+skew    H=1 N=256 random_balanced    :  18.55% | dynamic=2056B
+skew    H=1 N=256 popularity_balanced:  18.55% | dynamic=2056B
+skew    H=1 N=256 learned            :  18.55% | dynamic=2056B
+history []
+skew    H=4 N= 64 random_balanced    :  69.48% | dynamic=2080B
+skew    H=4 N= 64 popularity_balanced:  66.80% | dynamic=2080B
+skew    H=4 N= 64 learned            :  68.07% | dynamic=2080B
+skew    H=4 N=128 random_balanced    :  39.26% | dynamic=2080B
+skew    H=4 N=128 popularity_balanced:  39.55% | dynamic=2080B
+skew    H=4 N=128 learned            :  37.70% | dynamic=2080B
+skew    H=4 N=256 random_balanced    :  19.34% | dynamic=2080B
+skew    H=4 N=256 popularity_balanced:  19.87% | dynamic=2080B
+skew    H=4 N=256 learned            :  20.07% | dynamic=2080B
+history [{'step': 1, 'loss': 2.2616, 'head_key_counts': [111, 136, 140, 125]}, {'step': 151, 'loss': 2.4272, 'head_key_counts': [103, 137, 131, 141]}, {'step': 300, 'loss': 2.1382, 'head_key_counts': [137, 112, 112, 151]}]
+skew    H=8 N= 64 random_balanced    :  66.99% | dynamic=2112B
+skew    H=8 N= 64 popularity_balanced:  68.41% | dynamic=2112B
+skew    H=8 N= 64 learned            :  69.53% | dynamic=2112B
+skew    H=8 N=128 random_balanced    :  37.16% | dynamic=2112B
+skew    H=8 N=128 popularity_balanced:  38.67% | dynamic=2112B
+skew    H=8 N=128 learned            :  36.57% | dynamic=2112B
+skew    H=8 N=256 random_balanced    :  21.04% | dynamic=2112B
+skew    H=8 N=256 popularity_balanced:  20.02% | dynamic=2112B
+skew    H=8 N=256 learned            :  20.21% | dynamic=2112B
+history [{'step': 1, 'loss': 2.306, 'head_key_counts': [42, 51, 81, 46, 58, 57, 97, 80]}, {'step': 151, 'loss': 2.1063, 'head_key_counts': [73, 56, 46, 46, 59, 80, 75, 77]}, {'step': 300, 'loss': 2.5274, 'head_key_counts': [79, 67, 69, 47, 57, 60, 77, 56]}]
+runtime 28.47

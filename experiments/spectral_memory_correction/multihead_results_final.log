@@ -1,0 +1,40 @@
+ 64 pairs /  1 heads / shard     / fixed: clean=68.1% noisy=30.2% oracle=55.0% state=2.0KiB
+ 64 pairs /  2 heads / shard     / fixed: clean=67.2% noisy=43.2% oracle=61.7% state=2.0KiB
+ 64 pairs /  2 heads / shard     / wide : clean=93.0% noisy=64.5% oracle=88.2% state=4.0KiB
+ 64 pairs /  2 heads / replicate / fixed: clean=66.9% noisy=42.6% oracle=60.6% state=2.0KiB
+ 64 pairs /  2 heads / replicate / wide : clean=93.4% noisy=73.4% oracle=90.0% state=4.0KiB
+ 64 pairs /  4 heads / shard     / fixed: clean=68.8% noisy=55.2% oracle=66.6% state=2.0KiB
+ 64 pairs /  4 heads / shard     / wide : clean=99.6% noisy=85.3% oracle=99.3% state=8.0KiB
+ 64 pairs /  4 heads / replicate / fixed: clean=68.3% noisy=53.3% oracle=64.0% state=2.0KiB
+ 64 pairs /  4 heads / replicate / wide : clean=99.9% noisy=98.9% oracle=99.8% state=8.0KiB
+ 64 pairs /  8 heads / shard     / fixed: clean=67.4% noisy=59.6% oracle=65.8% state=2.1KiB
+ 64 pairs /  8 heads / shard     / wide : clean=100.0% noisy=92.8% oracle=100.0% state=16.1KiB
+ 64 pairs /  8 heads / replicate / fixed: clean=68.8% noisy=60.2% oracle=66.2% state=2.1KiB
+ 64 pairs /  8 heads / replicate / wide : clean=100.0% noisy=100.0% oracle=100.0% state=16.1KiB
+128 pairs /  1 heads / shard     / fixed: clean=38.3% noisy=23.4% oracle=30.2% state=2.0KiB
+128 pairs /  2 heads / shard     / fixed: clean=36.9% noisy=27.0% oracle=31.9% state=2.0KiB
+128 pairs /  2 heads / shard     / wide : clean=69.9% noisy=50.8% oracle=62.8% state=4.0KiB
+128 pairs /  2 heads / replicate / fixed: clean=36.8% noisy=27.1% oracle=31.8% state=2.0KiB
+128 pairs /  2 heads / replicate / wide : clean=68.5% noisy=53.4% oracle=60.8% state=4.0KiB
+128 pairs /  4 heads / shard     / fixed: clean=37.8% noisy=31.3% oracle=35.2% state=2.0KiB
+128 pairs /  4 heads / shard     / wide : clean=92.6% noisy=78.3% oracle=90.2% state=8.0KiB
+128 pairs /  4 heads / replicate / fixed: clean=37.3% noisy=31.8% oracle=34.5% state=2.0KiB
+128 pairs /  4 heads / replicate / wide : clean=93.8% noisy=88.7% oracle=91.2% state=8.0KiB
+128 pairs /  8 heads / shard     / fixed: clean=37.9% noisy=34.2% oracle=36.5% state=2.1KiB
+128 pairs /  8 heads / shard     / wide : clean=99.6% noisy=92.2% oracle=99.4% state=16.1KiB
+128 pairs /  8 heads / replicate / fixed: clean=37.4% noisy=34.5% oracle=35.5% state=2.1KiB
+128 pairs /  8 heads / replicate / wide : clean=99.9% noisy=99.6% oracle=99.9% state=16.1KiB
+256 pairs /  1 heads / shard     / fixed: clean=18.9% noisy=13.9% oracle=15.2% state=2.0KiB
+256 pairs /  2 heads / shard     / fixed: clean=20.8% noisy=16.6% oracle=19.0% state=2.0KiB
+256 pairs /  2 heads / shard     / wide : clean=38.2% noisy=30.2% oracle=33.5% state=4.0KiB
+256 pairs /  2 heads / replicate / fixed: clean=20.0% noisy=17.9% oracle=16.8% state=2.0KiB
+256 pairs /  2 heads / replicate / wide : clean=36.4% noisy=30.6% oracle=31.7% state=4.0KiB
+256 pairs /  4 heads / shard     / fixed: clean=20.6% noisy=18.8% oracle=19.2% state=2.0KiB
+256 pairs /  4 heads / shard     / wide : clean=67.9% noisy=57.5% oracle=64.1% state=8.0KiB
+256 pairs /  4 heads / replicate / fixed: clean=22.7% noisy=21.1% oracle=20.1% state=2.0KiB
+256 pairs /  4 heads / replicate / wide : clean=67.7% noisy=62.3% oracle=63.4% state=8.0KiB
+256 pairs /  8 heads / shard     / fixed: clean=18.7% noisy=17.6% oracle=18.4% state=2.1KiB
+256 pairs /  8 heads / shard     / wide : clean=93.4% noisy=86.8% oracle=92.6% state=16.1KiB
+256 pairs /  8 heads / replicate / fixed: clean=19.1% noisy=18.5% oracle=18.3% state=2.1KiB
+256 pairs /  8 heads / replicate / wide : clean=92.8% noisy=91.6% oracle=91.8% state=16.1KiB
+saved multihead_results/final.json

@@ -1,0 +1,30 @@
+{
+  "device": "cpu",
+  "torch": "2.10.0+cpu",
+  "gpu_name": null,
+  "units": "milliseconds per readout forward (not full LLM or memory build)",
+  "random_initialized_models": true,
+  "batch_latencies": {
+    "1": {
+      "original_hrr": 0.00505,
+      "logit_single": 0.04824,
+      "logit_shared8": 0.11185,
+      "spectral_single": 0.04923,
+      "spectral_shared8": 0.11853
+    },
+    "32": {
+      "original_hrr": 0.01721,
+      "logit_single": 0.10394,
+      "logit_shared8": 0.19736,
+      "spectral_single": 0.11775,
+      "spectral_shared8": 0.22675
+    },
+    "128": {
+      "original_hrr": 0.04996,
+      "logit_single": 0.23897,
+      "logit_shared8": 0.38279,
+      "spectral_single": 0.25792,
+      "spectral_shared8": 0.41172
+    }
+  }
+}

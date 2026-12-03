@@ -1,0 +1,282 @@
+{
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "torch": "2.10.0+cpu",
+    "device": "cpu",
+    "cuda_available": false,
+    "threads": 4
+  },
+  "description": "Scale-up associative recall with the current frequency-band online Writer versus standard scaled dot-product attention over identical fixed random codes. Not an end-to-end Transformer/LLM comparison.",
+  "methodology": {
+    "value_candidates": 64,
+    "key_codebook_size": 8192,
+    "key_uniqueness_per_episode": true,
+    "all_test_episodes_unseen": true,
+    "attention_uses_full_kv": true,
+    "spectral_memory_is_shared": true,
+    "learned_writer_checkpoint": "earlier 70-step 8-band gain model for dim 512 only; for larger dims gains copied to proportional frequency bands"
+  },
+  "settings": {
+    "device": "auto",
+    "dims": [
+      512,
+      2048
+    ],
+    "lengths": [
+      64,
+      128,
+      256,
+      512,
+      1024
+    ],
+    "seeds": [
+      61,
+      62,
+      63
+    ],
+    "samples": 192,
+    "batch": 32,
+    "reps": 7,
+    "threads": 4,
+    "out": "results_cpu.json"
+  },
+  "results": [
+    {
+      "dim": 512,
+      "seed": 61,
+      "pairs": 64,
+      "dynamic_spectral_bytes": 2056,
+      "dynamic_attention_kv_bytes": 263168,
+      "learned_gain_parameter_bytes": 32,
+      "spectral_raw": 0.7083333333333334,
+      "spectral_online_fixed": 0.6822916666666666,
+      "spectral_online_learned": 0.6979166666666666,
+      "attention_sdpa": 1.0
+    },
+    {
+      "dim": 512,
+      "seed": 61,
+      "pairs": 128,
+      "dynamic_spectral_bytes": 2056,
+      "dynamic_attention_kv_bytes": 526336,
+      "learned_gain_parameter_bytes": 32,
+      "spectral_raw": 0.4166666666666667,
+      "spectral_online_fixed": 0.4114583333333333,
+      "spectral_online_learned": 0.421875,
+      "attention_sdpa": 1.0
+    },
+    {
+      "dim": 512,
+      "seed": 61,
+      "pairs": 256,
+      "dynamic_spectral_bytes": 2056,
+      "dynamic_attention_kv_bytes": 1052672,
+      "learned_gain_parameter_bytes": 32,
+      "spectral_raw": 0.18229166666666666,
+      "spectral_online_fixed": 0.19791666666666666,
+      "spectral_online_learned": 0.1875,
+      "attention_sdpa": 1.0
+    },
+    {
+      "dim": 512,
+      "seed": 61,
+      "pairs": 512,
+      "dynamic_spectral_bytes": 2056,
+      "dynamic_attention_kv_bytes": 2105344,
+      "learned_gain_parameter_bytes": 32,
+      "spectral_raw": 0.11458333333333333,
+      "spectral_online_fixed": 0.11458333333333333,
+      "spectral_online_learned": 0.125,
+      "attention_sdpa": 1.0
+    },
+    {
+      "dim": 512,
+      "seed": 61,
+      "pairs": 1024,
+      "dynamic_spectral_bytes": 2056,
+      "dynamic_attention_kv_bytes": 4210688,
+      "learned_gain_parameter_bytes": 32,
+      "spectral_raw": 0.07291666666666667,
+      "spectral_online_fixed": 0.057291666666666664,
+      "spectral_online_learned": 0.0625,
+      "attention_sdpa": 1.0
+    },
+    {
+      "dim": 512,
+      "seed": 62,
+      "pairs": 64,
+      "dynamic_spectral_bytes": 2056,
+      "dynamic_attention_kv_bytes": 263168,
+      "learned_gain_parameter_bytes": 32,
+      "spectral_raw": 0.7395833333333334,
+      "spectral_online_fixed": 0.734375,
+      "spectral_online_learned": 0.734375,
+      "attention_sdpa": 1.0
+    },
+    {
+      "dim": 512,
+      "seed": 62,
+      "pairs": 128,
+      "dynamic_spectral_bytes": 2056,
+      "dynamic_attention_kv_bytes": 526336,
+      "learned_gain_parameter_bytes": 32,
+      "spectral_raw": 0.3541666666666667,
+      "spectral_online_fixed": 0.421875,
+      "spectral_online_learned": 0.4322916666666667,
+      "attention_sdpa": 1.0
+    },
+    {
+      "dim": 512,
+      "seed": 62,
+      "pairs": 256,
+      "dynamic_spectral_bytes": 2056,
+      "dynamic_attention_kv_bytes": 1052672,
+      "learned_gain_parameter_bytes": 32,
+      "spectral_raw": 0.171875,
+      "spectral_online_fixed": 0.15625,
+      "spectral_online_learned": 0.140625,
+      "attention_sdpa": 1.0
+    },
+    {
+      "dim": 512,
+      "seed": 62,
+      "pairs": 512,
+      "dynamic_spectral_bytes": 2056,
+      "dynamic_attention_kv_bytes": 2105344,
+      "learned_gain_parameter_bytes": 32,
+      "spectral_raw": 0.11458333333333333,
+      "spectral_online_fixed": 0.08854166666666667,
+      "spectral_online_learned": 0.10416666666666667,
+      "attention_sdpa": 1.0
+    },
+    {
+      "dim": 512,
+      "seed": 62,
+      "pairs": 1024,
+      "dynamic_spectral_bytes": 2056,
+      "dynamic_attention_kv_bytes": 4210688,
+      "learned_gain_parameter_bytes": 32,
+      "spectral_raw": 0.036458333333333336,
+      "spectral_online_fixed": 0.036458333333333336,
+      "spectral_online_learned": 0.036458333333333336,
+      "attention_sdpa": 1.0
+    },
+    {
+      "dim": 512,
+      "seed": 63,
+      "pairs": 64,
+      "dynamic_spectral_bytes": 2056,
+      "dynamic_attention_kv_bytes": 263168,
+      "learned_gain_parameter_bytes": 32,
+      "spectral_raw": 0.5989583333333334,
+      "spectral_online_fixed": 0.6354166666666666,
+      "spectral_online_learned": 0.6197916666666666,
+      "attention_sdpa": 1.0
+    },
+    {
+      "dim": 512,
+      "seed": 63,
+      "pairs": 128,
+      "dynamic_spectral_bytes": 2056,
+      "dynamic_attention_kv_bytes": 526336,
+      "learned_gain_parameter_bytes": 32,
+      "spectral_raw": 0.3645833333333333,
+      "spectral_online_fixed": 0.4010416666666667,
+      "spectral_online_learned": 0.3645833333333333,
+      "attention_sdpa": 1.0
+    },
+    {
+      "dim": 512,
+      "seed": 63,
+      "pairs": 256,
+      "dynamic_spectral_bytes": 2056,
+      "dynamic_attention_kv_bytes": 1052672,
+      "learned_gain_parameter_bytes": 32,
+      "spectral_raw": 0.19270833333333334,
+      "spectral_online_fixed": 0.19791666666666666,
+      "spectral_online_learned": 0.1875,
+      "attention_sdpa": 1.0
+    },
+    {
+      "dim": 512,
+      "seed": 63,
+      "pairs": 512,
+      "dynamic_spectral_bytes": 2056,
+      "dynamic_attention_kv_bytes": 2105344,
+      "learned_gain_parameter_bytes": 32,
+      "spectral_raw": 0.13541666666666666,
+      "spectral_online_fixed": 0.14583333333333334,
+      "spectral_online_learned": 0.140625,
+      "attention_sdpa": 1.0
+    },
+    {
+      "dim": 512,
+      "seed": 63,
+      "pairs": 1024,
+      "dynamic_spectral_bytes": 2056,
+      "dynamic_attention_kv_bytes": 4210688,
+      "learned_gain_parameter_bytes": 32,
+      "spectral_raw": 0.0625,
+      "spectral_online_fixed": 0.07291666666666667,
+      "spectral_online_learned": 0.07291666666666667,
+      "attention_sdpa": 1.0
+    }
+  ],
+  "latencies": [
+    {
+      "dim": 512,
+      "pairs": 64,
+      "seed": 61,
+      "spectral_raw": 0.0431,
+      "spectral_online_fixed": 2.9526,
+      "spectral_online_learned": 3.058,
+      "attention_sdpa": 0.0466,
+      "spectral_query_only": 0.017,
+      "attention_query_only": 0.0114
+    },
+    {
+      "dim": 512,
+      "pairs": 128,
+      "seed": 61,
+      "spectral_raw": 0.0651,
+      "spectral_online_fixed": 5.9629,
+      "spectral_online_learned": 5.9525,
+      "attention_sdpa": 0.062,
+      "spectral_query_only": 0.0147,
+      "attention_query_only": 0.017
+    },
+    {
+      "dim": 512,
+      "pairs": 256,
+      "seed": 61,
+      "spectral_raw": 0.0902,
+      "spectral_online_fixed": 11.4306,
+      "spectral_online_learned": 11.4657,
+      "attention_sdpa": 0.0835,
+      "spectral_query_only": 0.0146,
+      "attention_query_only": 0.0302
+    },
+    {
+      "dim": 512,
+      "pairs": 512,
+      "seed": 61,
+      "spectral_raw": 0.1021,
+      "spectral_online_fixed": 22.9148,
+      "spectral_online_learned": 22.8325,
+      "attention_sdpa": 0.135,
+      "spectral_query_only": 0.0144,
+      "attention_query_only": 0.0547
+    },
+    {
+      "dim": 512,
+      "pairs": 1024,
+      "seed": 61,
+      "spectral_raw": 0.1966,
+      "spectral_online_fixed": 44.9058,
+      "spectral_online_learned": 45.8881,
+      "attention_sdpa": 0.2862,
+      "spectral_query_only": 0.0207,
+      "attention_query_only": 0.1802
+    }
+  ]
+}

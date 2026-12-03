@@ -1,0 +1,631 @@
+{
+  "description": "true one-pass spectral-state writing vs raw HRR and offline 4-pass feedback; independent episodes; not LLM",
+  "hardware": {
+    "torch": "2.10.0+cpu",
+    "device": "cpu",
+    "cuda_available": false,
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "memory": {
+    "state_bytes": 2056,
+    "state_complex64_coefficients": 257,
+    "codebook_bytes": 1710592,
+    "online_previous_pair_storage_bytes": 0,
+    "offline_requires_revisiting_input": true
+  },
+  "config": {
+    "device": "cpu",
+    "seeds": [
+      61,
+      62,
+      63
+    ],
+    "lengths": [
+      64,
+      128,
+      256
+    ],
+    "gains": [
+      0.0,
+      0.25,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "samples": 512,
+    "calib_samples": 128,
+    "batch": 32,
+    "bench_runs": 18,
+    "threads": 4,
+    "out": "results_cpu.json"
+  },
+  "calibration": {
+    "0.0": {
+      "raw": 0.35417,
+      "online_perceptron": 0.35417,
+      "online_soft": 0.35417
+    },
+    "0.25": {
+      "raw": 0.35417,
+      "online_perceptron": 0.35938,
+      "online_soft": 0.36719
+    },
+    "0.5": {
+      "raw": 0.35417,
+      "online_perceptron": 0.39323,
+      "online_soft": 0.41667
+    },
+    "1.0": {
+      "raw": 0.35417,
+      "online_perceptron": 0.31771,
+      "online_soft": 0.35417
+    },
+    "2.0": {
+      "raw": 0.35417,
+      "online_perceptron": 0.26562,
+      "online_soft": 0.28906
+    }
+  },
+  "eta_selected": 0.5,
+  "summary": {
+    "eval_64": {
+      "raw": {
+        "accuracy": 0.686849,
+        "nll": 2.149157
+      },
+      "online_perceptron": {
+        "accuracy": 0.690755,
+        "nll": 2.174076
+      },
+      "online_soft": {
+        "accuracy": 0.716146,
+        "nll": 2.163418
+      },
+      "online_delta": {
+        "accuracy": 0.06901,
+        "nll": 4.12727
+      },
+      "offline_4pass": {
+        "accuracy": 0.998047,
+        "nll": 1.963357
+      }
+    },
+    "eval_128": {
+      "raw": {
+        "accuracy": 0.367839,
+        "nll": 2.849263
+      },
+      "online_perceptron": {
+        "accuracy": 0.382161,
+        "nll": 2.922253
+      },
+      "online_soft": {
+        "accuracy": 0.391927,
+        "nll": 2.908352
+      },
+      "online_delta": {
+        "accuracy": 0.042969,
+        "nll": 4.14715
+      },
+      "offline_4pass": {
+        "accuracy": 0.490885,
+        "nll": 2.859446
+      }
+    },
+    "eval_256": {
+      "raw": {
+        "accuracy": 0.186198,
+        "nll": 3.32452
+      },
+      "online_perceptron": {
+        "accuracy": 0.190104,
+        "nll": 3.44872
+      },
+      "online_soft": {
+        "accuracy": 0.189453,
+        "nll": 3.442785
+      },
+      "online_delta": {
+        "accuracy": 0.022786,
+        "nll": 4.156065
+      },
+      "offline_4pass": {
+        "accuracy": 0.208333,
+        "nll": 3.408452
+      }
+    },
+    "unseen_64": {
+      "raw": {
+        "accuracy": 0.680339,
+        "nll": 2.185483
+      },
+      "online_perceptron": {
+        "accuracy": 0.677734,
+        "nll": 2.204586
+      },
+      "online_soft": {
+        "accuracy": 0.700521,
+        "nll": 2.193442
+      },
+      "online_delta": {
+        "accuracy": 0.078125,
+        "nll": 4.118054
+      },
+      "offline_4pass": {
+        "accuracy": 0.998698,
+        "nll": 1.976758
+      }
+    },
+    "unseen_128": {
+      "raw": {
+        "accuracy": 0.392578,
+        "nll": 2.808206
+      },
+      "online_perceptron": {
+        "accuracy": 0.389323,
+        "nll": 2.882601
+      },
+      "online_soft": {
+        "accuracy": 0.40625,
+        "nll": 2.874077
+      },
+      "online_delta": {
+        "accuracy": 0.042969,
+        "nll": 4.146748
+      },
+      "offline_4pass": {
+        "accuracy": 0.533854,
+        "nll": 2.838611
+      }
+    },
+    "unseen_256": {
+      "raw": {
+        "accuracy": 0.201823,
+        "nll": 3.332915
+      },
+      "online_perceptron": {
+        "accuracy": 0.186198,
+        "nll": 3.442919
+      },
+      "online_soft": {
+        "accuracy": 0.191406,
+        "nll": 3.43567
+      },
+      "online_delta": {
+        "accuracy": 0.027995,
+        "nll": 4.15653
+      },
+      "offline_4pass": {
+        "accuracy": 0.222005,
+        "nll": 3.415608
+      }
+    }
+  },
+  "runs": {
+    "61": {
+      "eval_64": {
+        "raw": {
+          "accuracy": 0.66015625,
+          "nll": 2.189572758972645
+        },
+        "online_perceptron": {
+          "accuracy": 0.68359375,
+          "nll": 2.204072594642639
+        },
+        "online_soft": {
+          "accuracy": 0.712890625,
+          "nll": 2.191421590745449
+        },
+        "online_delta": {
+          "accuracy": 0.068359375,
+          "nll": 4.125035136938095
+        },
+        "offline_4pass": {
+          "accuracy": 0.998046875,
+          "nll": 1.975544050335884
+        }
+      },
+      "eval_128": {
+        "raw": {
+          "accuracy": 0.37109375,
+          "nll": 2.8273652493953705
+        },
+        "online_perceptron": {
+          "accuracy": 0.369140625,
+          "nll": 2.9083548188209534
+        },
+        "online_soft": {
+          "accuracy": 0.38671875,
+          "nll": 2.8905324786901474
+        },
+        "online_delta": {
+          "accuracy": 0.037109375,
+          "nll": 4.144809395074844
+        },
+        "offline_4pass": {
+          "accuracy": 0.490234375,
+          "nll": 2.8421339094638824
+        }
+      },
+      "eval_256": {
+        "raw": {
+          "accuracy": 0.189453125,
+          "nll": 3.344927415251732
+        },
+        "online_perceptron": {
+          "accuracy": 0.18359375,
+          "nll": 3.4651554822921753
+        },
+        "online_soft": {
+          "accuracy": 0.19140625,
+          "nll": 3.4667149633169174
+        },
+        "online_delta": {
+          "accuracy": 0.015625,
+          "nll": 4.1558836698532104
+        },
+        "offline_4pass": {
+          "accuracy": 0.22265625,
+          "nll": 3.429343268275261
+        }
+      },
+      "unseen_64": {
+        "raw": {
+          "accuracy": 0.685546875,
+          "nll": 2.213672712445259
+        },
+        "online_perceptron": {
+          "accuracy": 0.67578125,
+          "nll": 2.239831492304802
+        },
+        "online_soft": {
+          "accuracy": 0.70703125,
+          "nll": 2.2296508997678757
+        },
+        "online_delta": {
+          "accuracy": 0.09375,
+          "nll": 4.112532407045364
+        },
+        "offline_4pass": {
+          "accuracy": 0.998046875,
+          "nll": 1.9997380897402763
+        }
+      },
+      "unseen_128": {
+        "raw": {
+          "accuracy": 0.431640625,
+          "nll": 2.7484415024518967
+        },
+        "online_perceptron": {
+          "accuracy": 0.41796875,
+          "nll": 2.846129670739174
+        },
+        "online_soft": {
+          "accuracy": 0.443359375,
+          "nll": 2.8332175612449646
+        },
+        "online_delta": {
+          "accuracy": 0.056640625,
+          "nll": 4.147848397493362
+        },
+        "offline_4pass": {
+          "accuracy": 0.556640625,
+          "nll": 2.810334801673889
+        }
+      },
+      "unseen_256": {
+        "raw": {
+          "accuracy": 0.1953125,
+          "nll": 3.3389737606048584
+        },
+        "online_perceptron": {
+          "accuracy": 0.185546875,
+          "nll": 3.46736416220665
+        },
+        "online_soft": {
+          "accuracy": 0.1875,
+          "nll": 3.4516151696443558
+        },
+        "online_delta": {
+          "accuracy": 0.025390625,
+          "nll": 4.157581657171249
+        },
+        "offline_4pass": {
+          "accuracy": 0.216796875,
+          "nll": 3.4252208918333054
+        }
+      }
+    },
+    "62": {
+      "eval_64": {
+        "raw": {
+          "accuracy": 0.71875,
+          "nll": 2.0938732400536537
+        },
+        "online_perceptron": {
+          "accuracy": 0.716796875,
+          "nll": 2.111078828573227
+        },
+        "online_soft": {
+          "accuracy": 0.744140625,
+          "nll": 2.107666961848736
+        },
+        "online_delta": {
+          "accuracy": 0.0703125,
+          "nll": 4.12996968626976
+        },
+        "offline_4pass": {
+          "accuracy": 1.0,
+          "nll": 1.946226328611374
+        }
+      },
+      "eval_128": {
+        "raw": {
+          "accuracy": 0.388671875,
+          "nll": 2.837939292192459
+        },
+        "online_perceptron": {
+          "accuracy": 0.380859375,
+          "nll": 2.942519187927246
+        },
+        "online_soft": {
+          "accuracy": 0.3828125,
+          "nll": 2.9324528127908707
+        },
+        "online_delta": {
+          "accuracy": 0.03515625,
+          "nll": 4.153176456689835
+        },
+        "offline_4pass": {
+          "accuracy": 0.513671875,
+          "nll": 2.859417974948883
+        }
+      },
+      "eval_256": {
+        "raw": {
+          "accuracy": 0.169921875,
+          "nll": 3.317541614174843
+        },
+        "online_perceptron": {
+          "accuracy": 0.1796875,
+          "nll": 3.4538654685020447
+        },
+        "online_soft": {
+          "accuracy": 0.173828125,
+          "nll": 3.4429082572460175
+        },
+        "online_delta": {
+          "accuracy": 0.025390625,
+          "nll": 4.155014634132385
+        },
+        "offline_4pass": {
+          "accuracy": 0.197265625,
+          "nll": 3.403354451060295
+        }
+      },
+      "unseen_64": {
+        "raw": {
+          "accuracy": 0.6875,
+          "nll": 2.178874060511589
+        },
+        "online_perceptron": {
+          "accuracy": 0.697265625,
+          "nll": 2.1858966127038
+        },
+        "online_soft": {
+          "accuracy": 0.703125,
+          "nll": 2.1827040538191795
+        },
+        "online_delta": {
+          "accuracy": 0.07421875,
+          "nll": 4.118454456329346
+        },
+        "offline_4pass": {
+          "accuracy": 0.998046875,
+          "nll": 1.9789587631821632
+        }
+      },
+      "unseen_128": {
+        "raw": {
+          "accuracy": 0.365234375,
+          "nll": 2.8342068642377853
+        },
+        "online_perceptron": {
+          "accuracy": 0.37890625,
+          "nll": 2.8682638108730316
+        },
+        "online_soft": {
+          "accuracy": 0.384765625,
+          "nll": 2.8592837005853653
+        },
+        "online_delta": {
+          "accuracy": 0.037109375,
+          "nll": 4.143982291221619
+        },
+        "offline_4pass": {
+          "accuracy": 0.52734375,
+          "nll": 2.8383160084486008
+        }
+      },
+      "unseen_256": {
+        "raw": {
+          "accuracy": 0.232421875,
+          "nll": 3.332120403647423
+        },
+        "online_perceptron": {
+          "accuracy": 0.17578125,
+          "nll": 3.4440696388483047
+        },
+        "online_soft": {
+          "accuracy": 0.18359375,
+          "nll": 3.4419861286878586
+        },
+        "online_delta": {
+          "accuracy": 0.037109375,
+          "nll": 4.154607713222504
+        },
+        "offline_4pass": {
+          "accuracy": 0.23828125,
+          "nll": 3.4199012517929077
+        }
+      }
+    },
+    "63": {
+      "eval_64": {
+        "raw": {
+          "accuracy": 0.681640625,
+          "nll": 2.1640252470970154
+        },
+        "online_perceptron": {
+          "accuracy": 0.671875,
+          "nll": 2.20707718282938
+        },
+        "online_soft": {
+          "accuracy": 0.69140625,
+          "nll": 2.191164694726467
+        },
+        "online_delta": {
+          "accuracy": 0.068359375,
+          "nll": 4.1268050372600555
+        },
+        "offline_4pass": {
+          "accuracy": 0.99609375,
+          "nll": 1.9682991653680801
+        }
+      },
+      "eval_128": {
+        "raw": {
+          "accuracy": 0.34375,
+          "nll": 2.8824840039014816
+        },
+        "online_perceptron": {
+          "accuracy": 0.396484375,
+          "nll": 2.9158835709095
+        },
+        "online_soft": {
+          "accuracy": 0.40625,
+          "nll": 2.9020720720291138
+        },
+        "online_delta": {
+          "accuracy": 0.056640625,
+          "nll": 4.143463104963303
+        },
+        "offline_4pass": {
+          "accuracy": 0.46875,
+          "nll": 2.8767872154712677
+        }
+      },
+      "eval_256": {
+        "raw": {
+          "accuracy": 0.19921875,
+          "nll": 3.311092257499695
+        },
+        "online_perceptron": {
+          "accuracy": 0.20703125,
+          "nll": 3.4271388053894043
+        },
+        "online_soft": {
+          "accuracy": 0.203125,
+          "nll": 3.418733149766922
+        },
+        "online_delta": {
+          "accuracy": 0.02734375,
+          "nll": 4.15729621052742
+        },
+        "offline_4pass": {
+          "accuracy": 0.205078125,
+          "nll": 3.392658516764641
+        }
+      },
+      "unseen_64": {
+        "raw": {
+          "accuracy": 0.66796875,
+          "nll": 2.163903348147869
+        },
+        "online_perceptron": {
+          "accuracy": 0.66015625,
+          "nll": 2.188029319047928
+        },
+        "online_soft": {
+          "accuracy": 0.69140625,
+          "nll": 2.1679716408252716
+        },
+        "online_delta": {
+          "accuracy": 0.06640625,
+          "nll": 4.123175323009491
+        },
+        "offline_4pass": {
+          "accuracy": 1.0,
+          "nll": 1.951578013598919
+        }
+      },
+      "unseen_128": {
+        "raw": {
+          "accuracy": 0.380859375,
+          "nll": 2.841971069574356
+        },
+        "online_perceptron": {
+          "accuracy": 0.37109375,
+          "nll": 2.9334081560373306
+        },
+        "online_soft": {
+          "accuracy": 0.390625,
+          "nll": 2.929728716611862
+        },
+        "online_delta": {
+          "accuracy": 0.03515625,
+          "nll": 4.148412734270096
+        },
+        "offline_4pass": {
+          "accuracy": 0.517578125,
+          "nll": 2.8671835511922836
+        }
+      },
+      "unseen_256": {
+        "raw": {
+          "accuracy": 0.177734375,
+          "nll": 3.327650859951973
+        },
+        "online_perceptron": {
+          "accuracy": 0.197265625,
+          "nll": 3.417322039604187
+        },
+        "online_soft": {
+          "accuracy": 0.203125,
+          "nll": 3.4134073555469513
+        },
+        "online_delta": {
+          "accuracy": 0.021484375,
+          "nll": 4.157400369644165
+        },
+        "offline_4pass": {
+          "accuracy": 0.2109375,
+          "nll": 3.401703178882599
+        }
+      }
+    }
+  },
+  "timing_ms_batch1_write_plus_query": {
+    "64": {
+      "raw": 0.6615,
+      "online_perceptron": 4.5536,
+      "online_soft": 3.2437,
+      "online_delta": 0.9864,
+      "offline_4pass": 1.0184
+    },
+    "128": {
+      "raw": 1.2859,
+      "online_perceptron": 9.0842,
+      "online_soft": 6.4327,
+      "online_delta": 1.9703,
+      "offline_4pass": 1.4276
+    },
+    "256": {
+      "raw": 2.5259,
+      "online_perceptron": 18.2276,
+      "online_soft": 12.6695,
+      "online_delta": 3.826,
+      "offline_4pass": 3.2516
+    }
+  }
+}

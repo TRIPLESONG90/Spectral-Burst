@@ -1,0 +1,128 @@
+{
+  "config": {
+    "steps": 160,
+    "train_pairs": 128,
+    "eval": 768,
+    "batch": 32,
+    "seed": 73,
+    "threads": 4,
+    "output": "/mnt/data/shared_spectral_processing_lab/results_73.json"
+  },
+  "torch_version": "2.10.0+cpu",
+  "cuda": false,
+  "notes": [
+    "Synthetic episodic key-value retrieval, NOT a language model or Transformer comparison.",
+    "Same 512 real-dimensional spectral memory budget across all three architectures (rFFT endpoint overhead differs by 56 bytes).",
+    "Shared8 and single receive identical recovered spectrum and value score; shared8 uses query-dependent head processing.",
+    "Additional learned parameters are counted. Static key/value codebooks and routing not included in state bytes.",
+    "A split-memory model uses a known deterministic key-to-head assignment. New value assignments each episode.",
+    "No generalization to unseen key identities: static key identities, new key/value pairings.",
+    "Pre- and post-training evaluations reuse the same held-out episode stream for paired comparison.",
+    "Single seed demonstration; rerun with multiple seeds for uncertainty."
+  ],
+  "params": {
+    "single": 74177,
+    "split": 75969,
+    "shared8": 78745
+  },
+  "state_bytes": {
+    "single": 2056,
+    "split8": 2112,
+    "shared8": 2056
+  },
+  "train_seconds": 1.78,
+  "before": {
+    "64": {
+      "accuracy": {
+        "single": 0.6419270833333334,
+        "split": 0.6549479166666666,
+        "shared8": 0.6731770833333334,
+        "raw_shared": 0.6901041666666666,
+        "raw_split": 0.6510416666666666
+      },
+      "nll": {
+        "single": 3.04645507534345,
+        "split": 3.082095354795456,
+        "shared8": 3.0391960740089417
+      },
+      "elapsed_sec": 0.2
+    },
+    "128": {
+      "accuracy": {
+        "single": 0.3268229166666667,
+        "split": 0.3828125,
+        "shared8": 0.3580729166666667,
+        "raw_shared": 0.3684895833333333,
+        "raw_split": 0.38671875
+      },
+      "nll": {
+        "single": 3.421217987934748,
+        "split": 3.3761050601800284,
+        "shared8": 3.418739120165507
+      },
+      "elapsed_sec": 0.25
+    },
+    "256": {
+      "accuracy": {
+        "single": 0.16536458333333334,
+        "split": 0.1796875,
+        "shared8": 0.19010416666666666,
+        "raw_shared": 0.18880208333333334,
+        "raw_split": 0.18880208333333334
+      },
+      "nll": {
+        "single": 3.640795946121216,
+        "split": 3.6653815706570945,
+        "shared8": 3.627204636732737
+      },
+      "elapsed_sec": 0.31
+    }
+  },
+  "after": {
+    "64": {
+      "accuracy": {
+        "single": 0.5546875,
+        "split": 0.6380208333333334,
+        "shared8": 0.6575520833333334,
+        "raw_shared": 0.6901041666666666,
+        "raw_split": 0.6510416666666666
+      },
+      "nll": {
+        "single": 2.805337498585383,
+        "split": 3.0108845233917236,
+        "shared8": 2.945621073246002
+      },
+      "elapsed_sec": 0.06
+    },
+    "128": {
+      "accuracy": {
+        "single": 0.26953125,
+        "split": 0.3841145833333333,
+        "shared8": 0.3294270833333333,
+        "raw_shared": 0.3684895833333333,
+        "raw_split": 0.38671875
+      },
+      "nll": {
+        "single": 3.2821791569391885,
+        "split": 3.3284883896509805,
+        "shared8": 3.3552163739999137
+      },
+      "elapsed_sec": 0.09
+    },
+    "256": {
+      "accuracy": {
+        "single": 0.14583333333333334,
+        "split": 0.18489583333333334,
+        "shared8": 0.19661458333333334,
+        "raw_shared": 0.18880208333333334,
+        "raw_split": 0.18880208333333334
+      },
+      "nll": {
+        "single": 3.5499773422876992,
+        "split": 3.6392407715320587,
+        "shared8": 3.5880531469980874
+      },
+      "elapsed_sec": 0.24
+    }
+  }
+}

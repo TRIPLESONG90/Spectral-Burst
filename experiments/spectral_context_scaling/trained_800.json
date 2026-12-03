@@ -1,0 +1,194 @@
+{
+  "environment": {
+    "torch": "2.10.0+cpu",
+    "device": "cpu",
+    "threads": 4,
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "dataset": "Synthetic disjoint seeded Korean sentence streams; same templates, NOT open-domain natural language",
+  "notes": [
+    "Full context is visible, but target next block hidden for both models",
+    "TransformerBlock has no causal encoder mask; this is valid for conditional future block prediction, not causal LM training",
+    "Latency includes trained-model full-context forward only",
+    "Small model; test of architecture not competitive LLM"
+  ],
+  "results": [
+    {
+      "context": 128,
+      "model": "spectral",
+      "parameters": 28101,
+      "steps": 800,
+      "batch": 8,
+      "train_seconds": 5.5,
+      "last_train_loss": 1.4324,
+      "val_ppl": 4.3886,
+      "val_token_acc": 0.5137,
+      "val_block_acc": 0.0,
+      "inference_median_ms": 0.583,
+      "predictions": [
+        {
+          "target": [
+            27,
+            55,
+            50,
+            1,
+            46,
+            9,
+            39,
+            45
+          ],
+          "pred": [
+            27,
+            55,
+            1,
+            1,
+            44,
+            44,
+            45,
+            45
+          ]
+        },
+        {
+          "target": [
+            59,
+            10,
+            1,
+            4,
+            36,
+            65,
+            15,
+            2
+          ],
+          "pred": [
+            59,
+            54,
+            1,
+            58,
+            42,
+            65,
+            15,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "context": 128,
+      "model": "transformer",
+      "parameters": 38821,
+      "steps": 800,
+      "batch": 8,
+      "train_seconds": 10.46,
+      "last_train_loss": 1.9418,
+      "val_ppl": 7.1589,
+      "val_token_acc": 0.376,
+      "val_block_acc": 0.0,
+      "inference_median_ms": 0.626,
+      "predictions": [
+        {
+          "target": [
+            27,
+            55,
+            50,
+            1,
+            46,
+            9,
+            39,
+            45
+          ],
+          "pred": [
+            55,
+            50,
+            50,
+            50,
+            1,
+            44,
+            44,
+            45
+          ]
+        },
+        {
+          "target": [
+            59,
+            10,
+            1,
+            4,
+            36,
+            65,
+            15,
+            2
+          ],
+          "pred": [
+            1,
+            1,
+            1,
+            1,
+            65,
+            65,
+            65,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "context": 512,
+      "model": "spectral",
+      "parameters": 64965,
+      "steps": 800,
+      "batch": 8,
+      "train_seconds": 7.36,
+      "last_train_loss": 1.4875,
+      "val_ppl": 4.5334,
+      "val_token_acc": 0.5205,
+      "val_block_acc": 0.0,
+      "inference_median_ms": 0.652,
+      "predictions": [
+        {
+          "target": [
+            51,
+            1,
+            59,
+            10,
+            1,
+            68,
+            53,
+            65
+          ],
+          "pred": [
+            51,
+            1,
+            3,
+            54,
+            1,
+            11,
+            20,
+            65
+          ]
+        },
+        {
+          "target": [
+            2,
+            0,
+            11,
+            41,
+            55,
+            50,
+            1,
+            46
+          ],
+          "pred": [
+            2,
+            0,
+            11,
+            41,
+            55,
+            50,
+            1,
+            44
+          ]
+        }
+      ]
+    }
+  ]
+}

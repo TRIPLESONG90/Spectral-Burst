@@ -1,0 +1,142 @@
+{
+  "environment": {
+    "torch": "2.10.0+cpu",
+    "device": "cpu",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "params": {
+    "device": "auto",
+    "steps": 500,
+    "batch": 96,
+    "eval_episodes": 2048,
+    "dim": 512,
+    "threads": 4,
+    "output": "results_main"
+  },
+  "train": {
+    "train_seconds": 15.196420235000005,
+    "initial_loss": 4.3906834602355955,
+    "final_loss": 3.6491227984428405
+  },
+  "model_parameters": 262,
+  "memory": {
+    "complex_spectral_bins": 257,
+    "bytes_complex64_state": 2056,
+    "key_vocab": 512,
+    "value_vocab": 64,
+    "note": "Raw keys/values are not stored inside spectral state; codebooks are shared static model buffers. Attention oracle assumes retained exact IDs and is not an equal-memory trained Transformer."
+  },
+  "results": [
+    {
+      "pairs": 64,
+      "stress": false,
+      "episodes": 2048,
+      "chance": 0.015625,
+      "raw_accuracy": 0.6923828125,
+      "corrected_accuracy": 0.685546875,
+      "cleanup1_accuracy": 0.68603515625,
+      "cleanup2_accuracy": 0.685546875,
+      "notch_oracle_accuracy": 0.6923828125,
+      "full_pairwise_attention_oracle_accuracy": 1.0,
+      "raw_time_ms_per_batch": 2.891953000016656,
+      "corrected_time_ms_per_batch": 6.0980464998010575
+    },
+    {
+      "pairs": 128,
+      "stress": false,
+      "episodes": 2048,
+      "chance": 0.015625,
+      "raw_accuracy": 0.37841796875,
+      "corrected_accuracy": 0.37158203125,
+      "cleanup1_accuracy": 0.37158203125,
+      "cleanup2_accuracy": 0.37158203125,
+      "notch_oracle_accuracy": 0.37841796875,
+      "full_pairwise_attention_oracle_accuracy": 1.0,
+      "raw_time_ms_per_batch": 1.3300450000315323,
+      "corrected_time_ms_per_batch": 7.139855000104944
+    },
+    {
+      "pairs": 256,
+      "stress": false,
+      "episodes": 2048,
+      "chance": 0.015625,
+      "raw_accuracy": 0.20556640625,
+      "corrected_accuracy": 0.19677734375,
+      "cleanup1_accuracy": 0.197265625,
+      "cleanup2_accuracy": 0.19775390625,
+      "notch_oracle_accuracy": 0.20556640625,
+      "full_pairwise_attention_oracle_accuracy": 1.0,
+      "raw_time_ms_per_batch": 1.3386479997734568,
+      "corrected_time_ms_per_batch": 7.061052999915773
+    },
+    {
+      "pairs": 64,
+      "stress": true,
+      "episodes": 2048,
+      "chance": 0.015625,
+      "raw_accuracy": 0.2412109375,
+      "corrected_accuracy": 0.49462890625,
+      "cleanup1_accuracy": 0.4951171875,
+      "cleanup2_accuracy": 0.49560546875,
+      "notch_oracle_accuracy": 0.4365234375,
+      "full_pairwise_attention_oracle_accuracy": 1.0,
+      "raw_time_ms_per_batch": 2.776280000261977,
+      "corrected_time_ms_per_batch": 6.732870999940133
+    },
+    {
+      "pairs": 128,
+      "stress": true,
+      "episodes": 2048,
+      "chance": 0.015625,
+      "raw_accuracy": 0.16943359375,
+      "corrected_accuracy": 0.279296875,
+      "cleanup1_accuracy": 0.279296875,
+      "cleanup2_accuracy": 0.279296875,
+      "notch_oracle_accuracy": 0.228515625,
+      "full_pairwise_attention_oracle_accuracy": 1.0,
+      "raw_time_ms_per_batch": 1.1205565001546347,
+      "corrected_time_ms_per_batch": 5.377327499900275
+    },
+    {
+      "pairs": 256,
+      "stress": true,
+      "episodes": 2048,
+      "chance": 0.015625,
+      "raw_accuracy": 0.1298828125,
+      "corrected_accuracy": 0.1552734375,
+      "cleanup1_accuracy": 0.1552734375,
+      "cleanup2_accuracy": 0.15576171875,
+      "notch_oracle_accuracy": 0.12109375,
+      "full_pairwise_attention_oracle_accuracy": 1.0,
+      "raw_time_ms_per_batch": 1.171227499980887,
+      "corrected_time_ms_per_batch": 6.3744849999238795
+    }
+  ],
+  "noise_curve": [
+    {
+      "noise_sigma": 0,
+      "raw_acc": 0.384765625,
+      "corrected_acc": 0.396484375
+    },
+    {
+      "noise_sigma": 10,
+      "raw_acc": 0.271484375,
+      "corrected_acc": 0.326171875
+    },
+    {
+      "noise_sigma": 20,
+      "raw_acc": 0.169921875,
+      "corrected_acc": 0.265625
+    },
+    {
+      "noise_sigma": 30,
+      "raw_acc": 0.1171875,
+      "corrected_acc": 0.2265625
+    },
+    {
+      "noise_sigma": 40,
+      "raw_acc": 0.076171875,
+      "corrected_acc": 0.279296875
+    }
+  ]
+}

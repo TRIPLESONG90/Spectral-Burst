@@ -1,0 +1,22 @@
+seed=61 step=62/250 n=128 loss={'writer': 2.6271402835845947, 'writer_reader8': 2.6054768562316895}
+seed=61 step=124/250 n=64 loss={'writer': 1.4045367240905762, 'writer_reader8': 1.399378776550293}
+seed=61 step=186/250 n=256 loss={'writer': 3.3215463161468506, 'writer_reader8': 3.347346544265747}
+seed=61 step=248/250 n=128 loss={'writer': 1.8297690153121948, 'writer_reader8': 1.878705620765686}
+  64 pairs: raw=67.32% writer=66.93% writer_reader8=67.19%
+  128 pairs: raw=38.41% writer=36.46% writer_reader8=37.63%
+  256 pairs: raw=17.97% writer=18.10% writer_reader8=17.97%
+seed=62 step=62/250 n=128 loss={'writer': 2.7755162715911865, 'writer_reader8': 2.745210647583008}
+seed=62 step=124/250 n=64 loss={'writer': 1.491925597190857, 'writer_reader8': 1.5003141164779663}
+seed=62 step=186/250 n=256 loss={'writer': 3.343114137649536, 'writer_reader8': 3.4137728214263916}
+seed=62 step=248/250 n=128 loss={'writer': 2.8303613662719727, 'writer_reader8': 2.821152687072754}
+  64 pairs: raw=67.58% writer=67.84% writer_reader8=67.71%
+  128 pairs: raw=38.93% writer=38.80% writer_reader8=38.67%
+  256 pairs: raw=19.53% writer=19.27% writer_reader8=19.53%
+seed=63 step=62/250 n=128 loss={'writer': 2.934926748275757, 'writer_reader8': 2.887331247329712}
+seed=63 step=124/250 n=64 loss={'writer': 2.0953590869903564, 'writer_reader8': 2.094542980194092}
+seed=63 step=186/250 n=256 loss={'writer': 3.2881698608398438, 'writer_reader8': 3.2282297611236572}
+seed=63 step=248/250 n=128 loss={'writer': 2.2560582160949707, 'writer_reader8': 2.243905544281006}
+  64 pairs: raw=69.53% writer=69.14% writer_reader8=67.97%
+  128 pairs: raw=36.59% writer=36.85% writer_reader8=36.85%
+  256 pairs: raw=18.88% writer=18.62% writer_reader8=19.40%
+saved results_cpu.json

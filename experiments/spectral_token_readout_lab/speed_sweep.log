@@ -1,0 +1,16 @@
+{"context": 128, "model": "vanilla_spectral", "params": 73920, "inference_ms_median": 0.637, "infer_cuda_peak_bytes": null, "inference_batch": 1}
+{"context": 128, "model": "spectral_token_read", "params": 79936, "inference_ms_median": 0.498, "infer_cuda_peak_bytes": null, "inference_batch": 1}
+{"context": 128, "model": "transformer_token_read", "params": 83264, "inference_ms_median": 0.904, "infer_cuda_peak_bytes": null, "inference_batch": 1}
+{"context": 128, "model": "local_token_read", "params": 63296, "inference_ms_median": 0.356, "infer_cuda_peak_bytes": null, "inference_batch": 1}
+{"context": 512, "model": "vanilla_spectral", "params": 147648, "inference_ms_median": 0.763, "infer_cuda_peak_bytes": null, "inference_batch": 1}
+{"context": 512, "model": "spectral_token_read", "params": 153664, "inference_ms_median": 0.742, "infer_cuda_peak_bytes": null, "inference_batch": 1}
+{"context": 512, "model": "transformer_token_read", "params": 146240, "inference_ms_median": 1.759, "infer_cuda_peak_bytes": null, "inference_batch": 1}
+{"context": 512, "model": "local_token_read", "params": 87872, "inference_ms_median": 0.51, "infer_cuda_peak_bytes": null, "inference_batch": 1}
+{"context": 1024, "model": "vanilla_spectral", "params": 245952, "inference_ms_median": 1.148, "infer_cuda_peak_bytes": null, "inference_batch": 1}
+{"context": 1024, "model": "spectral_token_read", "params": 251968, "inference_ms_median": 1.08, "infer_cuda_peak_bytes": null, "inference_batch": 1}
+{"context": 1024, "model": "transformer_token_read", "params": 255744, "inference_ms_median": 6.727, "infer_cuda_peak_bytes": null, "inference_batch": 1}
+{"context": 1024, "model": "local_token_read", "params": 120640, "inference_ms_median": 0.643, "infer_cuda_peak_bytes": null, "inference_batch": 1}
+{"context": 2048, "model": "vanilla_spectral", "params": 442560, "inference_ms_median": 1.513, "infer_cuda_peak_bytes": null, "inference_batch": 1}
+{"context": 2048, "model": "spectral_token_read", "params": 448576, "inference_ms_median": 1.612, "infer_cuda_peak_bytes": null, "inference_batch": 1}
+{"context": 2048, "model": "transformer_token_read", "params": 443584, "inference_ms_median": 47.288, "infer_cuda_peak_bytes": null, "inference_batch": 1}
+{"context": 2048, "model": "local_token_read", "params": 186176, "inference_ms_median": 1.081, "infer_cuda_peak_bytes": null, "inference_batch": 1}

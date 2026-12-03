@@ -1,0 +1,1375 @@
+{
+  "generated": "2026-12-03",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 51,
+      "sha256": "cd87b16e5d847dace4f50826f6a2eea6426e4bbc8ce4a1ab953bcb940dcd1401"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 70,
+      "sha256": "0af185b8baf7768c34c9ac7bcd6a60dd9565a19b311fdc30dd9a093a6283e27a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3160,
+      "sha256": "0e14221e935bd6c6f75cb3cbf979e9388a5d526e31b492bd74d3f09abe579d19"
+    },
+    {
+      "path": "assets/spectral_burst_token_readout_architecture.png",
+      "bytes": 1672615,
+      "sha256": "ad9edbcf682e6041437e97736fc6c27f54870d103554bae22ed9d9d0c401a928"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "bytes": 1667,
+      "sha256": "ed61e1def86d884130e309e5543f26911772676cefdcb647dd52bbfe6e5b0cc2"
+    },
+    {
+      "path": "docs/REPRODUCIBILITY.md",
+      "bytes": 2078,
+      "sha256": "9a2fb13a0914a59756bcbb4a882944ace69d94b40141230ea3e855c3231bfe6f"
+    },
+    {
+      "path": "docs/RESEARCH_HISTORY_KO.md",
+      "bytes": 8137,
+      "sha256": "54947c0d8c51950dc0e8923aac6dc2dd4a88e12039cffc29c2c06b37afa475ce"
+    },
+    {
+      "path": "experiments/multihead_spectral_memory_lab/README.md",
+      "bytes": 3918,
+      "sha256": "62dbe16436ad7fc91a9418a918a1666b7447715785d88dbf399a41f0e532b758"
+    },
+    {
+      "path": "experiments/multihead_spectral_memory_lab/multihead_experiment.py",
+      "bytes": 9012,
+      "sha256": "2210eedcf883959b8bc407e371de119224e6d4a6acece083bd29fca0f49a704d"
+    },
+    {
+      "path": "experiments/multihead_spectral_memory_lab/results.json",
+      "bytes": 11037,
+      "sha256": "b1af0bdbf0207fd1bc49e17b395ae46a04134592b396ed225dfc9f32228d3ea4"
+    },
+    {
+      "path": "experiments/multihead_spectral_memory_lab/spectral_refiner.py",
+      "bytes": 3424,
+      "sha256": "4b11ba68ba180a74d274a08e959e4471b3a08aa0c7de75ae80201c4d3258c3cc"
+    },
+    {
+      "path": "experiments/multihead_spectral_memory_lab/test_smoke.py",
+      "bytes": 1417,
+      "sha256": "c7ec25059f8c80d2c097c7b5aeecab36af1f7db871d326c3c285c13bdd415680"
+    },
+    {
+      "path": "experiments/shared_spectral_processing_lab/README.md",
+      "bytes": 5218,
+      "sha256": "493701a4438269663075a42dd130cf9ca4409cdb9065f431f30649223ea0cfa7"
+    },
+    {
+      "path": "experiments/shared_spectral_processing_lab/build_summary.py",
+      "bytes": 1323,
+      "sha256": "2fda1e77c09d7958b508d9b3a36ea1898bd51c7cd8bd52a7803f2f56afe0cea3"
+    },
+    {
+      "path": "experiments/shared_spectral_processing_lab/experiment.py",
+      "bytes": 8941,
+      "sha256": "b0cf30b028702dcab6e3444d1c82b7208482aa5bfe0099e1ffc80af280ed6d98"
+    },
+    {
+      "path": "experiments/shared_spectral_processing_lab/results_71.json",
+      "bytes": 3669,
+      "sha256": "71cd04c976202583c464a7cf9ff2c2fa4e8c0a7958819e8821b250e6379ddc58"
+    },
+    {
+      "path": "experiments/shared_spectral_processing_lab/results_72.json",
+      "bytes": 3717,
+      "sha256": "e60e1715efcb5678ec73aea3cf73e3fb413d638b4d816fd4e60c0176394224dc"
+    },
+    {
+      "path": "experiments/shared_spectral_processing_lab/results_73.json",
+      "bytes": 3756,
+      "sha256": "355f2164390b25e87b0a91f8ef18d5e251496b615f8b26b873276ea5600f8e8e"
+    },
+    {
+      "path": "experiments/shared_spectral_processing_lab/results_long_71.json",
+      "bytes": 3634,
+      "sha256": "a7e6f3e5dec9151811057cc33b15cd344bc38abbf500ed18c54d9bd630013271"
+    },
+    {
+      "path": "experiments/shared_spectral_processing_lab/results_long_72.json",
+      "bytes": 3639,
+      "sha256": "676fca99d1aa27558a3ae5de527c41fde3272b9c446c9406ae1714c9aeb71a7d"
+    },
+    {
+      "path": "experiments/shared_spectral_processing_lab/smoke.json",
+      "bytes": 3494,
+      "sha256": "1b8557ce207a655fc7bdc8b2f239720f904ebb3ab3ea5a9e88f8f2ccfe27e318"
+    },
+    {
+      "path": "experiments/shared_spectral_processing_lab/summary.json",
+      "bytes": 4280,
+      "sha256": "c4292dbc38b8c473e73980ff8df7c7f4d036cad1064bb9c56388bab0e6bfbd43"
+    },
+    {
+      "path": "experiments/shared_spectral_processing_lab/test_smoke.py",
+      "bytes": 664,
+      "sha256": "9daaff7f0e6f29b744a0bfb8034e5f0ece49da5b13508e1c0d637e9294bef2be"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/README.md",
+      "bytes": 8334,
+      "sha256": "0d77b4c8f831819a1a80780802798d006a02143553dbe51d74d31a10bc7960db"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/benchmark_full.py",
+      "bytes": 2061,
+      "sha256": "9b7e8ff7a87fa7e5520b10dacb1b704d34f774963801df9fdce3aaa4c07c0c26"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/checkpoint_61.pt",
+      "bytes": 350135,
+      "sha256": "8569f4f1f21809ff87b5cc51803ecfa0262a038b59158eac5649843f6235d4e2"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/checkpoint_62.pt",
+      "bytes": 350135,
+      "sha256": "bb3fda4eecfb971257bcc2a3c1b4bd472c05f12b4b7c4d87c671cadbb6d48d40"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/checkpoint_63.pt",
+      "bytes": 350135,
+      "sha256": "1dbbab133037cf98302a76ba3fca941e0c88ecc5d6e0bc0d1473a2f411a6ce7b"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/eval_fixed_control.py",
+      "bytes": 2662,
+      "sha256": "9fa872443e17b42635186ed2082dfa0f83a283f338515d2b7793e5310fa7a54f"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/experiment.py",
+      "bytes": 11332,
+      "sha256": "efe5feca29679d749a3f0d746c20febc05fe49805e687979f7d236f2691d279e"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/exploratory_consolidation.py",
+      "bytes": 934,
+      "sha256": "539957833716c0077f58e114bd026a4d26dba842c9aa9f61bd4d37425f66d60d"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/feedback_checkpoint_61.pt",
+      "bytes": 2141,
+      "sha256": "4bf91fe2f42b865bba056e88dd8f8b189eda060125cc3e9f7a9d2b82cd07b81a"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/feedback_checkpoint_62.pt",
+      "bytes": 2141,
+      "sha256": "73122694f8b3141da732165808a13acdd2c4750e49b06050e2bb377e8a5322cb"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/feedback_checkpoint_63.pt",
+      "bytes": 2141,
+      "sha256": "c7d26c3c0b0cc2979cc8e173c61997f8666cf9edde4a3b9413aa29c63c5b8cc1"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/feedback_exit.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/feedback_quick.json",
+      "bytes": 3929,
+      "sha256": "1172ac228b8acde24f3d4d95976216ba7d25ed9d3c9e48c33c75f871b22683c0"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/feedback_results_cpu.json",
+      "bytes": 8810,
+      "sha256": "4be1ccadf5565840312a1aa04f76176b20f1345eecc6eaeb8878a893f18e0bf8"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/feedback_training.log",
+      "bytes": 1263,
+      "sha256": "746eac6fcd25d923ba8ac6120443eeb5aac945eaf5391ab345ab1b7438786583"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/fixed_exit.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/fixed_feedback_control.json",
+      "bytes": 8327,
+      "sha256": "c4f58d354e2e3dc8a190f687a043373270431f932163af5946be1b35a8f64cbc"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/fixed_feedback_control.log",
+      "bytes": 381,
+      "sha256": "6283fd14f9057bc7f2999259419cff416269ae64c98ec6930a0ccd1096ab1501"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/iterative_writer.py",
+      "bytes": 6555,
+      "sha256": "63e568c45f44ddbf32b218832bb8318f4190de97f28ed174cbbdf003042f3b09"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/latency_cpu.json",
+      "bytes": 349,
+      "sha256": "d768f6a90516b3ec8cdc0188e4a47bf9d29f5be18d28876e1bd65e346e517ce9"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/quick.json",
+      "bytes": 4977,
+      "sha256": "83f6b4f85835c16e40ef43306cda4261cc5358184348be792ee1c8910728d29d"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/requirements.txt",
+      "bytes": 11,
+      "sha256": "802d706bb0be3434d7bdbc49bc17f246407b6c619f002c5da5ea327a197a7f1f"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/results_cpu.json",
+      "bytes": 10984,
+      "sha256": "6a7166ab9f6fb5dafd1f6e0975cf4e0dd723b09e2e2a6fbfb031989b5278b9ec"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/run_3090.ps1",
+      "bytes": 518,
+      "sha256": "9df8b12ca18b416364d259802687e502ffcf020e30e9e9588192bb3def5b245a"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/test_feedback.py",
+      "bytes": 853,
+      "sha256": "d4ccba256c104b6be77e21d580c4b0be02938a8a69c0084ad6d036286df64eaa"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/test_smoke.py",
+      "bytes": 691,
+      "sha256": "a5a6bf65da023e94e4de9f52e50d7aefb19dace54ebe61e553b7eb9d9b60e66f"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/training_cpu.log",
+      "bytes": 1755,
+      "sha256": "95f809acd933584487bb1af751177f446005f9c4b1fe1431307a35817c5ff1f9"
+    },
+    {
+      "path": "experiments/shared_spectral_writer_lab/training_exit.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "experiments/spectral_burst_3090_lab/README.md",
+      "bytes": 5090,
+      "sha256": "1002dbadd48a473ffaf1ca457581efb802428284d7566f9eacdb1ba65dd97765"
+    },
+    {
+      "path": "experiments/spectral_burst_3090_lab/bench.py",
+      "bytes": 10327,
+      "sha256": "e1ae741a6160539e2412121eb0195b8fb671178797d47ab6ec035053acc7d56e"
+    },
+    {
+      "path": "experiments/spectral_burst_3090_lab/gpu_sweep.py",
+      "bytes": 2697,
+      "sha256": "d9d894608205851d99297c8f252ba348a0e5ef7705298afd2e4e928916794a43"
+    },
+    {
+      "path": "experiments/spectral_burst_3090_lab/requirements.txt",
+      "bytes": 11,
+      "sha256": "cb76c07768761e43e96e51bb01da1d872645e50adcd447dc43173a6b500c445b"
+    },
+    {
+      "path": "experiments/spectral_burst_3090_lab/run_3090.ps1",
+      "bytes": 801,
+      "sha256": "b814648debd15e26cc7ae0e3d1ec1b8e81d8368ab61dfb8f4010da677e79b2d2"
+    },
+    {
+      "path": "experiments/spectral_burst_3090_lab/runs/cpu_sweep.json",
+      "bytes": 2177,
+      "sha256": "ebeafecb42b8ab342d96c9c4bab0dc5a503b055c05734616a2313a7ea753ccbe"
+    },
+    {
+      "path": "experiments/spectral_burst_3090_lab/runs/repeat/results.json",
+      "bytes": 3672,
+      "sha256": "714e354746156501cd439e4afc85b2cc2a77af85b184288ffbf7552aa3a54ad1"
+    },
+    {
+      "path": "experiments/spectral_burst_3090_lab/runs/repeat/spectral_repeat_128_seed42.pt",
+      "bytes": 210997,
+      "sha256": "7955d79cb8d0ffa9f2c6052d7c73d444a27a94c7ecdbaea3257e0721a1c83d61"
+    },
+    {
+      "path": "experiments/spectral_burst_3090_lab/runs/repeat/spectral_repeat_512_seed42.pt",
+      "bytes": 432181,
+      "sha256": "9f4eb620b8cf622bf489c58088af09facfd6a5414172ca8685dedef0be9c16bd"
+    },
+    {
+      "path": "experiments/spectral_burst_3090_lab/runs/repeat/transformer_repeat_128_seed42.pt",
+      "bytes": 213808,
+      "sha256": "fe45a35f5e91598166546e9e27325f1cb616bc4336e4e28142278d7d28eba788"
+    },
+    {
+      "path": "experiments/spectral_burst_3090_lab/runs/repeat/transformer_repeat_512_seed42.pt",
+      "bytes": 419568,
+      "sha256": "572943cc0d4eca52bcb425597c1a8db6454ff0632a6261bdc6172934769e169e"
+    },
+    {
+      "path": "experiments/spectral_burst_3090_lab/runs/retrieve/results.json",
+      "bytes": 2491,
+      "sha256": "e3bd3f6d192d3f1fb47117a629fc1b2937c7c4dd7a70501c13525ee315d3187f"
+    },
+    {
+      "path": "experiments/spectral_burst_3090_lab/spectral_model.py",
+      "bytes": 3457,
+      "sha256": "9a380fb959a92d8ae74f918f14cfc59cb46d02eb8ca3e6dce47bf3874f506434"
+    },
+    {
+      "path": "experiments/spectral_burst_3090_lab/test_smoke.py",
+      "bytes": 930,
+      "sha256": "e4b4ea62a27527a541c3c7debbe8bfef247d40e0769780933c9b655f31baa4b2"
+    },
+    {
+      "path": "experiments/spectral_burst_3090_lab/text_train.py",
+      "bytes": 4149,
+      "sha256": "7328b50dd88e45c72f18ac2cf7286d4b2e04d09cf48d32e3bfd246b5d58718e6"
+    },
+    {
+      "path": "experiments/spectral_burst_benchmark/README.md",
+      "bytes": 3707,
+      "sha256": "984ce474e426dabd3cb61e424e1cce4da48b540855e2b4b4ee6b5abe99860dd8"
+    },
+    {
+      "path": "experiments/spectral_burst_benchmark/benchmark.py",
+      "bytes": 8759,
+      "sha256": "78c94a6305cc5c4f737c92b743af83cd4c4bf94e9f1cdb7af44634f7527e6f13"
+    },
+    {
+      "path": "experiments/spectral_burst_benchmark/results.json",
+      "bytes": 2543,
+      "sha256": "3e3594a78789151594056e2a2cbeebf8830419b8c5f0d9e4a14723ccd83d4751"
+    },
+    {
+      "path": "experiments/spectral_burst_benchmark/seed_43/results.json",
+      "bytes": 2544,
+      "sha256": "01c57795715f0b2721fdc91f0030148638731f834f3e6b87871a8b46a179692a"
+    },
+    {
+      "path": "experiments/spectral_burst_benchmark/seed_43/spectral_burst.pt",
+      "bytes": 144005,
+      "sha256": "4441cd7efb13e2e8d21ec526f1c428e4d176ec3e685d616455e52b77855cd682"
+    },
+    {
+      "path": "experiments/spectral_burst_benchmark/seed_43/transformer_block.pt",
+      "bytes": 144674,
+      "sha256": "ed080648bee6a16de508934f7adba78ebe6ec45bd48effe6625a5d87518c1f77"
+    },
+    {
+      "path": "experiments/spectral_burst_benchmark/seed_44/results.json",
+      "bytes": 2540,
+      "sha256": "7dc76212d6397c3acc402a06790741112e8cae21e99eef363fe3c36df9880776"
+    },
+    {
+      "path": "experiments/spectral_burst_benchmark/seed_44/spectral_burst.pt",
+      "bytes": 144005,
+      "sha256": "291520dc613152174b11875c8b43475bf3cab5a099397567eaa4fd8b0cffc05b"
+    },
+    {
+      "path": "experiments/spectral_burst_benchmark/seed_44/transformer_block.pt",
+      "bytes": 144674,
+      "sha256": "40dcf23ac2a8ee6f86b838d45636e55bbbce208b536cb637c65caaed1fe399dc"
+    },
+    {
+      "path": "experiments/spectral_burst_benchmark/spectral_burst.pt",
+      "bytes": 144005,
+      "sha256": "478a23f8660e671e59cea1f1ee9cf0d3e491afa9b0a990a9776cadded0f8c268"
+    },
+    {
+      "path": "experiments/spectral_burst_benchmark/summarize.py",
+      "bytes": 825,
+      "sha256": "5f274623299d7eb5ebf25367b96ab33a521c9cd3ca37f71d7b4150d152aada63"
+    },
+    {
+      "path": "experiments/spectral_burst_benchmark/summary.json",
+      "bytes": 1839,
+      "sha256": "a21a8e5e54d074a8a6f253805127e49fe6ff4c729f855581b4abdac3d5770068"
+    },
+    {
+      "path": "experiments/spectral_burst_benchmark/transformer_block.pt",
+      "bytes": 144674,
+      "sha256": "1925e0bd7b0475825dd45772abed6ccb9b50a73a603acc08b456b39130768fad"
+    },
+    {
+      "path": "experiments/spectral_burst_language/README.md",
+      "bytes": 4652,
+      "sha256": "e6416a21f38c383c6100623aacb82d5cbeef0020f3e2c7a0b84f070e2891fc03"
+    },
+    {
+      "path": "experiments/spectral_burst_language/data.py",
+      "bytes": 1258,
+      "sha256": "d9c9cc5b2bb4b9ea0fbbca16fd0c59d378f47f38c6afd76a91b4ce0d40b591aa"
+    },
+    {
+      "path": "experiments/spectral_burst_language/demo_checkpoint.pt",
+      "bytes": 317193,
+      "sha256": "22e25309252552b157cd78b9bf745cde0c2e009adf241daddb87a114f28cd72b"
+    },
+    {
+      "path": "experiments/spectral_burst_language/generate.py",
+      "bytes": 1785,
+      "sha256": "23485488aa4b62863815c07fe668ad70058ae3e2f434c51c82ebdc54666b0edd"
+    },
+    {
+      "path": "experiments/spectral_burst_language/model.py",
+      "bytes": 3457,
+      "sha256": "9a380fb959a92d8ae74f918f14cfc59cb46d02eb8ca3e6dce47bf3874f506434"
+    },
+    {
+      "path": "experiments/spectral_burst_language/sample_corpus.txt",
+      "bytes": 896,
+      "sha256": "5287f57f317781a60c4164d9fb383ec2784ffc9988a5654dfebd3172756e2a3b"
+    },
+    {
+      "path": "experiments/spectral_burst_language/test_model.py",
+      "bytes": 1044,
+      "sha256": "9ca4be44d26e785629371ef8ea835e0ed3f47d886c3754a2e6c1116db5bdc9d5"
+    },
+    {
+      "path": "experiments/spectral_burst_language/train.py",
+      "bytes": 2934,
+      "sha256": "5bd1ae06983367169691b61da9b5efbc8020a3b076c4d6c4a9f03bf1fb64339b"
+    },
+    {
+      "path": "experiments/spectral_burst_lm/README.md",
+      "bytes": 3598,
+      "sha256": "2f98d2146946f335bfc67df4c46d5bc2f13e77a2298c107fb51bbd0b51ae69ea"
+    },
+    {
+      "path": "experiments/spectral_burst_lm/demo.py",
+      "bytes": 1184,
+      "sha256": "97e4332e221a5f5ced8f566d7a43a12e98ad1a33b63bd1ebc4b8895f0239081c"
+    },
+    {
+      "path": "experiments/spectral_burst_lm/model.py",
+      "bytes": 4237,
+      "sha256": "dad6bef1cacc44976b2648bdb3c42c360d74f1727b0faf32b87c9872f7d3f785"
+    },
+    {
+      "path": "experiments/spectral_burst_lm/spectral_burst.pt",
+      "bytes": 42957,
+      "sha256": "b721bc8f7a58706bf5adaf2c79c935194fe3519b243b1e1df2188160de0b867f"
+    },
+    {
+      "path": "experiments/spectral_burst_lm/test_model.py",
+      "bytes": 920,
+      "sha256": "5b276f370500a60ade2ce28b537dc93a4f105f148bda2d039ff65e0e9f977714"
+    },
+    {
+      "path": "experiments/spectral_burst_lm/train.py",
+      "bytes": 3026,
+      "sha256": "c85c2dd3e951142e6a5877c5cad80eec0ad47b84af95bd1fe991e3cb385231f2"
+    },
+    {
+      "path": "experiments/spectral_context_scaling/README.md",
+      "bytes": 3061,
+      "sha256": "924365beb38928680793d3bbe151b292b4a8fc7af3f8892aa78784e0f2455d76"
+    },
+    {
+      "path": "experiments/spectral_context_scaling/TRAINING_README.md",
+      "bytes": 2642,
+      "sha256": "45b2ae896617c16af4c53fdbfada2e595fc27c903f0e891fae9a79bf08aba4ad"
+    },
+    {
+      "path": "experiments/spectral_context_scaling/benchmark_context.py",
+      "bytes": 4720,
+      "sha256": "32ba91e44e76cb901394dbf45fbc94d298a7bbac55a55b246484d90c2500231e"
+    },
+    {
+      "path": "experiments/spectral_context_scaling/results.json",
+      "bytes": 7338,
+      "sha256": "1fc6e35f56c38fe35701161996f5a8fba15beb3d579c8bec8d2d78ab826ed927"
+    },
+    {
+      "path": "experiments/spectral_context_scaling/results_short.json",
+      "bytes": 11307,
+      "sha256": "8e67f24684c6df5c39f7668d226b007eeb4c7666b5822ce2b6931c3cd5fb1975"
+    },
+    {
+      "path": "experiments/spectral_context_scaling/train_long_context.py",
+      "bytes": 5421,
+      "sha256": "988649958309208ac6abc3db2a45ab151346b1b4f090a352620bd209dc4541ef"
+    },
+    {
+      "path": "experiments/spectral_context_scaling/trained_200.json",
+      "bytes": 5655,
+      "sha256": "e671678214a3855aeaab5e4b56c20ecd387e916c7c6dbea20774a9f08a373e84"
+    },
+    {
+      "path": "experiments/spectral_context_scaling/trained_800.json",
+      "bytes": 3670,
+      "sha256": "ec32ad90c0051be7aae3dfd0ec5bcb186e90156d217c623e1acd06a6c9d01b2b"
+    },
+    {
+      "path": "experiments/spectral_context_scaling/trained_results.json",
+      "bytes": 6665,
+      "sha256": "32c5cae410a0d0b3cf5b4b19575ee00d2a93a4f808339ff214a1c17fbfe1c3da"
+    },
+    {
+      "path": "experiments/spectral_learned_router/experiment.py",
+      "bytes": 10414,
+      "sha256": "09c9183f980b09c24944820fdcda8e2853f6ed600313a9441a51b3a5b96d359c"
+    },
+    {
+      "path": "experiments/spectral_learned_router/results_seed71.json",
+      "bytes": 17544,
+      "sha256": "0d2e7a4d7de1a1d7edb780a02eec3912dab86e64ffc757e619944aa58a76c054"
+    },
+    {
+      "path": "experiments/spectral_learned_router/results_seed72.json",
+      "bytes": 17545,
+      "sha256": "53a9677f1270547011ba55d967c359cafad15bd3fdbd1e416ec40771d6c2a246"
+    },
+    {
+      "path": "experiments/spectral_learned_router/results_seed73.json",
+      "bytes": 17539,
+      "sha256": "9743e076f61810a773f87e73ebc5f858e5e92e9cdc70c6915285604a3c80d4d5"
+    },
+    {
+      "path": "experiments/spectral_learned_router/run71.log",
+      "bytes": 4401,
+      "sha256": "6fe936b2f0164196ca48a8a1c6cc5012e21cae894c7b6091ad252169b848f6c7"
+    },
+    {
+      "path": "experiments/spectral_learned_router/run72.log",
+      "bytes": 4401,
+      "sha256": "b90e9d4d00814f2d3b8d79103801052e3ca1c272cc81e9db6ea49772f5cc7304"
+    },
+    {
+      "path": "experiments/spectral_learned_router/run73.log",
+      "bytes": 4399,
+      "sha256": "8523befc58b6b8a0ada2996369cb9f5488df533b4f0b81d9dd64c3cef69762b3"
+    },
+    {
+      "path": "experiments/spectral_learned_router/smoke.json",
+      "bytes": 12007,
+      "sha256": "8f5a3546a4853013d18ff29cb4ac24b651adbf0536673cccf5b7dd2c75c01fff"
+    },
+    {
+      "path": "experiments/spectral_learned_router/smoke.log",
+      "bytes": 2818,
+      "sha256": "be78656278016b386e9c8d9b0c373055d1070c5e69149997264b7c2c0e198ca2"
+    },
+    {
+      "path": "experiments/spectral_learned_router/strict.log",
+      "bytes": 3501,
+      "sha256": "5a14febfe37b71eb9bb71577ee015c90c329518d8a8025bf70d291b708eee0a9"
+    },
+    {
+      "path": "experiments/spectral_learned_router/strict_budget.py",
+      "bytes": 3194,
+      "sha256": "d0eb711d8dc7e665db6953e49ebcaa257184b7f2aa5bd55f5e833a925db05305"
+    },
+    {
+      "path": "experiments/spectral_learned_router/strict_skew.json",
+      "bytes": 16612,
+      "sha256": "b19ed8d6c8772028d6f26571e7e84fe5031c19ed2c6b4fb6356f77d4d040e8e7"
+    },
+    {
+      "path": "experiments/spectral_learned_router/strict_skew.log",
+      "bytes": 2876,
+      "sha256": "e7eb9a3e86bcd48116fd94dc5a2d18cc2b66fdd0f6b70d756a5b53035c579fe9"
+    },
+    {
+      "path": "experiments/spectral_learned_router/strict_uniform.json",
+      "bytes": 16781,
+      "sha256": "5f4cddeb8c23cf544a3e923c396e03dd78fb38d7453390c9031f150c0110700d"
+    },
+    {
+      "path": "experiments/spectral_learned_router/strict_uniform.log",
+      "bytes": 3038,
+      "sha256": "16800dd55a88aec16b0067595967f3d5bbd452028b8f5bf078b39963c3db7a99"
+    },
+    {
+      "path": "experiments/spectral_memory_correction/experiment.py",
+      "bytes": 6806,
+      "sha256": "dd1987c0627b4d90832c3a19035063ed18605c7c892140178c4b33722b355fd6"
+    },
+    {
+      "path": "experiments/spectral_memory_correction/multihead_experiment.py",
+      "bytes": 9012,
+      "sha256": "2210eedcf883959b8bc407e371de119224e6d4a6acece083bd29fca0f49a704d"
+    },
+    {
+      "path": "experiments/spectral_memory_correction/multihead_results/final.json",
+      "bytes": 11037,
+      "sha256": "b1af0bdbf0207fd1bc49e17b395ae46a04134592b396ed225dfc9f32228d3ea4"
+    },
+    {
+      "path": "experiments/spectral_memory_correction/multihead_results/quick.json",
+      "bytes": 10968,
+      "sha256": "db227b52adacdebbdb882525a915f1ba0a3683441560a43d15cd7d4c6f1ad50e"
+    },
+    {
+      "path": "experiments/spectral_memory_correction/multihead_results/refined.json",
+      "bytes": 10991,
+      "sha256": "1fb5f687543ab6933bd925d9f7e152c9d1894fb03e4a4ec9d047c0c4eb6c3775"
+    },
+    {
+      "path": "experiments/spectral_memory_correction/multihead_results_final.log",
+      "bytes": 3634,
+      "sha256": "228c5b793caec0d05624ae9343d43edc981efb86322090804ccf2319949fd4e5"
+    },
+    {
+      "path": "experiments/spectral_memory_correction/multihead_results_quick.log",
+      "bytes": 3639,
+      "sha256": "52b39772af1fd40e169109cc09bb2d462f7e8b1c83a5c145488727e082bfe8f1"
+    },
+    {
+      "path": "experiments/spectral_memory_correction/multihead_results_refined.log",
+      "bytes": 3638,
+      "sha256": "0fdb3e1480b92e0a992bb8c580721f63dced30c77359200adcd496193126517e"
+    },
+    {
+      "path": "experiments/spectral_memory_correction/pilot.py",
+      "bytes": 1344,
+      "sha256": "7a42b0b634e283202a08bbb50ac2a82679b3c7bdb7a0174a35afb8cf22f333f0"
+    },
+    {
+      "path": "experiments/spectral_memory_correction/results_main/corrector.pt",
+      "bytes": 137193,
+      "sha256": "1236532670abf9015c6b47443a77b3408db7ea86c5ff5f9c04608e8f39020f9c"
+    },
+    {
+      "path": "experiments/spectral_memory_correction/results_main/results.json",
+      "bytes": 4167,
+      "sha256": "9fba9b07f660c633563709995f7f6c7eccf446bcc6222c268168a5569be2a650"
+    },
+    {
+      "path": "experiments/spectral_memory_correction/results_smoke/corrector.pt",
+      "bytes": 137193,
+      "sha256": "756c28634acafeaba53b1e86094d1f4a5d660f5ef326ffa4ad33ba33b5cbd5e7"
+    },
+    {
+      "path": "experiments/spectral_memory_correction/results_smoke/results.json",
+      "bytes": 4033,
+      "sha256": "f29726806a2e7d6e8bc5f9445b7aad6d44195ca2fdafc1b6cee012eae7de6929"
+    },
+    {
+      "path": "experiments/spectral_memory_correction/results_smoke2/corrector.pt",
+      "bytes": 137193,
+      "sha256": "60ebbc63c6314ba978468ec07794188fcf5908d4a22a47979229a93d65715d2b"
+    },
+    {
+      "path": "experiments/spectral_memory_correction/results_smoke2/results.json",
+      "bytes": 4334,
+      "sha256": "ec0fc1d807cb2737bedb2dfe11bddbb1114c7b611b8d915049d2f2a88f43ec58"
+    },
+    {
+      "path": "experiments/spectral_memory_correction/results_smoke3/corrector.pt",
+      "bytes": 137193,
+      "sha256": "ffecf16c2f42a9c18a5ff43fe8e54ea739c00afdc9f6586e875afe11356193ba"
+    },
+    {
+      "path": "experiments/spectral_memory_correction/results_smoke3/results.json",
+      "bytes": 5205,
+      "sha256": "ded150f46f273c9a8031dc2082c1f98a98ebd365dab4ce40f0afafedd3516b57"
+    },
+    {
+      "path": "experiments/spectral_memory_correction/spectral_memory.py",
+      "bytes": 8355,
+      "sha256": "962bbf12a7efbe394cc1c2f52aab246dc66bae284a3fead1b60906b34beb51e0"
+    },
+    {
+      "path": "experiments/spectral_memory_correction/train_log.txt",
+      "bytes": 2536,
+      "sha256": "ea4866ce19493092b6b6829aa2f7fe88f68c0b3eac9e8e138670826534715bca"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/README.md",
+      "bytes": 7463,
+      "sha256": "19c290bae93f24187816d1ffa429341165410252cab24d47641d1e4146c9796c"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/checkpoints/checkpoint_metadata.json",
+      "bytes": 4192,
+      "sha256": "5306de4ecd833cf2ecb25beaa8b6c663a15a3c1d202c864c8d568b539b03f250"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/checkpoints/learned_61.pt",
+      "bytes": 1726,
+      "sha256": "e1d199dd6b57e513339dbf98cebba69344f244b449815e4b410938060fa7a30b"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/checkpoints/learned_62.pt",
+      "bytes": 1726,
+      "sha256": "42b06a960e3ed193988d44ac5612ee3398a642fe7a8b6bf877e7d8369dcf190d"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/checkpoints/learned_63.pt",
+      "bytes": 1726,
+      "sha256": "9b19b4d021ef7aaba4dcd911077ee0e710fe8d55e27e677d98234193b8cc7283"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/checkpoints/repro.log",
+      "bytes": 2625,
+      "sha256": "d9e0fe19d246fed4170e6e201b1213b4df484ef77dc0473602d3dd8a2f44323d"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/experiment.py",
+      "bytes": 9351,
+      "sha256": "dabc992bc8c451b76f12f0a9edba673935243e7efc0bdf0a6e2c074feac36f24"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/learned.log",
+      "bytes": 2745,
+      "sha256": "be112e60cd1183d522f73fb9718dd08300403bbdf18ccf6011a8ebf5036bf384"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/learned_400.log",
+      "bytes": 1551,
+      "sha256": "34d3098bb29d2fd84adcb5602edd36baf1c4362be8756db4e2919923712a8c6b"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/learned_61.pt",
+      "bytes": 1726,
+      "sha256": "89d589610c9d4282e0b4110beed7d7a0d02ca61d2e4e38ea495681f99ca5c96a"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/learned_62.pt",
+      "bytes": 1726,
+      "sha256": "42b06a960e3ed193988d44ac5612ee3398a642fe7a8b6bf877e7d8369dcf190d"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/learned_63.pt",
+      "bytes": 1726,
+      "sha256": "9b19b4d021ef7aaba4dcd911077ee0e710fe8d55e27e677d98234193b8cc7283"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/learned_cpu.json",
+      "bytes": 4329,
+      "sha256": "a6683d0dbcca417b6233ee73062ee1d448c87201b4b9c8a56d3eaa4fdca35d70"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/pilot.json",
+      "bytes": 5906,
+      "sha256": "2147c8a2f8e40624ad54dbbf3f5373bc35c07f9ea165c3d5dc23114a964edd83"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/requirements.txt",
+      "bytes": 11,
+      "sha256": "3393bd2cc2a45bed2b25d679ce42aba7e61ead764683450a6c282944981eb5aa"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/results_cpu.json",
+      "bytes": 14783,
+      "sha256": "3da6481394fae4a64e6611f79e501ae2376a9175055f664bd1969956756e9d1f"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/run.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/run.log",
+      "bytes": 2521,
+      "sha256": "68d08aa7f5115e0215c645132af74172d4f85f21d7e88bfb66c1b5cefd7fa8a1"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/run_3090.ps1",
+      "bytes": 760,
+      "sha256": "5fef6b8e507c0fa11b554100497d9893875104b6b0953134dd9a2780586f88a4"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/smoke_learned.json",
+      "bytes": 2102,
+      "sha256": "9a3c79df14ae80003eb3d933e1a19a33d9affb5bc3f0923b9d905771c6f11b0d"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/test_smoke.py",
+      "bytes": 940,
+      "sha256": "ea611b58866ec839d0933f755ae70997f7529577134e5f997765ab7c00d0f2ae"
+    },
+    {
+      "path": "experiments/spectral_online_writer_lab/train_adaptive.py",
+      "bytes": 4984,
+      "sha256": "a137eccbba3315fc245d5f8aa9056efaaa12428d1256b734f8a5d4149a96245f"
+    },
+    {
+      "path": "experiments/spectral_residual_8head/README.md",
+      "bytes": 6551,
+      "sha256": "cba211f0d7ff3246a02054884ab321c813b72bd511c213dd0c2b24f52b19ea9e"
+    },
+    {
+      "path": "experiments/spectral_residual_8head/cpu_readout_bench.json",
+      "bytes": 751,
+      "sha256": "698d8c1b594d1ad956194874f412a13960ad04922d4e522fcfb45d02d03acab0"
+    },
+    {
+      "path": "experiments/spectral_residual_8head/experiment.py",
+      "bytes": 8874,
+      "sha256": "41b47cc2bb940df863a875e2a38eaed086c49e28b0a86588d811c78e38ceca8c"
+    },
+    {
+      "path": "experiments/spectral_residual_8head/gpu_benchmark.py",
+      "bytes": 2836,
+      "sha256": "772dd4e3f3bb36231a2e669ada103400e528a82b9967032f4ee255f8ef5efb14"
+    },
+    {
+      "path": "experiments/spectral_residual_8head/pilot.json",
+      "bytes": 6778,
+      "sha256": "d6c58b1d0a63ab848c116ade4f9fff4b6795682381a532a3fb1e527f9410ac8b"
+    },
+    {
+      "path": "experiments/spectral_residual_8head/requirements.txt",
+      "bytes": 11,
+      "sha256": "cb76c07768761e43e96e51bb01da1d872645e50adcd447dc43173a6b500c445b"
+    },
+    {
+      "path": "experiments/spectral_residual_8head/results.json",
+      "bytes": 19208,
+      "sha256": "692303685d6a3802b27c1f8bcf53e901c89222fb3fed5890950b867f8bd37dc7"
+    },
+    {
+      "path": "experiments/spectral_residual_8head/run_3090.ps1",
+      "bytes": 543,
+      "sha256": "d5c63e1ee73736d5aa05985e66ae04aa4b6bd9d9dc19222b29d6088cc6b59117"
+    },
+    {
+      "path": "experiments/spectral_residual_8head/spectral_correction.py",
+      "bytes": 5915,
+      "sha256": "874b97df2b60479b28892266f1a20cc6a8a811c988683b9f917c4755fb4fec81"
+    },
+    {
+      "path": "experiments/spectral_residual_8head/spectral_results.json",
+      "bytes": 19918,
+      "sha256": "51db7aed3d6d9f75ecf61d6ec50e10320be3647c8e8b7e2d3d6d4dcec030e153"
+    },
+    {
+      "path": "experiments/spectral_residual_8head/spectral_training.log",
+      "bytes": 1411,
+      "sha256": "b5c65df197ada4ac0ebceb02a5a1da9da38d7cde9ce3c41f3c6024892040cb4c"
+    },
+    {
+      "path": "experiments/spectral_residual_8head/test_smoke.py",
+      "bytes": 830,
+      "sha256": "d0454bfdeb168da7956dfc13a292ea4451764ce90c559a2ddfd5838f38ed084c"
+    },
+    {
+      "path": "experiments/spectral_residual_8head/test_spectral.py",
+      "bytes": 748,
+      "sha256": "d85d938139dce9ea6295c3b63bac7f7b04dc7226edab4f5cb426c0d7aafbf880"
+    },
+    {
+      "path": "experiments/spectral_residual_8head/training.log",
+      "bytes": 1597,
+      "sha256": "dbe21efafcb2f7185dbf2bf3f494eed42d51b1519395a04976315ca53147aac8"
+    },
+    {
+      "path": "experiments/spectral_scaleup_comparison/results_2048_extra.json",
+      "bytes": 7486,
+      "sha256": "8982fc8bdaf6406b5212707d1f6ac12944e8c3c1663f182b0a6a51e547f0665e"
+    },
+    {
+      "path": "experiments/spectral_scaleup_comparison/results_2048_seed61.json",
+      "bytes": 5753,
+      "sha256": "4e02f1dead863edda9216c7f1959b07f65619f90e4cc4297ba675a2c57f0da07"
+    },
+    {
+      "path": "experiments/spectral_scaleup_comparison/results_cpu.json",
+      "bytes": 7954,
+      "sha256": "b1426024e39b877109fd084b3c0ae4dae38c9d1045d0aed53ce5ce9b20085523"
+    },
+    {
+      "path": "experiments/spectral_scaleup_comparison/run.log",
+      "bytes": 4484,
+      "sha256": "d7f67c408f7ee7809800bf33b2b05d3393b8d62d2784208ffe29070ebb4682d3"
+    },
+    {
+      "path": "experiments/spectral_scaleup_comparison/run_2048_extra.log",
+      "bytes": 2172,
+      "sha256": "5dbd0fa66d313f87d655aca2bf1302873d5e7763828e0ee3af27afaefff4ea10"
+    },
+    {
+      "path": "experiments/spectral_scaleup_comparison/run_2048_seed61.log",
+      "bytes": 1596,
+      "sha256": "fd6f92d5a543c2aa3a022c51909aa6b3e9590797cb5f7169cf0a8bb16621b97a"
+    },
+    {
+      "path": "experiments/spectral_scaleup_comparison/scaleup.py",
+      "bytes": 9507,
+      "sha256": "1a7cb16f366763c782a1ee65957cf488fcc230667077edff384046d1dd48a2c2"
+    },
+    {
+      "path": "experiments/spectral_scaleup_comparison/smoke.json",
+      "bytes": 2844,
+      "sha256": "347a8edbe058d4447d20a1b7bf317285b9ac41e7a47e5f1e3750f5cf4e76cd98"
+    },
+    {
+      "path": "experiments/spectral_scaleup_comparison/writer_checkpoints/learned_61.pt",
+      "bytes": 1726,
+      "sha256": "e1d199dd6b57e513339dbf98cebba69344f244b449815e4b410938060fa7a30b"
+    },
+    {
+      "path": "experiments/spectral_scaleup_comparison/writer_checkpoints/learned_62.pt",
+      "bytes": 1726,
+      "sha256": "42b06a960e3ed193988d44ac5612ee3398a642fe7a8b6bf877e7d8369dcf190d"
+    },
+    {
+      "path": "experiments/spectral_scaleup_comparison/writer_checkpoints/learned_63.pt",
+      "bytes": 1726,
+      "sha256": "9b19b4d021ef7aaba4dcd911077ee0e710fe8d55e27e677d98234193b8cc7283"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/README.md",
+      "bytes": 8031,
+      "sha256": "7037a045bb4e54d3ef3fcc99d192c726249a4ba5df084f48e09d4db6faca081d"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/demo_text.py",
+      "bytes": 1613,
+      "sha256": "716bfd7d72d26edf67cb5d0dee51b1802cab330d58dfb29206043d63bada4bbc"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/models.py",
+      "bytes": 4176,
+      "sha256": "daeead3c3fcc5b6db5344e959894d7c4c871012ac89bdd9e1fee29f131e4c7e4"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/old_baseline.py",
+      "bytes": 10327,
+      "sha256": "e1ae741a6160539e2412121eb0195b8fb671178797d47ab6ec035053acc7d56e"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/requirements.txt",
+      "bytes": 11,
+      "sha256": "1b0b69aa822c032b576cc235998a5ac14e426b4e031db6972d64977205f14272"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/run_3090.ps1",
+      "bytes": 895,
+      "sha256": "652ae3ca14459901a232435be0ec9e5376a0c814b63d0d52b1201dfa35513c0c"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/run_3090_quick.ps1",
+      "bytes": 676,
+      "sha256": "19f682d2cceeac329fe35c3ec37fabb06b602ed8f955493f5900d8be88616b0b"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/run_experiment.py",
+      "bytes": 8604,
+      "sha256": "bd1d10df3d97899cf00310db46be184d2cac03d8e293dba2a805749795cb9063"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_marker/local_token_read_marker_copy_c128_s42.pt",
+      "bytes": 266194,
+      "sha256": "520e92cfbe663b91c7f8ec62ce775b80dd894af99ce21ea0cd0a3410ea5c93ee"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_marker/marker_copy_results.json",
+      "bytes": 2495,
+      "sha256": "b1e580b27425fb631fd97beb723bb692064055a33d90adc7ec7089077e3c6a3d"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_marker/spectral_token_read_marker_copy_c128_s42.pt",
+      "bytes": 334079,
+      "sha256": "9aec12640bc4a7d3178bc0cc54eed3b8788d78fcaca70b19c8dbe69d8aa1cc92"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_marker/transformer_token_read_marker_copy_c128_s42.pt",
+      "bytes": 351948,
+      "sha256": "c84c9798a204756998318ebebd8a71df32ed658d9309c3aac4de0fc12b56548c"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_marker/vanilla_spectral_marker_copy_c128_s42.pt",
+      "bytes": 313201,
+      "sha256": "2c46308ee7fc4e7d2242271dbf10aa04801f97131e502134f2566fb400f8d151"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_marker.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_marker.log",
+      "bytes": 1476,
+      "sha256": "8f259ac1d3750210b03926b4f39c452b5e9c9e4ee812ed5186cf2e1ee23703be"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_repeat_pilot/repeat_results.json",
+      "bytes": 1888,
+      "sha256": "f22898dbb19ad2a88962b56fc8d4984af417f0cdea1b969cfa5f8729b50df07b"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_repeat_pilot.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_repeat_pilot.log",
+      "bytes": 1037,
+      "sha256": "e5d5c8b385ee8064fd334aaea529393d06fb2e100fd4f0651809afdfeeb95d5a"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_retrieve/local_token_read_retrieve_c128_s42.pt",
+      "bytes": 266077,
+      "sha256": "cabd2e6d12f89545aedc1640139cfb10db210bd59f6d657e33a58a3415db0072"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_retrieve/local_token_read_retrieve_c128_s43.pt",
+      "bytes": 266077,
+      "sha256": "48f0730c57472ccdee878b67e59439b3ac1a2c711dcbf28c406256a9e3fb46f7"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_retrieve/retrieve_results.json",
+      "bytes": 4351,
+      "sha256": "07f96ace594c7f9bc14bd7fe2cc44b383d06984aa08a4473892f33d991ab80b6"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_retrieve/spectral_token_read_retrieve_c128_s42.pt",
+      "bytes": 333950,
+      "sha256": "98bb6097bd37b015aa5885eb4e8823cc249d7e7650e2fcc9789a0b96934fa473"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_retrieve/spectral_token_read_retrieve_c128_s43.pt",
+      "bytes": 333950,
+      "sha256": "51906e07bed3e2f44c4c652c3c6e01f3e63eb944a8ba29af28f4f0a2ac29592c"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_retrieve/transformer_token_read_retrieve_c128_s42.pt",
+      "bytes": 351783,
+      "sha256": "03450ded97aca930e6f5767c333a6cc5f129a1c26b6701c88683a6a4cd272850"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_retrieve/transformer_token_read_retrieve_c128_s43.pt",
+      "bytes": 351783,
+      "sha256": "8f2bae0273bf09dde8c776b0144d249bbdd846a2dc63d3f3a30cc0c2d81dc076"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_retrieve/vanilla_spectral_retrieve_c128_s42.pt",
+      "bytes": 313045,
+      "sha256": "7372cd9ff3ac8a9ccb109d8bf3cc2207bf2cc0e3e7a8ea05eb4576a85af8a98d"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_retrieve/vanilla_spectral_retrieve_c128_s43.pt",
+      "bytes": 313045,
+      "sha256": "0b5c2084739edecc62b190819162cfab1ba6bbd366f3d11bfba9f3b709062090"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_retrieve.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_retrieve.log",
+      "bytes": 2923,
+      "sha256": "d92e3cd31821cf7a06a12627dd3d7c2ee02bdb7336bfa61d1cfa75f121a94204"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_text/local_token_read_text_c512_s42.pt",
+      "bytes": 356481,
+      "sha256": "1f0e5761e7b500b797983870b24de8351b06f7f9952df6e4d1332ec9bb7a4c29"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_text/spectral_token_read_text_c512_s42.pt",
+      "bytes": 620946,
+      "sha256": "53badb64f2c7bb095ef4617c3a870928b3356556224eedc486d66f2aaa9e6ad2"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_text/text_results.json",
+      "bytes": 2467,
+      "sha256": "2c0170b204c55bbe0ff3f978870a52dc7b5737ef222c3aab714f1ac081297f9f"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_text/transformer_token_read_text_c512_s42.pt",
+      "bytes": 595979,
+      "sha256": "1d090bb835111bfd06b6655b72d9ed1afc835375966701ce06342a85c4a32978"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_text/vanilla_spectral_text_c512_s42.pt",
+      "bytes": 600005,
+      "sha256": "cbdcc0e69b825c87eef6208e6d15448458faeb6e50b734a1ab5b6efc4d167e9e"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_text.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/runs_text.log",
+      "bytes": 1457,
+      "sha256": "b041cadec9a53ca35540d4f8cd2634fa91e8c2b316c43a8e5a102fc94224284c"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/spectral_model.py",
+      "bytes": 3549,
+      "sha256": "ec38e42071388ed4c1a469d56ec493faf1b443f8880cbeca1b1283dabfe53e0b"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/speed_sweep.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/speed_sweep.log",
+      "bytes": 2390,
+      "sha256": "3aa0e49ece0d11c853292b2a7cc687d001de88ffcaec55453a9b6df42eaa8af5"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/speed_sweep.py",
+      "bytes": 2215,
+      "sha256": "4931643f78cfaa909a2a34ee0618a8d6c0c67e669a1c51b9df412a0f706bcb6d"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/speed_sweep_cpu.json",
+      "bytes": 3257,
+      "sha256": "ff191bd6aae619cce65e72769b8e2fd778f34e69ed7fc67ae852b86a45239d6a"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/test_smoke.py",
+      "bytes": 411,
+      "sha256": "410fbc5a13eb01920cb19457502317abfd1454d2f55628d8538a591982c5cf89"
+    },
+    {
+      "path": "experiments/spectral_token_readout_lab/vanilla_model.py",
+      "bytes": 3549,
+      "sha256": "ec38e42071388ed4c1a469d56ec493faf1b443f8880cbeca1b1283dabfe53e0b"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/README.md",
+      "bytes": 5697,
+      "sha256": "f118c82fe17f4e7caf10d6efb934a2e924f63e42e02a2378cace5b92074dac8e"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/baseline_ref.py",
+      "bytes": 10327,
+      "sha256": "e1ae741a6160539e2412121eb0195b8fb671178797d47ab6ec035053acc7d56e"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/build_report.py",
+      "bytes": 8284,
+      "sha256": "ee942814a324c0aed7a002c4ac969f7b6c6c9c33296b8e53b9638edab7405a6e"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/cpu_memory_profile.py",
+      "bytes": 1004,
+      "sha256": "bbe8da55670139cd9198f00f9b95695a31a91c84945d8ec72d34ef1e3e554355"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/generate_examples.py",
+      "bytes": 1592,
+      "sha256": "0192445692979f96d23aed277dd6df0803a05597e96a50a21aa93536e6ef4dd8"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/pilot/results.json",
+      "bytes": 4301,
+      "sha256": "d3a569d571263f5576ce21d290ba89a491fe76c214de6560edc40841559d7a54"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/pilot.log",
+      "bytes": 2170,
+      "sha256": "584d13778cf9ad7be2a23605e79bc8a3f5dc3b754374df125522442c1442fea2"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/pilot_large/results.json",
+      "bytes": 2896,
+      "sha256": "beb5a2266b01a8149711bd2e2700a51a0359b37b4a9fad257a3be753aa0430bd"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/pilot_large.log",
+      "bytes": 1110,
+      "sha256": "bd60d94c89eb6e6706c3f9a305ed1745f26d9b1cbf459fd9a93f67ff15a90798"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/requirements.txt",
+      "bytes": 11,
+      "sha256": "802d706bb0be3434d7bdbc49bc17f246407b6c619f002c5da5ea327a197a7f1f"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/results_summary.json",
+      "bytes": 7816,
+      "sha256": "120eceb51b7394aa5d4f66a726bd9aef1d28295f0e8308fae4d7cd276788662a"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/run_3090.ps1",
+      "bytes": 621,
+      "sha256": "cd26f363d6bc0ed5f49bf39ba211e92cdb1cb56beba9a9c039dd1b914d3557b0"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/runs_copy/results.json",
+      "bytes": 2493,
+      "sha256": "87e3641308e736815c3c6af3082e0f73e439f1aae8392371b13d5d1c86b3ae0d"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/runs_copy.log",
+      "bytes": 759,
+      "sha256": "d9ff5ccd40cdefd73710e87469544d74acbe4d131acbfd69be44c039b12663f1"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/runs_large/results.json",
+      "bytes": 3830,
+      "sha256": "3becc73e298a1bfc65f86389f84aee477604a0dc02dc1535e59750488c220ced"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/runs_large/spectral_text_c512_d256_seed42.pt",
+      "bytes": 5789557,
+      "sha256": "1900ef9c96a7fb14be27509d458fb8472c5efb43e6c6dbb25c4bd179da01a2c1"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/runs_large/transformer_text_c512_d256_seed42.pt",
+      "bytes": 5622076,
+      "sha256": "7ad29dfe2dc11fb571d2f9bf75488d1c767fd04133087b580dd023588f4eb7cf"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/runs_large.log",
+      "bytes": 1804,
+      "sha256": "89d5774bd85294885fe05647359c93f6c97ce8861969d5e0dfe4bc21cd77f6fb"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/runs_mid/results.json",
+      "bytes": 7134,
+      "sha256": "1eecd0cd8366ad10365ca4ba95e6956c7e4b5025bbe3d3b576b6372c88f146b6"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/runs_mid/spectral_text_c128_d128_seed42.pt",
+      "bytes": 1066173,
+      "sha256": "63bce8020861ed513f7ffa0655be0ffe9fe8a4a435800d5bb77966aea1b1ab3b"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/runs_mid/spectral_text_c128_d128_seed43.pt",
+      "bytes": 1066173,
+      "sha256": "9d1d6db2da930d0f3f4a307e863fe172335220503480ba10dec0ce24aeb68fb1"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/runs_mid/spectral_text_c512_d128_seed42.pt",
+      "bytes": 1852605,
+      "sha256": "e3f4b697b783b0c0bfb4bce9ed5898ade0f61d6aaf06d820675bc763730d1e89"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/runs_mid/spectral_text_c512_d128_seed43.pt",
+      "bytes": 1852605,
+      "sha256": "4d0b154850efabee4bc2aec77383b4c476ee5c476b6f7c093c5b37aebea24955"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/runs_mid/transformer_text_c128_d128_seed42.pt",
+      "bytes": 1090600,
+      "sha256": "4dfe0fee6df35cd0d885184cfdd6edb73f93a3d088baa7f8473cadacb79ad561"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/runs_mid/transformer_text_c128_d128_seed43.pt",
+      "bytes": 1090600,
+      "sha256": "397cf937981f7bfbc2e093046875c98ce307cf84e853da81fc9760cfc50db400"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/runs_mid/transformer_text_c512_d128_seed42.pt",
+      "bytes": 1938216,
+      "sha256": "893d8ad75036240c3a7aedfd88d65107fcd88912f3fcfe822bf9af484f3befd0"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/runs_mid/transformer_text_c512_d128_seed43.pt",
+      "bytes": 1938216,
+      "sha256": "4d7a7a9529a21fabacaf7568630cde2f70330c72a74d10d97a806a73db71053c"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/runs_mid.log",
+      "bytes": 4322,
+      "sha256": "91f190d0b0a600eba47dbefe1bfe6adb82b638eb217fd04c20e2823e46c485f7"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/runs_retrieval/results.json",
+      "bytes": 2998,
+      "sha256": "9b8d5f7a7650cb8f9b725f962149f557714c207dd1002e0dfe495576a07a1120"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/runs_retrieval.log",
+      "bytes": 1170,
+      "sha256": "7737c57f4a0e3a55dd2f51959fa495428593b001434c2ee79d55c92f6e2e14a3"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/scaleup.py",
+      "bytes": 12905,
+      "sha256": "6e06ff4e0d99cfe2874ff047c9f44c9a32a736e9246d7af045590278c204bcaf"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/spectral_model.py",
+      "bytes": 3549,
+      "sha256": "ec38e42071388ed4c1a469d56ec493faf1b443f8880cbeca1b1283dabfe53e0b"
+    },
+    {
+      "path": "experiments/vanilla_spectral_scaleup_20261203/test_smoke.py",
+      "bytes": 656,
+      "sha256": "a9a8ae9647eb1bea74e10a75a4dbc680cd42ad5a8763cc33af9d2f7c7138fabc"
+    },
+    {
+      "path": "push_to_github.ps1",
+      "bytes": 459,
+      "sha256": "6ca56de8ffe9482af883442447aa50da4e517f231dfd7496633397ea7630135c"
+    },
+    {
+      "path": "push_to_github.sh",
+      "bytes": 354,
+      "sha256": "d249ad985f8c1b42d717aad1d7454dd49e95090217c5f6bac320bb621da556cb"
+    },
+    {
+      "path": "releases/multihead_spectral_memory_lab_20261203.zip",
+      "bytes": 8951,
+      "sha256": "e2d093ab2d2d0daad268ee58a77388bfad8588b3acb45c80c1c49019e871f758"
+    },
+    {
+      "path": "releases/shared_spectral_processing_lab_20261203.zip",
+      "bytes": 17661,
+      "sha256": "309842dd7499bafbec6c93689990753c107cd4822698ffc9123d0fcccbd20274"
+    },
+    {
+      "path": "releases/shared_spectral_writer_lab_20261203.zip",
+      "bytes": 989445,
+      "sha256": "fa9772d97bc3c5f40e2ccd69f27a1dde5a61ab40c47100639fe14fe831c2fbe8"
+    },
+    {
+      "path": "releases/spectral_burst_3090_lab_20261203.zip",
+      "bytes": 1142875,
+      "sha256": "b66a92178c381b2e36743e9310c647571167a154ba0b709e1e2c6efd80988dfa"
+    },
+    {
+      "path": "releases/spectral_burst_comparison.zip",
+      "bytes": 1045425,
+      "sha256": "e125e017631af86c9213d8c8d9e5431ccbd8ba4768bf69a9b1db32c5e7512b19"
+    },
+    {
+      "path": "releases/spectral_burst_language_v01.zip",
+      "bytes": 286837,
+      "sha256": "edf98e5faec7812207b91e70f19cae59b30f65b395eb443f39cbb341e5944b3b"
+    },
+    {
+      "path": "releases/spectral_burst_lm_prototype.zip",
+      "bytes": 39728,
+      "sha256": "ee1780c7062d4ef4aac39df218f9427e176532a1ee6ea39a4494ef80f17e1479"
+    },
+    {
+      "path": "releases/spectral_context_scaling_benchmark.zip",
+      "bytes": 14630,
+      "sha256": "613b0a4b2536b03c18746eb4e37efe9527ca1450bded04e1dbe399f51ef6242f"
+    },
+    {
+      "path": "releases/spectral_online_writer_lab_20261203.zip",
+      "bytes": 20022,
+      "sha256": "9e92fd8c7a3a4f3dbebc629db27820e707eb9aeeaa11324e1ae4c4bd7451eef4"
+    },
+    {
+      "path": "releases/spectral_residual_8head_20261203.zip",
+      "bytes": 20181,
+      "sha256": "4362dd1df7794e103faf9b646b266036cf70e484403f31a854e6487851b62d28"
+    },
+    {
+      "path": "releases/spectral_token_readout_lab_20261203.zip",
+      "bytes": 5359765,
+      "sha256": "5c4e4b0d3c6ccfed89843be41a01b30591c158c64f725f9f3f1f75257a8b6103"
+    },
+    {
+      "path": "releases/spectral_trained_context_experiment.zip",
+      "bytes": 10662,
+      "sha256": "ea3bd83ca2a833b83025601c136a4ec129104ca158b6ec4774e473e63f93bfdb"
+    },
+    {
+      "path": "releases/vanilla_spectral_scaleup_20261203.zip",
+      "bytes": 21112087,
+      "sha256": "bdeb369ccb498055695e3d3c899170fe06b530e8aed823299c5e4a1fa19a1273"
+    }
+  ]
+}

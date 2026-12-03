@@ -1,0 +1,25 @@
+spectral seed=71: 90/450
+spectral seed=71: 180/450
+spectral seed=71: 270/450
+spectral seed=71: 360/450
+spectral seed=71: 450/450
+seed=71 pairs=64 raw=0.670 single=0.667 shared8=0.668 alpha={'spectral_single': 0.2, 'spectral_shared8': 0.2}
+seed=71 pairs=128 raw=0.386 single=0.385 shared8=0.375 alpha={'spectral_single': 0.1, 'spectral_shared8': 0.4}
+seed=71 pairs=256 raw=0.197 single=0.197 shared8=0.197 alpha={'spectral_single': 0.0, 'spectral_shared8': 0.0}
+spectral seed=72: 90/450
+spectral seed=72: 180/450
+spectral seed=72: 270/450
+spectral seed=72: 360/450
+spectral seed=72: 450/450
+seed=72 pairs=64 raw=0.668 single=0.668 shared8=0.668 alpha={'spectral_single': 0.0, 'spectral_shared8': 0.0}
+seed=72 pairs=128 raw=0.384 single=0.384 shared8=0.384 alpha={'spectral_single': 0.0, 'spectral_shared8': 0.0}
+seed=72 pairs=256 raw=0.195 single=0.195 shared8=0.189 alpha={'spectral_single': 0.0, 'spectral_shared8': 0.4}
+spectral seed=73: 90/450
+spectral seed=73: 180/450
+spectral seed=73: 270/450
+spectral seed=73: 360/450
+spectral seed=73: 450/450
+seed=73 pairs=64 raw=0.686 single=0.693 shared8=0.686 alpha={'spectral_single': 0.1, 'spectral_shared8': 0.0}
+seed=73 pairs=128 raw=0.398 single=0.396 shared8=0.401 alpha={'spectral_single': 0.1, 'spectral_shared8': 0.1}
+seed=73 pairs=256 raw=0.178 single=0.178 shared8=0.178 alpha={'spectral_single': 0.0, 'spectral_shared8': 0.0}
+saved spectral_results.json

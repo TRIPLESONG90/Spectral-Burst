@@ -1,0 +1,177 @@
+{
+  "methods": {
+    "160steps": {
+      "64": {
+        "single": {
+          "mean_percent": 54.948,
+          "std_percent": 2.005,
+          "seeds": 3
+        },
+        "shared8": {
+          "mean_percent": 65.842,
+          "std_percent": 0.655,
+          "seeds": 3
+        },
+        "split": {
+          "mean_percent": 66.667,
+          "std_percent": 2.484,
+          "seeds": 3
+        },
+        "raw_shared": {
+          "mean_percent": 68.49,
+          "std_percent": 0.521,
+          "seeds": 3
+        },
+        "raw_split": {
+          "mean_percent": 68.186,
+          "std_percent": 2.732,
+          "seeds": 3
+        }
+      },
+      "128": {
+        "single": {
+          "mean_percent": 28.993,
+          "std_percent": 1.777,
+          "seeds": 3
+        },
+        "shared8": {
+          "mean_percent": 34.115,
+          "std_percent": 1.033,
+          "seeds": 3
+        },
+        "split": {
+          "mean_percent": 39.106,
+          "std_percent": 2.294,
+          "seeds": 3
+        },
+        "raw_shared": {
+          "mean_percent": 37.63,
+          "std_percent": 1.353,
+          "seeds": 3
+        },
+        "raw_split": {
+          "mean_percent": 39.627,
+          "std_percent": 1.052,
+          "seeds": 3
+        }
+      },
+      "256": {
+        "single": {
+          "mean_percent": 15.451,
+          "std_percent": 2.215,
+          "seeds": 3
+        },
+        "shared8": {
+          "mean_percent": 19.141,
+          "std_percent": 0.689,
+          "seeds": 3
+        },
+        "split": {
+          "mean_percent": 19.965,
+          "std_percent": 1.824,
+          "seeds": 3
+        },
+        "raw_shared": {
+          "mean_percent": 19.097,
+          "std_percent": 2.157,
+          "seeds": 3
+        },
+        "raw_split": {
+          "mean_percent": 20.312,
+          "std_percent": 1.944,
+          "seeds": 3
+        }
+      }
+    },
+    "1000steps": {
+      "64": {
+        "single": {
+          "mean_percent": 49.341,
+          "std_percent": 1.001,
+          "seeds": 2
+        },
+        "shared8": {
+          "mean_percent": 55.273,
+          "std_percent": 0.967,
+          "seeds": 2
+        },
+        "split": {
+          "mean_percent": 56.299,
+          "std_percent": 1.243,
+          "seeds": 2
+        },
+        "raw_shared": {
+          "mean_percent": 67.725,
+          "std_percent": 0.138,
+          "seeds": 2
+        },
+        "raw_split": {
+          "mean_percent": 67.7,
+          "std_percent": 0.656,
+          "seeds": 2
+        }
+      },
+      "128": {
+        "single": {
+          "mean_percent": 27.1,
+          "std_percent": 1.243,
+          "seeds": 2
+        },
+        "shared8": {
+          "mean_percent": 30.078,
+          "std_percent": 2.831,
+          "seeds": 2
+        },
+        "split": {
+          "mean_percent": 28.906,
+          "std_percent": 0.76,
+          "seeds": 2
+        },
+        "raw_shared": {
+          "mean_percent": 38.818,
+          "std_percent": 1.795,
+          "seeds": 2
+        },
+        "raw_split": {
+          "mean_percent": 39.648,
+          "std_percent": 1.243,
+          "seeds": 2
+        }
+      },
+      "256": {
+        "single": {
+          "mean_percent": 13.574,
+          "std_percent": 1.036,
+          "seeds": 2
+        },
+        "shared8": {
+          "mean_percent": 15.234,
+          "std_percent": 1.036,
+          "seeds": 2
+        },
+        "split": {
+          "mean_percent": 16.626,
+          "std_percent": 1.416,
+          "seeds": 2
+        },
+        "raw_shared": {
+          "mean_percent": 19.092,
+          "std_percent": 0.967,
+          "seeds": 2
+        },
+        "raw_split": {
+          "mean_percent": 19.873,
+          "std_percent": 1.105,
+          "seeds": 2
+        }
+      }
+    }
+  },
+  "notes": [
+    "CPU-only; synthetic episodic memory retrieval, not Transformer language model.",
+    "Results are mean percent accuracies across listed random seeds.",
+    "Head correction architectures have approximately, not exactly, matched trainable parameter budgets.",
+    "Shared-memory models use exactly the same spectral memory; split memory adds 56 bytes of rFFT boundary overhead.",
+    "Static key/value codebooks and head routing stored separately from dynamic spectral state."
+  ]
+}

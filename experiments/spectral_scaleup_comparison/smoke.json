@@ -1,0 +1,111 @@
+{
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "torch": "2.10.0+cpu",
+    "device": "cpu",
+    "cuda_available": false,
+    "threads": 4
+  },
+  "description": "Scale-up associative recall with the current frequency-band online Writer versus standard scaled dot-product attention over identical fixed random codes. Not an end-to-end Transformer/LLM comparison.",
+  "methodology": {
+    "value_candidates": 64,
+    "key_codebook_size": 8192,
+    "key_uniqueness_per_episode": true,
+    "all_test_episodes_unseen": true,
+    "attention_uses_full_kv": true,
+    "spectral_memory_is_shared": true,
+    "learned_writer_checkpoint": "earlier 70-step 8-band gain model for dim 512 only; for larger dims gains copied to proportional frequency bands"
+  },
+  "settings": {
+    "device": "auto",
+    "dims": [
+      512
+    ],
+    "lengths": [
+      64,
+      128
+    ],
+    "seeds": [
+      61
+    ],
+    "samples": 16,
+    "batch": 8,
+    "reps": 2,
+    "threads": 4,
+    "out": "smoke.json"
+  },
+  "results": [
+    {
+      "dim": 512,
+      "seed": 61,
+      "pairs": 64,
+      "dynamic_spectral_bytes": 2056,
+      "dynamic_attention_kv_bytes": 263168,
+      "learned_gain_parameter_bytes": 32,
+      "spectral_raw": 0.75,
+      "spectral_online_fixed": 0.75,
+      "spectral_online_learned": 0.8125,
+      "attention_sdpa": 1.0
+    },
+    {
+      "dim": 512,
+      "seed": 61,
+      "pairs": 128,
+      "dynamic_spectral_bytes": 2056,
+      "dynamic_attention_kv_bytes": 526336,
+      "learned_gain_parameter_bytes": 32,
+      "spectral_raw": 0.5,
+      "spectral_online_fixed": 0.5,
+      "spectral_online_learned": 0.4375,
+      "attention_sdpa": 1.0
+    }
+  ],
+  "latencies": [
+    {
+      "dim": 512,
+      "pairs": 64,
+      "seed": 61,
+      "spectral_raw": 0.0901,
+      "spectral_online_fixed": 2.931,
+      "spectral_online_learned": 4.3025,
+      "attention_sdpa": 0.0498,
+      "spectral_query_only": 0.0161,
+      "attention_query_only": 0.0115
+    },
+    {
+      "dim": 512,
+      "pairs": 128,
+      "seed": 61,
+      "spectral_raw": 0.1934,
+      "spectral_online_fixed": 5.9639,
+      "spectral_online_learned": 6.7546,
+      "attention_sdpa": 0.0757,
+      "spectral_query_only": 0.015,
+      "attention_query_only": 0.0162
+    }
+  ],
+  "summary": [
+    {
+      "dim": 512,
+      "pairs": 64,
+      "seeds": 1,
+      "spectral_state_bytes": 2056,
+      "attention_kv_bytes": 263168,
+      "spectral_raw": 0.75,
+      "spectral_online_fixed": 0.75,
+      "spectral_online_learned": 0.8125,
+      "attention_sdpa": 1.0
+    },
+    {
+      "dim": 512,
+      "pairs": 128,
+      "seeds": 1,
+      "spectral_state_bytes": 2056,
+      "attention_kv_bytes": 526336,
+      "spectral_raw": 0.5,
+      "spectral_online_fixed": 0.5,
+      "spectral_online_learned": 0.4375,
+      "attention_sdpa": 1.0
+    }
+  ]
+}

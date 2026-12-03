@@ -1,0 +1,86 @@
+{
+  "environment": {
+    "torch": "2.10.0+cpu",
+    "cuda_available": false,
+    "gpu": null,
+    "device": "cpu",
+    "python_platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "settings": {
+    "device": "cpu",
+    "task": "retrieve",
+    "contexts": [
+      128
+    ],
+    "seeds": [
+      42
+    ],
+    "vocab": 64,
+    "block": 8,
+    "dim": 48,
+    "depth": 2,
+    "refine": 2,
+    "batch": 16,
+    "eval_batch": 64,
+    "bench_batch": 1,
+    "steps": 300,
+    "lr": 0.003,
+    "train_samples": 2048,
+    "val_samples": 512,
+    "threads": 3,
+    "reps": 20,
+    "save_checkpoints": false,
+    "output": "runs/retrieve"
+  },
+  "results": [
+    {
+      "task": "retrieve",
+      "context": 128,
+      "seed": 42,
+      "model": "spectral",
+      "model_dim": 48,
+      "params": 48544,
+      "steps": 300,
+      "train_seconds": 2.500556415999881,
+      "train_loss_final_20": 3.940080761909485,
+      "train_peak_cuda_bytes": null,
+      "loss": 4.358879387378693,
+      "ppl": 78.1694876087776,
+      "token_acc": 0.013671875,
+      "block_acc": 0.013671875,
+      "latency_median_ms": 0.6002630000239151,
+      "latency_p10_ms": 0.5512560001079692,
+      "latency_p90_ms": 0.6836379998276243,
+      "peak_allocated_bytes": null
+    },
+    {
+      "task": "retrieve",
+      "context": 128,
+      "seed": 42,
+      "model": "transformer",
+      "model_dim": 36,
+      "params": 48664,
+      "steps": 300,
+      "train_seconds": 6.412932496999929,
+      "train_loss_final_20": 4.131465220451355,
+      "train_peak_cuda_bytes": null,
+      "loss": 4.176134943962097,
+      "ppl": 65.11369813902476,
+      "token_acc": 0.013671875,
+      "block_acc": 0.013671875,
+      "latency_median_ms": 0.8135279999805789,
+      "latency_p10_ms": 0.7504140000946791,
+      "latency_p90_ms": 0.9592260000772512,
+      "peak_allocated_bytes": null
+    }
+  ],
+  "limitations": [
+    "Synthetic tasks; not an open-domain language benchmark",
+    "Both predictors are conditional parallel block models, not production autoregressive LLMs",
+    "Training steps and parameter count approximately matched, not compute-equivalent",
+    "The spectral implementation uses context-wide FFT and IFFT at each layer; it does not implement persistent spectral-native state",
+    "Speed includes full prefix processing; no KV cache in transformer",
+    "Each model may have differing optimization opportunities",
+    "CUDA peak allocated excludes some CUDA reserved memory and external process allocations"
+  ]
+}

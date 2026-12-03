@@ -1,0 +1,169 @@
+{
+  "environment": {
+    "torch": "2.10.0+cpu",
+    "device": "cpu",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "params": {
+    "device": "auto",
+    "steps": 5,
+    "batch": 16,
+    "eval_episodes": 64,
+    "dim": 512,
+    "threads": 4,
+    "memory_seed": 19,
+    "train_seed": 123,
+    "eval_seed": 999,
+    "output": "results_smoke3"
+  },
+  "train": {
+    "train_seconds": 0.10863918099994407,
+    "initial_loss": 4.205251884460449,
+    "final_loss": 4.205251884460449
+  },
+  "model_parameters": 262,
+  "memory": {
+    "complex_spectral_bins": 257,
+    "bytes_complex64_state": 2056,
+    "key_vocab": 512,
+    "value_vocab": 64,
+    "note": "Raw keys/values are not stored inside spectral state; codebooks are shared static model buffers. Attention oracle assumes retained exact IDs and is not an equal-memory trained Transformer."
+  },
+  "results": [
+    {
+      "pairs": 64,
+      "stress": false,
+      "episodes": 64,
+      "chance": 0.015625,
+      "raw_accuracy": 0.703125,
+      "corrected_accuracy": 0.703125,
+      "cleanup1_accuracy": 0.703125,
+      "cleanup2_accuracy": 0.703125,
+      "notch_oracle_accuracy": 0.703125,
+      "uncompressed_attention_accuracy": 1.0,
+      "untrained_correction_accuracy": 0.703125,
+      "amplitude_only_accuracy": 0.703125,
+      "phase_only_accuracy": 0.703125,
+      "raw_time_ms_per_batch": 12.140920000092592,
+      "corrected_time_ms_per_batch": 5.236054999841144,
+      "uncompressed_attention_time_ms_per_batch": 2.6054390000354033
+    },
+    {
+      "pairs": 128,
+      "stress": false,
+      "episodes": 64,
+      "chance": 0.015625,
+      "raw_accuracy": 0.40625,
+      "corrected_accuracy": 0.40625,
+      "cleanup1_accuracy": 0.40625,
+      "cleanup2_accuracy": 0.40625,
+      "notch_oracle_accuracy": 0.40625,
+      "uncompressed_attention_accuracy": 1.0,
+      "untrained_correction_accuracy": 0.40625,
+      "amplitude_only_accuracy": 0.40625,
+      "phase_only_accuracy": 0.40625,
+      "raw_time_ms_per_batch": 11.156415999721503,
+      "corrected_time_ms_per_batch": 3.503112000089459,
+      "uncompressed_attention_time_ms_per_batch": 4.798440999820741
+    },
+    {
+      "pairs": 256,
+      "stress": false,
+      "episodes": 64,
+      "chance": 0.015625,
+      "raw_accuracy": 0.1875,
+      "corrected_accuracy": 0.171875,
+      "cleanup1_accuracy": 0.171875,
+      "cleanup2_accuracy": 0.171875,
+      "notch_oracle_accuracy": 0.1875,
+      "uncompressed_attention_accuracy": 1.0,
+      "untrained_correction_accuracy": 0.171875,
+      "amplitude_only_accuracy": 0.171875,
+      "phase_only_accuracy": 0.1875,
+      "raw_time_ms_per_batch": 1.972260999991704,
+      "corrected_time_ms_per_batch": 3.7278690001585346,
+      "uncompressed_attention_time_ms_per_batch": 12.601619999713876
+    },
+    {
+      "pairs": 64,
+      "stress": true,
+      "episodes": 64,
+      "chance": 0.015625,
+      "raw_accuracy": 0.265625,
+      "corrected_accuracy": 0.5,
+      "cleanup1_accuracy": 0.5,
+      "cleanup2_accuracy": 0.5,
+      "notch_oracle_accuracy": 0.5625,
+      "uncompressed_attention_accuracy": 1.0,
+      "untrained_correction_accuracy": 0.515625,
+      "amplitude_only_accuracy": 0.515625,
+      "phase_only_accuracy": 0.296875,
+      "raw_time_ms_per_batch": 0.38642899971819133,
+      "corrected_time_ms_per_batch": 2.570607000052405,
+      "uncompressed_attention_time_ms_per_batch": 0.5118860003676673
+    },
+    {
+      "pairs": 128,
+      "stress": true,
+      "episodes": 64,
+      "chance": 0.015625,
+      "raw_accuracy": 0.171875,
+      "corrected_accuracy": 0.171875,
+      "cleanup1_accuracy": 0.171875,
+      "cleanup2_accuracy": 0.171875,
+      "notch_oracle_accuracy": 0.171875,
+      "uncompressed_attention_accuracy": 1.0,
+      "untrained_correction_accuracy": 0.1875,
+      "amplitude_only_accuracy": 0.1875,
+      "phase_only_accuracy": 0.15625,
+      "raw_time_ms_per_batch": 1.5199750000647327,
+      "corrected_time_ms_per_batch": 3.0563239997718483,
+      "uncompressed_attention_time_ms_per_batch": 4.380645999845001
+    },
+    {
+      "pairs": 256,
+      "stress": true,
+      "episodes": 64,
+      "chance": 0.015625,
+      "raw_accuracy": 0.125,
+      "corrected_accuracy": 0.109375,
+      "cleanup1_accuracy": 0.125,
+      "cleanup2_accuracy": 0.125,
+      "notch_oracle_accuracy": 0.140625,
+      "uncompressed_attention_accuracy": 1.0,
+      "untrained_correction_accuracy": 0.109375,
+      "amplitude_only_accuracy": 0.109375,
+      "phase_only_accuracy": 0.125,
+      "raw_time_ms_per_batch": 7.2082980000232055,
+      "corrected_time_ms_per_batch": 3.199968999979319,
+      "uncompressed_attention_time_ms_per_batch": 11.169294999945123
+    }
+  ],
+  "noise_curve": [
+    {
+      "noise_sigma": 0,
+      "raw_acc": 0.384765625,
+      "corrected_acc": 0.38671875
+    },
+    {
+      "noise_sigma": 10,
+      "raw_acc": 0.271484375,
+      "corrected_acc": 0.2890625
+    },
+    {
+      "noise_sigma": 20,
+      "raw_acc": 0.169921875,
+      "corrected_acc": 0.197265625
+    },
+    {
+      "noise_sigma": 30,
+      "raw_acc": 0.1171875,
+      "corrected_acc": 0.203125
+    },
+    {
+      "noise_sigma": 40,
+      "raw_acc": 0.076171875,
+      "corrected_acc": 0.208984375
+    }
+  ]
+}

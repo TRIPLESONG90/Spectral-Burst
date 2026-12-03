@@ -1,0 +1,461 @@
+{
+  "parameters": {
+    "dim": 512,
+    "heads": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "counts": [
+      64,
+      128,
+      256
+    ],
+    "seeds": [
+      11,
+      21,
+      31
+    ],
+    "examples_per_seed": 768,
+    "stress": "single head corrupted with fixed spectral band noise",
+    "sigma": 20,
+    "device": "cpu"
+  },
+  "environment": {
+    "torch": "2.10.0+cpu",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "elapsed_seconds": 31.404,
+  "results": [
+    {
+      "pairs": 64,
+      "heads": 1,
+      "mode": "shard",
+      "width": "fixed",
+      "total_state_bytes": 2056,
+      "examples": 2304,
+      "clean_accuracy": 0.68142,
+      "localized_noise_accuracy": 0.30165,
+      "notch_oracle_accuracy": 0.55035
+    },
+    {
+      "pairs": 64,
+      "heads": 2,
+      "mode": "shard",
+      "width": "fixed",
+      "total_state_bytes": 2064,
+      "examples": 2304,
+      "clean_accuracy": 0.67188,
+      "localized_noise_accuracy": 0.43229,
+      "notch_oracle_accuracy": 0.61675
+    },
+    {
+      "pairs": 64,
+      "heads": 2,
+      "mode": "shard",
+      "width": "wide",
+      "total_state_bytes": 4112,
+      "examples": 2304,
+      "clean_accuracy": 0.92969,
+      "localized_noise_accuracy": 0.64453,
+      "notch_oracle_accuracy": 0.88194
+    },
+    {
+      "pairs": 64,
+      "heads": 2,
+      "mode": "replicate",
+      "width": "fixed",
+      "total_state_bytes": 2064,
+      "examples": 2304,
+      "clean_accuracy": 0.66884,
+      "localized_noise_accuracy": 0.42578,
+      "notch_oracle_accuracy": 0.6059
+    },
+    {
+      "pairs": 64,
+      "heads": 2,
+      "mode": "replicate",
+      "width": "wide",
+      "total_state_bytes": 4112,
+      "examples": 2304,
+      "clean_accuracy": 0.93403,
+      "localized_noise_accuracy": 0.73351,
+      "notch_oracle_accuracy": 0.90017
+    },
+    {
+      "pairs": 64,
+      "heads": 4,
+      "mode": "shard",
+      "width": "fixed",
+      "total_state_bytes": 2080,
+      "examples": 2304,
+      "clean_accuracy": 0.6875,
+      "localized_noise_accuracy": 0.55208,
+      "notch_oracle_accuracy": 0.66623
+    },
+    {
+      "pairs": 64,
+      "heads": 4,
+      "mode": "shard",
+      "width": "wide",
+      "total_state_bytes": 8224,
+      "examples": 2304,
+      "clean_accuracy": 0.99609,
+      "localized_noise_accuracy": 0.85286,
+      "notch_oracle_accuracy": 0.99349
+    },
+    {
+      "pairs": 64,
+      "heads": 4,
+      "mode": "replicate",
+      "width": "fixed",
+      "total_state_bytes": 2080,
+      "examples": 2304,
+      "clean_accuracy": 0.68273,
+      "localized_noise_accuracy": 0.53299,
+      "notch_oracle_accuracy": 0.64019
+    },
+    {
+      "pairs": 64,
+      "heads": 4,
+      "mode": "replicate",
+      "width": "wide",
+      "total_state_bytes": 8224,
+      "examples": 2304,
+      "clean_accuracy": 0.99913,
+      "localized_noise_accuracy": 0.98872,
+      "notch_oracle_accuracy": 0.99826
+    },
+    {
+      "pairs": 64,
+      "heads": 8,
+      "mode": "shard",
+      "width": "fixed",
+      "total_state_bytes": 2112,
+      "examples": 2304,
+      "clean_accuracy": 0.67405,
+      "localized_noise_accuracy": 0.59592,
+      "notch_oracle_accuracy": 0.65799
+    },
+    {
+      "pairs": 64,
+      "heads": 8,
+      "mode": "shard",
+      "width": "wide",
+      "total_state_bytes": 16448,
+      "examples": 2304,
+      "clean_accuracy": 1.0,
+      "localized_noise_accuracy": 0.92839,
+      "notch_oracle_accuracy": 1.0
+    },
+    {
+      "pairs": 64,
+      "heads": 8,
+      "mode": "replicate",
+      "width": "fixed",
+      "total_state_bytes": 2112,
+      "examples": 2304,
+      "clean_accuracy": 0.6875,
+      "localized_noise_accuracy": 0.60156,
+      "notch_oracle_accuracy": 0.66233
+    },
+    {
+      "pairs": 64,
+      "heads": 8,
+      "mode": "replicate",
+      "width": "wide",
+      "total_state_bytes": 16448,
+      "examples": 2304,
+      "clean_accuracy": 1.0,
+      "localized_noise_accuracy": 1.0,
+      "notch_oracle_accuracy": 1.0
+    },
+    {
+      "pairs": 128,
+      "heads": 1,
+      "mode": "shard",
+      "width": "fixed",
+      "total_state_bytes": 2056,
+      "examples": 2304,
+      "clean_accuracy": 0.38325,
+      "localized_noise_accuracy": 0.23351,
+      "notch_oracle_accuracy": 0.30208
+    },
+    {
+      "pairs": 128,
+      "heads": 2,
+      "mode": "shard",
+      "width": "fixed",
+      "total_state_bytes": 2064,
+      "examples": 2304,
+      "clean_accuracy": 0.36936,
+      "localized_noise_accuracy": 0.26953,
+      "notch_oracle_accuracy": 0.31901
+    },
+    {
+      "pairs": 128,
+      "heads": 2,
+      "mode": "shard",
+      "width": "wide",
+      "total_state_bytes": 4112,
+      "examples": 2304,
+      "clean_accuracy": 0.69922,
+      "localized_noise_accuracy": 0.50781,
+      "notch_oracle_accuracy": 0.6276
+    },
+    {
+      "pairs": 128,
+      "heads": 2,
+      "mode": "replicate",
+      "width": "fixed",
+      "total_state_bytes": 2064,
+      "examples": 2304,
+      "clean_accuracy": 0.36762,
+      "localized_noise_accuracy": 0.27083,
+      "notch_oracle_accuracy": 0.31771
+    },
+    {
+      "pairs": 128,
+      "heads": 2,
+      "mode": "replicate",
+      "width": "wide",
+      "total_state_bytes": 4112,
+      "examples": 2304,
+      "clean_accuracy": 0.68533,
+      "localized_noise_accuracy": 0.53429,
+      "notch_oracle_accuracy": 0.60807
+    },
+    {
+      "pairs": 128,
+      "heads": 4,
+      "mode": "shard",
+      "width": "fixed",
+      "total_state_bytes": 2080,
+      "examples": 2304,
+      "clean_accuracy": 0.3776,
+      "localized_noise_accuracy": 0.31337,
+      "notch_oracle_accuracy": 0.35156
+    },
+    {
+      "pairs": 128,
+      "heads": 4,
+      "mode": "shard",
+      "width": "wide",
+      "total_state_bytes": 8224,
+      "examples": 2304,
+      "clean_accuracy": 0.92578,
+      "localized_noise_accuracy": 0.78255,
+      "notch_oracle_accuracy": 0.90191
+    },
+    {
+      "pairs": 128,
+      "heads": 4,
+      "mode": "replicate",
+      "width": "fixed",
+      "total_state_bytes": 2080,
+      "examples": 2304,
+      "clean_accuracy": 0.37283,
+      "localized_noise_accuracy": 0.31814,
+      "notch_oracle_accuracy": 0.34549
+    },
+    {
+      "pairs": 128,
+      "heads": 4,
+      "mode": "replicate",
+      "width": "wide",
+      "total_state_bytes": 8224,
+      "examples": 2304,
+      "clean_accuracy": 0.93837,
+      "localized_noise_accuracy": 0.88715,
+      "notch_oracle_accuracy": 0.91233
+    },
+    {
+      "pairs": 128,
+      "heads": 8,
+      "mode": "shard",
+      "width": "fixed",
+      "total_state_bytes": 2112,
+      "examples": 2304,
+      "clean_accuracy": 0.37891,
+      "localized_noise_accuracy": 0.34201,
+      "notch_oracle_accuracy": 0.36458
+    },
+    {
+      "pairs": 128,
+      "heads": 8,
+      "mode": "shard",
+      "width": "wide",
+      "total_state_bytes": 16448,
+      "examples": 2304,
+      "clean_accuracy": 0.99566,
+      "localized_noise_accuracy": 0.92188,
+      "notch_oracle_accuracy": 0.99392
+    },
+    {
+      "pairs": 128,
+      "heads": 8,
+      "mode": "replicate",
+      "width": "fixed",
+      "total_state_bytes": 2112,
+      "examples": 2304,
+      "clean_accuracy": 0.3737,
+      "localized_noise_accuracy": 0.34462,
+      "notch_oracle_accuracy": 0.35503
+    },
+    {
+      "pairs": 128,
+      "heads": 8,
+      "mode": "replicate",
+      "width": "wide",
+      "total_state_bytes": 16448,
+      "examples": 2304,
+      "clean_accuracy": 0.99913,
+      "localized_noise_accuracy": 0.99609,
+      "notch_oracle_accuracy": 0.9987
+    },
+    {
+      "pairs": 256,
+      "heads": 1,
+      "mode": "shard",
+      "width": "fixed",
+      "total_state_bytes": 2056,
+      "examples": 2304,
+      "clean_accuracy": 0.1888,
+      "localized_noise_accuracy": 0.13932,
+      "notch_oracle_accuracy": 0.15234
+    },
+    {
+      "pairs": 256,
+      "heads": 2,
+      "mode": "shard",
+      "width": "fixed",
+      "total_state_bytes": 2064,
+      "examples": 2304,
+      "clean_accuracy": 0.20833,
+      "localized_noise_accuracy": 0.1658,
+      "notch_oracle_accuracy": 0.18967
+    },
+    {
+      "pairs": 256,
+      "heads": 2,
+      "mode": "shard",
+      "width": "wide",
+      "total_state_bytes": 4112,
+      "examples": 2304,
+      "clean_accuracy": 0.38194,
+      "localized_noise_accuracy": 0.30208,
+      "notch_oracle_accuracy": 0.33464
+    },
+    {
+      "pairs": 256,
+      "heads": 2,
+      "mode": "replicate",
+      "width": "fixed",
+      "total_state_bytes": 2064,
+      "examples": 2304,
+      "clean_accuracy": 0.19965,
+      "localized_noise_accuracy": 0.17882,
+      "notch_oracle_accuracy": 0.16797
+    },
+    {
+      "pairs": 256,
+      "heads": 2,
+      "mode": "replicate",
+      "width": "wide",
+      "total_state_bytes": 4112,
+      "examples": 2304,
+      "clean_accuracy": 0.36415,
+      "localized_noise_accuracy": 0.30642,
+      "notch_oracle_accuracy": 0.31727
+    },
+    {
+      "pairs": 256,
+      "heads": 4,
+      "mode": "shard",
+      "width": "fixed",
+      "total_state_bytes": 2080,
+      "examples": 2304,
+      "clean_accuracy": 0.20573,
+      "localized_noise_accuracy": 0.1875,
+      "notch_oracle_accuracy": 0.19227
+    },
+    {
+      "pairs": 256,
+      "heads": 4,
+      "mode": "shard",
+      "width": "wide",
+      "total_state_bytes": 8224,
+      "examples": 2304,
+      "clean_accuracy": 0.67925,
+      "localized_noise_accuracy": 0.57465,
+      "notch_oracle_accuracy": 0.64062
+    },
+    {
+      "pairs": 256,
+      "heads": 4,
+      "mode": "replicate",
+      "width": "fixed",
+      "total_state_bytes": 2080,
+      "examples": 2304,
+      "clean_accuracy": 0.22743,
+      "localized_noise_accuracy": 0.2105,
+      "notch_oracle_accuracy": 0.20095
+    },
+    {
+      "pairs": 256,
+      "heads": 4,
+      "mode": "replicate",
+      "width": "wide",
+      "total_state_bytes": 8224,
+      "examples": 2304,
+      "clean_accuracy": 0.67665,
+      "localized_noise_accuracy": 0.62283,
+      "notch_oracle_accuracy": 0.63411
+    },
+    {
+      "pairs": 256,
+      "heads": 8,
+      "mode": "shard",
+      "width": "fixed",
+      "total_state_bytes": 2112,
+      "examples": 2304,
+      "clean_accuracy": 0.18707,
+      "localized_noise_accuracy": 0.17578,
+      "notch_oracle_accuracy": 0.18359
+    },
+    {
+      "pairs": 256,
+      "heads": 8,
+      "mode": "shard",
+      "width": "wide",
+      "total_state_bytes": 16448,
+      "examples": 2304,
+      "clean_accuracy": 0.93359,
+      "localized_noise_accuracy": 0.86806,
+      "notch_oracle_accuracy": 0.92578
+    },
+    {
+      "pairs": 256,
+      "heads": 8,
+      "mode": "replicate",
+      "width": "fixed",
+      "total_state_bytes": 2112,
+      "examples": 2304,
+      "clean_accuracy": 0.19097,
+      "localized_noise_accuracy": 0.1849,
+      "notch_oracle_accuracy": 0.18273
+    },
+    {
+      "pairs": 256,
+      "heads": 8,
+      "mode": "replicate",
+      "width": "wide",
+      "total_state_bytes": 16448,
+      "examples": 2304,
+      "clean_accuracy": 0.92752,
+      "localized_noise_accuracy": 0.9158,
+      "notch_oracle_accuracy": 0.91753
+    }
+  ]
+}

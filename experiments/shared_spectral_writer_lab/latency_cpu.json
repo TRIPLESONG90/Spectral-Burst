@@ -1,0 +1,21 @@
+{
+  "hardware": "CPU",
+  "device": "cpu",
+  "batch": 1,
+  "pairs": 128,
+  "num_repeats": 120,
+  "timing": {
+    "raw": {
+      "median_ms": 0.0911,
+      "mean_ms": 0.1069
+    },
+    "fixed_feedback": {
+      "median_ms": 1.7719,
+      "mean_ms": 1.9003
+    },
+    "learned_feedback": {
+      "median_ms": 2.0256,
+      "mean_ms": 2.0378
+    }
+  }
+}

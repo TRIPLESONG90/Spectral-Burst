@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-03",
+  "device": "cpu",
+  "torch": "2.10.0+cpu",
+  "args": {
+    "task": "text",
+    "contexts": [
+      512
+    ],
+    "seeds": [
+      42
+    ],
+    "steps": 400,
+    "dim": 64,
+    "depth": 2,
+    "block": 8,
+    "vocab": 64,
+    "train": 8192,
+    "val": 512,
+    "batch": 24,
+    "lr": 0.002,
+    "threads": 4,
+    "device": "cpu",
+    "reps": 8,
+    "models": [
+      "vanilla_spectral",
+      "spectral_token_read",
+      "transformer_token_read",
+      "local_token_read"
+    ],
+    "match_params": true,
+    "out": "runs_text",
+    "save": true,
+    "bench_only": false
+  },
+  "rows": [
+    {
+      "task": "text",
+      "context": 512,
+      "seed": 42,
+      "model": "vanilla_spectral",
+      "params": 145713,
+      "model_dim": 64,
+      "last_train_loss": 1.2593,
+      "train_sec": 13.17,
+      "peak_train_cuda_bytes": null,
+      "val_nll": 1.1547,
+      "val_ppl": 3.173,
+      "val_acc": 0.572,
+      "val_block_exact": 0.0215,
+      "inference_ms_median": 1.112,
+      "infer_cuda_peak_bytes": null,
+      "inference_batch": 1
+    },
+    {
+      "task": "text",
+      "context": 512,
+      "seed": 42,
+      "model": "spectral_token_read",
+      "params": 151729,
+      "model_dim": 64,
+      "last_train_loss": 1.1387,
+      "train_sec": 16.265,
+      "peak_train_cuda_bytes": null,
+      "val_nll": 1.1429,
+      "val_ppl": 3.136,
+      "val_acc": 0.5554,
+      "val_block_exact": 0.0098,
+      "inference_ms_median": 0.886,
+      "infer_cuda_peak_bytes": null,
+      "inference_batch": 1
+    },
+    {
+      "task": "text",
+      "context": 512,
+      "seed": 42,
+      "model": "transformer_token_read",
+      "params": 144305,
+      "model_dim": 64,
+      "last_train_loss": 1.2616,
+      "train_sec": 61.073,
+      "peak_train_cuda_bytes": null,
+      "val_nll": 1.2181,
+      "val_ppl": 3.381,
+      "val_acc": 0.5403,
+      "val_block_exact": 0.0,
+      "inference_ms_median": 1.856,
+      "infer_cuda_peak_bytes": null,
+      "inference_batch": 1
+    },
+    {
+      "task": "text",
+      "context": 512,
+      "seed": 42,
+      "model": "local_token_read",
+      "params": 85937,
+      "model_dim": 64,
+      "last_train_loss": 1.2369,
+      "train_sec": 7.614,
+      "peak_train_cuda_bytes": null,
+      "val_nll": 1.2157,
+      "val_ppl": 3.373,
+      "val_acc": 0.5486,
+      "val_block_exact": 0.0039,
+      "inference_ms_median": 0.596,
+      "infer_cuda_peak_bytes": null,
+      "inference_batch": 1
+    }
+  ]
+}

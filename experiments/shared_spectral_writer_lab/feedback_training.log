@@ -1,0 +1,25 @@
+/mnt/data/shared_spectral_writer_lab/iterative_writer.py:83: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  print(f'feedback seed={seed} step={step+1}/{steps} loss={float(loss):.3f}',flush=True)
+feedback seed=61 step=45/180 loss=3.499
+feedback seed=61 step=90/180 loss=3.602
+feedback seed=61 step=135/180 loss=3.095
+feedback seed=61 step=180/180 loss=3.177
+  64 pairs: HRR=69.04% feedback=95.12%
+  128 pairs: HRR=34.86% feedback=51.17%
+  256 pairs: HRR=19.04% feedback=20.41%
+feedback seed=62 step=45/180 loss=3.355
+feedback seed=62 step=90/180 loss=3.371
+feedback seed=62 step=135/180 loss=3.669
+feedback seed=62 step=180/180 loss=3.244
+  64 pairs: HRR=69.24% feedback=96.00%
+  128 pairs: HRR=39.06% feedback=52.15%
+  256 pairs: HRR=18.95% feedback=19.24%
+feedback seed=63 step=45/180 loss=3.369
+feedback seed=63 step=90/180 loss=3.415
+feedback seed=63 step=135/180 loss=3.079
+feedback seed=63 step=180/180 loss=3.752
+  64 pairs: HRR=67.29% feedback=93.95%
+  128 pairs: HRR=41.60% feedback=52.25%
+  256 pairs: HRR=19.43% feedback=20.41%
+saved feedback_results_cpu.json

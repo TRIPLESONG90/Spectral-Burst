@@ -1,0 +1,412 @@
+{
+  "note": "Episodic offline consolidation. Input pairs must be kept for four passes, so overall working memory is NOT 2056 bytes. Test episodes contain newly randomized associations. Not a language model.",
+  "config": {
+    "seeds": [
+      61,
+      62,
+      63
+    ],
+    "steps": 180,
+    "batch": 12,
+    "eval_samples": 1024,
+    "threads": 4,
+    "device": "cpu",
+    "out": "feedback_results_cpu.json"
+  },
+  "device": "cpu",
+  "torch": "2.10.0+cpu",
+  "runs": [
+    {
+      "seed": 61,
+      "train_time_seconds": 5.66,
+      "steps": 180,
+      "initial_rates": {
+        "64": [
+          0.4013,
+          0.4013,
+          0.4013,
+          0.4013
+        ],
+        "128": [
+          0.2405,
+          0.2405,
+          0.2405,
+          0.2405
+        ],
+        "256": [
+          0.1301,
+          0.1301,
+          0.1301,
+          0.1301
+        ]
+      },
+      "trained_rates": {
+        "64": [
+          0.9546,
+          0.9511,
+          0.9413,
+          0.8398
+        ],
+        "128": [
+          0.5819,
+          0.5499,
+          0.5429,
+          0.3952
+        ],
+        "256": [
+          0.0843,
+          0.0713,
+          0.0809,
+          0.0753
+        ]
+      },
+      "dynamic_state_bytes": 2056,
+      "additional_trainable_parameters": 8,
+      "write_time_ms_batch1_128pairs": 1.32,
+      "results": {
+        "eval_64": {
+          "raw": {
+            "accuracy": 0.6904296875,
+            "nll": 2.1803507804870605
+          },
+          "feedback": {
+            "accuracy": 0.951171875,
+            "nll": 1.6454937234520912
+          }
+        },
+        "eval_128": {
+          "raw": {
+            "accuracy": 0.3486328125,
+            "nll": 2.9082780703902245
+          },
+          "feedback": {
+            "accuracy": 0.51171875,
+            "nll": 2.829261891543865
+          }
+        },
+        "eval_256": {
+          "raw": {
+            "accuracy": 0.1904296875,
+            "nll": 3.348510593175888
+          },
+          "feedback": {
+            "accuracy": 0.2041015625,
+            "nll": 3.391763985157013
+          }
+        },
+        "unseen_64": {
+          "raw": {
+            "accuracy": 0.669921875,
+            "nll": 2.166830141097307
+          },
+          "feedback": {
+            "accuracy": 0.9541015625,
+            "nll": 1.6365634836256504
+          }
+        },
+        "unseen_128": {
+          "raw": {
+            "accuracy": 0.3837890625,
+            "nll": 2.839069977402687
+          },
+          "feedback": {
+            "accuracy": 0.5146484375,
+            "nll": 2.8059996217489243
+          }
+        },
+        "unseen_256": {
+          "raw": {
+            "accuracy": 0.193359375,
+            "nll": 3.3301901891827583
+          },
+          "feedback": {
+            "accuracy": 0.2138671875,
+            "nll": 3.3747135177254677
+          }
+        }
+      }
+    },
+    {
+      "seed": 62,
+      "train_time_seconds": 5.535,
+      "steps": 180,
+      "initial_rates": {
+        "64": [
+          0.4013,
+          0.4013,
+          0.4013,
+          0.4013
+        ],
+        "128": [
+          0.2405,
+          0.2405,
+          0.2405,
+          0.2405
+        ],
+        "256": [
+          0.1301,
+          0.1301,
+          0.1301,
+          0.1301
+        ]
+      },
+      "trained_rates": {
+        "64": [
+          0.9462,
+          0.9501,
+          0.9452,
+          0.8116
+        ],
+        "128": [
+          0.5499,
+          0.5755,
+          0.5652,
+          0.3784
+        ],
+        "256": [
+          0.0782,
+          0.0881,
+          0.0893,
+          0.0792
+        ]
+      },
+      "dynamic_state_bytes": 2056,
+      "additional_trainable_parameters": 8,
+      "write_time_ms_batch1_128pairs": 1.383,
+      "results": {
+        "eval_64": {
+          "raw": {
+            "accuracy": 0.6923828125,
+            "nll": 2.178243387490511
+          },
+          "feedback": {
+            "accuracy": 0.9599609375,
+            "nll": 1.6486807465553284
+          }
+        },
+        "eval_128": {
+          "raw": {
+            "accuracy": 0.390625,
+            "nll": 2.8574998304247856
+          },
+          "feedback": {
+            "accuracy": 0.521484375,
+            "nll": 2.809587888419628
+          }
+        },
+        "eval_256": {
+          "raw": {
+            "accuracy": 0.189453125,
+            "nll": 3.3219448029994965
+          },
+          "feedback": {
+            "accuracy": 0.1923828125,
+            "nll": 3.3721579536795616
+          }
+        },
+        "unseen_64": {
+          "raw": {
+            "accuracy": 0.689453125,
+            "nll": 2.194068744778633
+          },
+          "feedback": {
+            "accuracy": 0.958984375,
+            "nll": 1.6416488476097584
+          }
+        },
+        "unseen_128": {
+          "raw": {
+            "accuracy": 0.38671875,
+            "nll": 2.835767410695553
+          },
+          "feedback": {
+            "accuracy": 0.537109375,
+            "nll": 2.8027410209178925
+          }
+        },
+        "unseen_256": {
+          "raw": {
+            "accuracy": 0.203125,
+            "nll": 3.333403319120407
+          },
+          "feedback": {
+            "accuracy": 0.234375,
+            "nll": 3.384182132780552
+          }
+        }
+      }
+    },
+    {
+      "seed": 63,
+      "train_time_seconds": 5.455,
+      "steps": 180,
+      "initial_rates": {
+        "64": [
+          0.4013,
+          0.4013,
+          0.4013,
+          0.4013
+        ],
+        "128": [
+          0.2405,
+          0.2405,
+          0.2405,
+          0.2405
+        ],
+        "256": [
+          0.1301,
+          0.1301,
+          0.1301,
+          0.1301
+        ]
+      },
+      "trained_rates": {
+        "64": [
+          0.961,
+          0.9653,
+          0.957,
+          0.8626
+        ],
+        "128": [
+          0.6831,
+          0.6942,
+          0.6627,
+          0.5195
+        ],
+        "256": [
+          0.1588,
+          0.1563,
+          0.1478,
+          0.157
+        ]
+      },
+      "dynamic_state_bytes": 2056,
+      "additional_trainable_parameters": 8,
+      "write_time_ms_batch1_128pairs": 1.414,
+      "results": {
+        "eval_64": {
+          "raw": {
+            "accuracy": 0.6728515625,
+            "nll": 2.2326045371592045
+          },
+          "feedback": {
+            "accuracy": 0.939453125,
+            "nll": 1.6606829315423965
+          }
+        },
+        "eval_128": {
+          "raw": {
+            "accuracy": 0.416015625,
+            "nll": 2.7836592569947243
+          },
+          "feedback": {
+            "accuracy": 0.5224609375,
+            "nll": 2.7258866652846336
+          }
+        },
+        "eval_256": {
+          "raw": {
+            "accuracy": 0.1943359375,
+            "nll": 3.3566163033246994
+          },
+          "feedback": {
+            "accuracy": 0.2041015625,
+            "nll": 3.450618699193001
+          }
+        },
+        "unseen_64": {
+          "raw": {
+            "accuracy": 0.66015625,
+            "nll": 2.2229223884642124
+          },
+          "feedback": {
+            "accuracy": 0.9365234375,
+            "nll": 1.645206231623888
+          }
+        },
+        "unseen_128": {
+          "raw": {
+            "accuracy": 0.388671875,
+            "nll": 2.855301044881344
+          },
+          "feedback": {
+            "accuracy": 0.4931640625,
+            "nll": 2.7782930582761765
+          }
+        },
+        "unseen_256": {
+          "raw": {
+            "accuracy": 0.2138671875,
+            "nll": 3.317182146012783
+          },
+          "feedback": {
+            "accuracy": 0.2314453125,
+            "nll": 3.426290385425091
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "eval_64": {
+      "raw": {
+        "accuracy": 0.685221,
+        "nll": 2.197066
+      },
+      "feedback": {
+        "accuracy": 0.950195,
+        "nll": 1.651619
+      }
+    },
+    "eval_128": {
+      "raw": {
+        "accuracy": 0.385091,
+        "nll": 2.849812
+      },
+      "feedback": {
+        "accuracy": 0.518555,
+        "nll": 2.788245
+      }
+    },
+    "eval_256": {
+      "raw": {
+        "accuracy": 0.191406,
+        "nll": 3.342357
+      },
+      "feedback": {
+        "accuracy": 0.200195,
+        "nll": 3.404847
+      }
+    },
+    "unseen_64": {
+      "raw": {
+        "accuracy": 0.673177,
+        "nll": 2.194607
+      },
+      "feedback": {
+        "accuracy": 0.94987,
+        "nll": 1.64114
+      }
+    },
+    "unseen_128": {
+      "raw": {
+        "accuracy": 0.386393,
+        "nll": 2.843379
+      },
+      "feedback": {
+        "accuracy": 0.514974,
+        "nll": 2.795678
+      }
+    },
+    "unseen_256": {
+      "raw": {
+        "accuracy": 0.203451,
+        "nll": 3.326925
+      },
+      "feedback": {
+        "accuracy": 0.226562,
+        "nll": 3.395062
+      }
+    }
+  }
+}

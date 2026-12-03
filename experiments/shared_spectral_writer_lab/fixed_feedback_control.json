@@ -1,0 +1,355 @@
+{
+  "description": "Same independent episodic tests; untrained feedback initialized with default step gains; learned weights from checkpoints; 4 consolidation passes; 2056-byte dynamic memory",
+  "samples_per_seed_and_case": 1024,
+  "seeds": [
+    "61",
+    "62",
+    "63"
+  ],
+  "results": {
+    "61": {
+      "eval_64": {
+        "raw": {
+          "accuracy": 0.6904296875,
+          "nll": 2.1803507804870605
+        },
+        "fixed_feedback": {
+          "accuracy": 0.99609375,
+          "nll": 1.9705810695886612
+        },
+        "learned_feedback": {
+          "accuracy": 0.951171875,
+          "nll": 1.6454937234520912
+        }
+      },
+      "eval_128": {
+        "raw": {
+          "accuracy": 0.3486328125,
+          "nll": 2.9082780703902245
+        },
+        "fixed_feedback": {
+          "accuracy": 0.48828125,
+          "nll": 2.8864625692367554
+        },
+        "learned_feedback": {
+          "accuracy": 0.51171875,
+          "nll": 2.829261891543865
+        }
+      },
+      "eval_256": {
+        "raw": {
+          "accuracy": 0.1904296875,
+          "nll": 3.348510593175888
+        },
+        "fixed_feedback": {
+          "accuracy": 0.20703125,
+          "nll": 3.4246406257152557
+        },
+        "learned_feedback": {
+          "accuracy": 0.2041015625,
+          "nll": 3.391763985157013
+        }
+      },
+      "unseen_64": {
+        "raw": {
+          "accuracy": 0.669921875,
+          "nll": 2.166830141097307
+        },
+        "fixed_feedback": {
+          "accuracy": 0.998046875,
+          "nll": 1.9576172530651093
+        },
+        "learned_feedback": {
+          "accuracy": 0.9541015625,
+          "nll": 1.6365634836256504
+        }
+      },
+      "unseen_128": {
+        "raw": {
+          "accuracy": 0.3837890625,
+          "nll": 2.839069977402687
+        },
+        "fixed_feedback": {
+          "accuracy": 0.5029296875,
+          "nll": 2.8580334335565567
+        },
+        "learned_feedback": {
+          "accuracy": 0.5146484375,
+          "nll": 2.8059996217489243
+        }
+      },
+      "unseen_256": {
+        "raw": {
+          "accuracy": 0.193359375,
+          "nll": 3.3301901891827583
+        },
+        "fixed_feedback": {
+          "accuracy": 0.21875,
+          "nll": 3.4077165499329567
+        },
+        "learned_feedback": {
+          "accuracy": 0.2138671875,
+          "nll": 3.3747135177254677
+        }
+      }
+    },
+    "62": {
+      "eval_64": {
+        "raw": {
+          "accuracy": 0.6923828125,
+          "nll": 2.178243387490511
+        },
+        "fixed_feedback": {
+          "accuracy": 1.0,
+          "nll": 1.96862268820405
+        },
+        "learned_feedback": {
+          "accuracy": 0.9599609375,
+          "nll": 1.6486807465553284
+        }
+      },
+      "eval_128": {
+        "raw": {
+          "accuracy": 0.390625,
+          "nll": 2.8574998304247856
+        },
+        "fixed_feedback": {
+          "accuracy": 0.5126953125,
+          "nll": 2.8614145666360855
+        },
+        "learned_feedback": {
+          "accuracy": 0.521484375,
+          "nll": 2.809587888419628
+        }
+      },
+      "eval_256": {
+        "raw": {
+          "accuracy": 0.189453125,
+          "nll": 3.3219448029994965
+        },
+        "fixed_feedback": {
+          "accuracy": 0.2001953125,
+          "nll": 3.402683272957802
+        },
+        "learned_feedback": {
+          "accuracy": 0.1923828125,
+          "nll": 3.3721579536795616
+        }
+      },
+      "unseen_64": {
+        "raw": {
+          "accuracy": 0.689453125,
+          "nll": 2.194068744778633
+        },
+        "fixed_feedback": {
+          "accuracy": 0.998046875,
+          "nll": 1.9691304191946983
+        },
+        "learned_feedback": {
+          "accuracy": 0.958984375,
+          "nll": 1.6416488476097584
+        }
+      },
+      "unseen_128": {
+        "raw": {
+          "accuracy": 0.38671875,
+          "nll": 2.835767410695553
+        },
+        "fixed_feedback": {
+          "accuracy": 0.52734375,
+          "nll": 2.848786637187004
+        },
+        "learned_feedback": {
+          "accuracy": 0.537109375,
+          "nll": 2.8027410209178925
+        }
+      },
+      "unseen_256": {
+        "raw": {
+          "accuracy": 0.203125,
+          "nll": 3.333403319120407
+        },
+        "fixed_feedback": {
+          "accuracy": 0.2265625,
+          "nll": 3.414323903620243
+        },
+        "learned_feedback": {
+          "accuracy": 0.234375,
+          "nll": 3.384182132780552
+        }
+      }
+    },
+    "63": {
+      "eval_64": {
+        "raw": {
+          "accuracy": 0.6728515625,
+          "nll": 2.2326045371592045
+        },
+        "fixed_feedback": {
+          "accuracy": 0.9990234375,
+          "nll": 1.9934467189013958
+        },
+        "learned_feedback": {
+          "accuracy": 0.939453125,
+          "nll": 1.6606829315423965
+        }
+      },
+      "eval_128": {
+        "raw": {
+          "accuracy": 0.416015625,
+          "nll": 2.7836592569947243
+        },
+        "fixed_feedback": {
+          "accuracy": 0.5556640625,
+          "nll": 2.8121312707662582
+        },
+        "learned_feedback": {
+          "accuracy": 0.5224609375,
+          "nll": 2.7258866652846336
+        }
+      },
+      "eval_256": {
+        "raw": {
+          "accuracy": 0.1943359375,
+          "nll": 3.3566163033246994
+        },
+        "fixed_feedback": {
+          "accuracy": 0.2060546875,
+          "nll": 3.4361437559127808
+        },
+        "learned_feedback": {
+          "accuracy": 0.2041015625,
+          "nll": 3.450618699193001
+        }
+      },
+      "unseen_64": {
+        "raw": {
+          "accuracy": 0.66015625,
+          "nll": 2.2229223884642124
+        },
+        "fixed_feedback": {
+          "accuracy": 0.9970703125,
+          "nll": 1.9776903577148914
+        },
+        "learned_feedback": {
+          "accuracy": 0.9365234375,
+          "nll": 1.645206231623888
+        }
+      },
+      "unseen_128": {
+        "raw": {
+          "accuracy": 0.388671875,
+          "nll": 2.855301044881344
+        },
+        "fixed_feedback": {
+          "accuracy": 0.501953125,
+          "nll": 2.864900439977646
+        },
+        "learned_feedback": {
+          "accuracy": 0.4931640625,
+          "nll": 2.7782930582761765
+        }
+      },
+      "unseen_256": {
+        "raw": {
+          "accuracy": 0.2138671875,
+          "nll": 3.317182146012783
+        },
+        "fixed_feedback": {
+          "accuracy": 0.2265625,
+          "nll": 3.4106168374419212
+        },
+        "learned_feedback": {
+          "accuracy": 0.2314453125,
+          "nll": 3.426290385425091
+        }
+      }
+    }
+  },
+  "summary": {
+    "eval_64": {
+      "raw": {
+        "accuracy": 0.685221,
+        "nll": 2.197066
+      },
+      "fixed_feedback": {
+        "accuracy": 0.998372,
+        "nll": 1.97755
+      },
+      "learned_feedback": {
+        "accuracy": 0.950195,
+        "nll": 1.651619
+      }
+    },
+    "eval_128": {
+      "raw": {
+        "accuracy": 0.385091,
+        "nll": 2.849812
+      },
+      "fixed_feedback": {
+        "accuracy": 0.51888,
+        "nll": 2.853336
+      },
+      "learned_feedback": {
+        "accuracy": 0.518555,
+        "nll": 2.788245
+      }
+    },
+    "eval_256": {
+      "raw": {
+        "accuracy": 0.191406,
+        "nll": 3.342357
+      },
+      "fixed_feedback": {
+        "accuracy": 0.204427,
+        "nll": 3.421156
+      },
+      "learned_feedback": {
+        "accuracy": 0.200195,
+        "nll": 3.404847
+      }
+    },
+    "unseen_64": {
+      "raw": {
+        "accuracy": 0.673177,
+        "nll": 2.194607
+      },
+      "fixed_feedback": {
+        "accuracy": 0.997721,
+        "nll": 1.968146
+      },
+      "learned_feedback": {
+        "accuracy": 0.94987,
+        "nll": 1.64114
+      }
+    },
+    "unseen_128": {
+      "raw": {
+        "accuracy": 0.386393,
+        "nll": 2.843379
+      },
+      "fixed_feedback": {
+        "accuracy": 0.510742,
+        "nll": 2.85724
+      },
+      "learned_feedback": {
+        "accuracy": 0.514974,
+        "nll": 2.795678
+      }
+    },
+    "unseen_256": {
+      "raw": {
+        "accuracy": 0.203451,
+        "nll": 3.326925
+      },
+      "fixed_feedback": {
+        "accuracy": 0.223958,
+        "nll": 3.410886
+      },
+      "learned_feedback": {
+        "accuracy": 0.226562,
+        "nll": 3.395062
+      }
+    }
+  }
+}

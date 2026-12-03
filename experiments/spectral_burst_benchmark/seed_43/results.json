@@ -1,0 +1,62 @@
+{
+  "environment": {
+    "pytorch": "2.10.0+cpu",
+    "device": "cpu",
+    "threads": 4,
+    "seed": 43
+  },
+  "task": "next 8 character token positions conditional on preceding 8 characters (parallel block prediction)",
+  "corpus": "synthetic templated Korean sentences; held-out distinct sampled sentences, overlapping templates",
+  "data": {
+    "train_sentences": 1280,
+    "val_sentences": 320,
+    "train_windows": 10677,
+    "val_windows": 2635,
+    "vocab": 70
+  },
+  "models": {
+    "spectral_burst": {
+      "parameters": 31846,
+      "parameter_bytes_fp32": 127384,
+      "train_steps": 300,
+      "train_wall_seconds": 2.1839889130000074,
+      "last_batch_training_loss": 0.9547297358512878,
+      "validation": {
+        "nll": 0.9892586405860857,
+        "ppl": 2.6892400397251834,
+        "token_accuracy": 0.5998102466793169,
+        "block_accuracy": 0.004174573055028463
+      },
+      "inference_batch_1_ms": 0.6859500999991854,
+      "inference_batch_16_ms": 0.9354647391309417,
+      "single_request_char_tokens_per_second": 11662.655927901316,
+      "batch16_aggregate_char_tokens_per_second": 136830.38456255826
+    },
+    "transformer_block": {
+      "parameters": 32686,
+      "parameter_bytes_fp32": 130744,
+      "train_steps": 300,
+      "train_wall_seconds": 2.0440934649999463,
+      "last_batch_training_loss": 1.0678945779800415,
+      "validation": {
+        "nll": 1.0688415208849102,
+        "ppl": 2.912004049285786,
+        "token_accuracy": 0.5917457305502847,
+        "block_accuracy": 0.0018975332068311196
+      },
+      "inference_batch_1_ms": 0.4039037285711597,
+      "inference_batch_16_ms": 0.8101500000016725,
+      "single_request_char_tokens_per_second": 19806.700047807462,
+      "batch16_aggregate_char_tokens_per_second": 157995.43294419028
+    }
+  },
+  "limitations": [
+    "Small synthetic character-level benchmark: not a general LLM test.",
+    "Both models output a fixed 8-character block in parallel; the baseline is NOT a standard causal next-token Transformer.",
+    "Model parameters are close, not identical; training compute and FLOPs not matched.",
+    "CPU latency excludes model load/tokenization and sequential multi-block generation.",
+    "CPU peak RAM is not reliably captured by Python tracemalloc for PyTorch tensor allocations; no measured VRAM in this environment.",
+    "Model file sizes and parameter bytes are reported as repeatable storage proxies, not runtime peak memory.",
+    "Confidence-fire intermediate exits not included in primary speed comparison."
+  ]
+}

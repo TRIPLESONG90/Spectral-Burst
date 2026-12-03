@@ -1,0 +1,7 @@
+RETRIEVE {"task": "retrieval", "context": 128, "seed": 42, "model": "spectral", "params": 271360, "training_sec": 4.07, "val_token_accuracy": 0.0105, "val_ppl": 175.767, "chance_accuracy": 0.0079}
+RETRIEVE {"task": "retrieval", "context": 128, "seed": 42, "model": "transformer", "params": 272528, "training_sec": 6.94, "val_token_accuracy": 0.0059, "val_ppl": 144.118, "chance_accuracy": 0.0079}
+RETRIEVE {"task": "retrieval", "context": 512, "seed": 42, "model": "spectral", "params": 467968, "training_sec": 13.12, "val_token_accuracy": 0.0156, "val_ppl": 167.869, "chance_accuracy": 0.0079}
+RETRIEVE {"task": "retrieval", "context": 512, "seed": 42, "model": "transformer", "params": 486536, "training_sec": 52.32, "val_token_accuracy": 0.0059, "val_ppl": 134.531, "chance_accuracy": 0.0079}
+SWEEP {"context": 128, "model": "spectral", "params": 261594, "model_dim": 128, "median_ms": 0.801, "min_ms": 0.752, "max_ms": 1.02, "cuda_peak_alloc_bytes": null}
+SWEEP {"context": 128, "model": "transformer", "params": 266410, "model_dim": 80, "median_ms": 1.577, "min_ms": 1.316, "max_ms": 1.699, "cuda_peak_alloc_bytes": null}
+Done. Results: runs_retrieval/results.json
